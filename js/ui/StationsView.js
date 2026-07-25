@@ -1,4 +1,4 @@
-import { tierClass } from "./helpers.js";
+import { tierClass, formatTime } from "./helpers.js";
 import { renderRecipeCard } from "./RecipeCard.js";
 
 export function renderStationsView(container, ctx) {
@@ -7,6 +7,14 @@ export function renderStationsView(container, ctx) {
   info.className = "desc";
   info.textContent = "Estações são necessárias para a maioria das receitas de processamento. Construa-as usando a receita correspondente.";
   container.append(info);
+
+  const boostMs = ctx.state.getActiveBoostRemainingMs("queue_boost");
+  if (boostMs > 0) {
+    const boostLine = document.createElement("p");
+    boostLine.className = "req-line ok";
+    boostLine.textContent = `Catalisador de Produção ativo: fila +${ctx.state.getActiveBoostAmount("queue_boost")} em todas as estações por mais ${formatTime(boostMs)}.`;
+    container.append(boostLine);
+  }
 
   const grid = document.createElement("div");
   grid.className = "grid";
@@ -35,7 +43,7 @@ export function renderStationsView(container, ctx) {
     meta.className = "req-line";
     const total = ctx.engine.totalJobsForStation(st.id);
     const busy = ctx.engine.activeJobsForStation(st.id) > 0;
-    meta.textContent = `Processa 1 tarefa por vez · ${busy ? "Em uso" : "Livre"} · Fila: ${total}/${ctx.engine.maxQueuePerStation}`;
+    meta.textContent = `Processa 1 tarefa por vez · ${busy ? "Em uso" : "Livre"} · Fila: ${total}/${ctx.engine.effectiveMaxQueuePerStation()}`;
     card.append(meta);
 
     grid.append(card);

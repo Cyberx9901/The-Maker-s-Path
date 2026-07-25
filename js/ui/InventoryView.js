@@ -48,7 +48,28 @@ export function renderInventoryView(container, ctx) {
         const row = document.createElement("div");
         row.className = "inv-item";
         const durabilityInfo = item.tool ? renderDurabilitySummary(ctx, item.id) : "";
-        row.innerHTML = `<span>${item.name}${durabilityInfo}</span><span class="inv-qty">x${qty}</span>`;
+        const chargesInfo = item.consumable ? renderChargesSummary(ctx, item.id) : "";
+        const label = document.createElement("span");
+        label.innerHTML = `${item.name}${durabilityInfo}${chargesInfo}`;
+        const qtySpan = document.createElement("span");
+        qtySpan.className = "inv-qty";
+        qtySpan.textContent = `x${qty}`;
+        row.append(label);
+        if (item.consumable && item.consumable.effect === "queue_boost") {
+          const useBtn = document.createElement("button");
+          useBtn.className = "action-btn secondary";
+          useBtn.style.marginRight = "0.5rem";
+          useBtn.textContent = "Usar";
+          useBtn.disabled = !ctx.state.hasConsumableCharge(item.id);
+          useBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const result = ctx.engine.useProductionCatalyst(item.id);
+            if (!result.ok) alert(result.reasons.join("\n"));
+            ctx.refreshAll();
+          });
+          row.append(useBtn);
+        }
+        row.append(qtySpan);
         row.addEventListener("click", () => ctx.openItem(item.id));
         grid.append(row);
       }
@@ -66,4 +87,11 @@ function renderDurabilitySummary(ctx, itemId) {
   const avg = Math.round(instances.reduce((s, i) => s + i.durability, 0) / instances.length);
   const max = instances[0]?.maxDurability ?? avg;
   return ` <span class="req-line" style="display:inline">(dur. média ${avg}/${max})</span>`;
+}
+
+function renderChargesSummary(ctx, itemId) {
+  const totalCharges = ctx.state.getConsumableCharges(itemId);
+  const item = ctx.data.getItem(itemId);
+  const maxCharges = item?.consumable?.charges ?? totalCharges;
+  return ` <span class="req-line" style="display:inline">(${totalCharges} carga(s) de ${maxCharges})</span>`;
 }

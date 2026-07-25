@@ -48,13 +48,18 @@ export class CraftingEngine {
     return this.jobs.filter((j) => j.station === stationId && j.status === "pending").length;
   }
 
-  /** Total de tarefas (ativa + na fila) para uma estação, contra o limite MAX_QUEUE_PER_STATION. */
+  /** Total de tarefas (ativa + na fila) para uma estação, contra o limite efetivo (base + bônus de catalisador ativo). */
   totalJobsForStation(stationId) {
     return this.jobs.filter((j) => j.station === stationId).length;
   }
 
   get maxQueuePerStation() {
     return MAX_QUEUE_PER_STATION;
+  }
+
+  /** Limite de fila válido agora, já somando o bônus de qualquer Catalisador de Produção ativo. */
+  effectiveMaxQueuePerStation() {
+    return MAX_QUEUE_PER_STATION + this.state.getActiveBoostAmount("queue_boost");
   }
 
   /**
@@ -81,9 +86,12 @@ export class CraftingEngine {
     if (!this.state.isStationBuilt(recipe.station)) {
       const st = this.data.getStation(recipe.station);
       reasons.push(`Requer estação: ${st ? st.name : recipe.station}`);
-    } else if (this.totalJobsForStation(recipe.station) >= MAX_QUEUE_PER_STATION) {
-      const st = this.data.getStation(recipe.station);
-      reasons.push(`Fila cheia (${MAX_QUEUE_PER_STATION}/${MAX_QUEUE_PER_STATION}) em ${st ? st.name : recipe.station}`);
+    } else {
+      const max = this.effectiveMaxQueuePerStation();
+      if (this.totalJobsForStation(recipe.station) >= max) {
+        const st = this.data.getStation(recipe.station);
+        reasons.push(`Fila cheia (${max}/${max}) em ${st ? st.name : recipe.station}`);
+      }
     }
 
     for (const toolId of recipe.tools) {
@@ -134,6 +142,63 @@ export class CraftingEngine {
     this.state.addLog(startsNow ? `Iniciado: ${recipe.name}` : `Adicionado à fila: ${recipe.name}`);
     this._emit();
     return { ok: true, job, queued: !startsNow };
+  }
+
+  /**
+   * Consome 1 carga de um Catalisador de Produção (item consumível com
+   * `consumable.effect === "queue_boost"`) e aplica o bônus temporário de
+   * fila que ele concede. Some do inventário sozinho depois de 3 usos.
+   */
+  useProductionCatalyst(itemId) {
+    const item = this.data.getItem(itemId);
+    if (!item || !item.consumable || item.consumable.effect !== "queue_boost") {
+      return { ok: false, reasons: ["Este item não é um catalisador de produção."] };
+    }
+    if (!this.state.hasConsumableCharge(itemId)) {
+      return { ok: false, reasons: ["Sem cargas restantes desse catalisador."] };
+    }
+    const { boostAmount, durationMs } = item.consumable;
+    this.state.useConsumableCharge(itemId);
+    this.state.addActiveBoost("queue_boost", boostAmount, durationMs);
+    this.state.addLog(`Usado: ${item.name} — fila de todas as estações +${boostAmount} por ${Math.round(durationMs / 60000)} min.`);
+    this._emit();
+    return { ok: true };
+  }
+
+  /**
+   * Consome 1 unidade de um Módulo de Automação (item consumível com
+   * `consumable.effect === "batch_craft"`) para enfileirar de uma vez o
+   * tamanho de lote configurado (`batchSize`, ex: 10x) de uma receita à
+   * escolha — em vez de clicar em "Produzir" repetidamente. Respeita o
+   * limite de fila normalmente: se não couber tudo, enfileira o que der e
+   * avisa quantas entraram.
+   */
+  useAutomationModule(itemId, recipeId) {
+    const item = this.data.getItem(itemId);
+    if (!item || !item.consumable || item.consumable.effect !== "batch_craft") {
+      return { ok: false, reasons: ["Este item não é um módulo de automação."] };
+    }
+    if (!this.state.hasConsumableCharge(itemId)) {
+      return { ok: false, reasons: ["Sem cargas restantes desse módulo."] };
+    }
+    const recipe = this.data.getRecipe(recipeId);
+    if (!recipe) return { ok: false, reasons: ["Receita desconhecida"] };
+
+    const { ok, reasons } = this.checkRequirements(recipeId);
+    if (!ok) return { ok: false, reasons };
+
+    const batchSize = item.consumable.batchSize || 1;
+    this.state.useConsumableCharge(itemId);
+
+    let queued = 0;
+    for (let i = 0; i < batchSize; i++) {
+      const res = this.startCraft(recipeId);
+      if (!res.ok) break;
+      queued++;
+    }
+    this.state.addLog(`Usado: ${item.name} — ${queued}x ${recipe.name} adicionado(s) à fila automaticamente.`);
+    this._emit();
+    return { ok: true, queued, requested: batchSize };
   }
 
   /** Promove a tarefa mais antiga da fila de uma estação para "active", se houver slot livre. */

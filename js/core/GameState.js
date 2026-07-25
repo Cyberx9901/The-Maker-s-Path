@@ -15,6 +15,12 @@ export class GameState {
     /** itemId (ferramenta) -> array de { durability, maxDurability } por unidade possuída */
     this.toolInstances = new Map();
 
+    /** itemId (consumível com cargas, ex: catalisador) -> array de { charges, maxCharges } por unidade possuída */
+    this.consumableInstances = new Map();
+
+    /** Array de { effect, boostAmount, expiresAt } — bônus temporários ativos (ex: +fila) */
+    this.activeBoosts = [];
+
     /** Set de recipeId já descobertas/visíveis para o jogador */
     this.discoveredRecipes = new Set();
 
@@ -61,6 +67,11 @@ export class GameState {
       const list = this.toolInstances.get(itemId) || [];
       for (let i = 0; i < qty; i++) list.push({ durability: item.tool.maxDurability, maxDurability: item.tool.maxDurability });
       this.toolInstances.set(itemId, list);
+    }
+    if (item && item.consumable) {
+      const list = this.consumableInstances.get(itemId) || [];
+      for (let i = 0; i < qty; i++) list.push({ charges: item.consumable.charges, maxCharges: item.consumable.charges });
+      this.consumableInstances.set(itemId, list);
     }
     this._discoverRecipesUsingOrProducing(itemId);
   }
@@ -112,5 +123,49 @@ export class GameState {
       return true;
     }
     return false;
+  }
+
+  /** Quantas cargas restam, somando todas as unidades possuídas de um consumível. */
+  getConsumableCharges(itemId) {
+    const list = this.consumableInstances.get(itemId) || [];
+    return list.reduce((sum, inst) => sum + inst.charges, 0);
+  }
+
+  hasConsumableCharge(itemId) {
+    return this.getConsumableCharges(itemId) > 0;
+  }
+
+  /** Gasta 1 carga do consumível; some do inventário quando a última unidade fica sem cargas (estragou). Retorna true se conseguiu gastar. */
+  useConsumableCharge(itemId) {
+    const list = this.consumableInstances.get(itemId) || [];
+    const inst = list.find((i) => i.charges > 0);
+    if (!inst) return false;
+    inst.charges -= 1;
+    if (inst.charges <= 0) {
+      const idx = list.indexOf(inst);
+      if (idx >= 0) list.splice(idx, 1);
+      this.inventory.set(itemId, Math.max(0, this.getQty(itemId) - 1));
+    }
+    return true;
+  }
+
+  /** Adiciona um bônus temporário (ex: +capacidade de fila) que expira sozinho depois de `durationMs`. */
+  addActiveBoost(effect, boostAmount, durationMs) {
+    this.activeBoosts.push({ effect, boostAmount, expiresAt: Date.now() + durationMs });
+  }
+
+  /** Soma os bônus ainda válidos (não expirados) de um efeito. Limpa os expirados na mesma chamada. */
+  getActiveBoostAmount(effect) {
+    const now = Date.now();
+    this.activeBoosts = this.activeBoosts.filter((b) => b.expiresAt > now);
+    return this.activeBoosts.filter((b) => b.effect === effect).reduce((sum, b) => sum + b.boostAmount, 0);
+  }
+
+  /** Milissegundos restantes do bônus ativo mais longo daquele efeito (0 se nenhum ativo). */
+  getActiveBoostRemainingMs(effect) {
+    const now = Date.now();
+    const active = this.activeBoosts.filter((b) => b.effect === effect && b.expiresAt > now);
+    if (!active.length) return 0;
+    return Math.max(...active.map((b) => b.expiresAt - now));
   }
 }

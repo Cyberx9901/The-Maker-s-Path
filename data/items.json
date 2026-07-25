@@ -12,7 +12,8 @@
       "wood",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "oak_plank",
@@ -27,7 +28,8 @@
       "wood",
       "processed"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "oak_firewood",
@@ -42,7 +44,8 @@
       "fuel",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "oak_charcoal",
@@ -58,7 +61,8 @@
       "metallurgy",
       "charcoal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "pine_log",
@@ -73,7 +77,8 @@
       "wood",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "pine_plank",
@@ -88,7 +93,8 @@
       "wood",
       "processed"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "pine_firewood",
@@ -103,7 +109,8 @@
       "fuel",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "pine_charcoal",
@@ -119,7 +126,8 @@
       "metallurgy",
       "charcoal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "birch_log",
@@ -134,7 +142,8 @@
       "wood",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "birch_plank",
@@ -149,7 +158,8 @@
       "wood",
       "processed"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "birch_firewood",
@@ -164,7 +174,8 @@
       "fuel",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "birch_charcoal",
@@ -180,7 +191,8 @@
       "metallurgy",
       "charcoal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "mahogany_log",
@@ -195,7 +207,8 @@
       "wood",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "mahogany_plank",
@@ -210,7 +223,8 @@
       "wood",
       "processed"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "mahogany_firewood",
@@ -225,7 +239,8 @@
       "fuel",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "mahogany_charcoal",
@@ -241,7 +256,8 @@
       "metallurgy",
       "charcoal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "ebony_log",
@@ -256,7 +272,8 @@
       "wood",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "ebony_plank",
@@ -271,7 +288,8 @@
       "wood",
       "processed"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "ebony_firewood",
@@ -286,7 +304,8 @@
       "fuel",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "ebony_charcoal",
@@ -302,7 +321,8 @@
       "metallurgy",
       "charcoal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "plank",
@@ -317,7 +337,8 @@
       "wood",
       "processed"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wood_pulp",
@@ -331,7 +352,8 @@
     "tags": [
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "paper",
@@ -345,7 +367,8 @@
     "tags": [
       "paper"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "tool_handle",
@@ -360,7 +383,8 @@
       "wood",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wooden_table",
@@ -375,7 +399,8 @@
       "furniture",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wooden_chair",
@@ -390,7 +415,8 @@
       "furniture",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wooden_cabinet",
@@ -405,7 +431,8 @@
       "furniture",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "storage_chest",
@@ -420,7 +447,8 @@
       "furniture",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wooden_wall",
@@ -435,7 +463,8 @@
       "building",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wooden_floor",
@@ -450,7 +479,8 @@
       "building",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wooden_roof",
@@ -465,7 +495,8 @@
       "building",
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "small_house",
@@ -480,7 +511,8 @@
       "building",
       "endgame"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "tree_sap",
@@ -495,7 +527,8 @@
       "wood",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "resin",
@@ -509,7 +542,8 @@
     "tags": [
       "wood"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "tar",
@@ -524,7 +558,8 @@
       "wood",
       "fuel"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "charcoal",
@@ -539,7 +574,8 @@
       "fuel",
       "metallurgy"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "stone",
@@ -554,7 +590,8 @@
       "stone",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cobblestone",
@@ -568,7 +605,8 @@
     "tags": [
       "stone"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "stone_brick",
@@ -583,7 +621,8 @@
       "stone",
       "building"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "gravel",
@@ -597,7 +636,8 @@
     "tags": [
       "stone"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "flint",
@@ -612,7 +652,8 @@
       "stone",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "clay",
@@ -626,7 +667,8 @@
     "tags": [
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "brick",
@@ -640,7 +682,8 @@
     "tags": [
       "building"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "ceramic_pot",
@@ -654,7 +697,8 @@
     "tags": [
       "container"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sand",
@@ -668,7 +712,8 @@
     "tags": [
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "glass",
@@ -682,7 +727,8 @@
     "tags": [
       "glass"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "salt",
@@ -697,7 +743,8 @@
       "raw",
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "quartz",
@@ -712,7 +759,8 @@
       "raw",
       "gem"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sulfur",
@@ -727,7 +775,8 @@
       "raw",
       "chemistry"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "saltpeter",
@@ -742,7 +791,8 @@
       "raw",
       "chemistry"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "coal",
@@ -758,7 +808,8 @@
       "mineral",
       "metallurgy"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crude_oil",
@@ -773,7 +824,8 @@
       "raw",
       "fuel"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "refined_oil",
@@ -788,7 +840,8 @@
       "fuel",
       "chemistry"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "lamp_oil",
@@ -802,7 +855,8 @@
     "tags": [
       "fuel"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "lubricant",
@@ -817,7 +871,8 @@
       "chemistry",
       "machine"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "plastic",
@@ -832,7 +887,8 @@
       "chemistry",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "gunpowder",
@@ -847,7 +903,8 @@
       "chemistry",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "water",
@@ -862,7 +919,8 @@
       "raw",
       "liquid"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "iron_ore",
@@ -878,7 +936,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_iron_ore",
@@ -893,7 +952,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_iron",
@@ -908,7 +968,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "iron_ingot",
@@ -923,7 +984,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "copper_ore",
@@ -939,7 +1001,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_copper_ore",
@@ -954,7 +1017,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_copper",
@@ -969,7 +1033,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "copper_ingot",
@@ -984,7 +1049,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "tin_ore",
@@ -1000,7 +1066,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_tin_ore",
@@ -1015,7 +1082,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_tin",
@@ -1030,7 +1098,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "tin_ingot",
@@ -1045,7 +1114,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "gold_ore",
@@ -1061,7 +1131,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_gold_ore",
@@ -1076,7 +1147,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_gold",
@@ -1091,7 +1163,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "gold_ingot",
@@ -1106,7 +1179,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "silver_ore",
@@ -1122,7 +1196,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_silver_ore",
@@ -1137,7 +1212,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_silver",
@@ -1152,7 +1228,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "silver_ingot",
@@ -1167,7 +1244,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "aluminum_ore",
@@ -1183,7 +1261,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_aluminum_ore",
@@ -1198,7 +1277,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_aluminum",
@@ -1213,7 +1293,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "aluminum_ingot",
@@ -1228,7 +1309,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "titanium_ore",
@@ -1244,7 +1326,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_titanium_ore",
@@ -1259,7 +1342,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_titanium",
@@ -1274,7 +1358,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "titanium_ingot",
@@ -1289,7 +1374,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "nickel_ore",
@@ -1305,7 +1391,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_nickel_ore",
@@ -1320,7 +1407,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_nickel",
@@ -1335,7 +1423,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "nickel_ingot",
@@ -1350,7 +1439,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "platinum_ore",
@@ -1366,7 +1456,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_platinum_ore",
@@ -1381,7 +1472,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_platinum",
@@ -1396,7 +1488,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "platinum_ingot",
@@ -1411,7 +1504,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "lithium_ore",
@@ -1427,7 +1521,8 @@
       "raw",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crushed_lithium_ore",
@@ -1442,7 +1537,8 @@
       "ore",
       "metal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "molten_lithium",
@@ -1457,7 +1553,8 @@
       "metal",
       "molten"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "lithium_ingot",
@@ -1472,7 +1569,8 @@
       "metal",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "bronze_ingot",
@@ -1488,7 +1586,8 @@
       "alloy",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "steel_ingot",
@@ -1504,7 +1603,8 @@
       "alloy",
       "ingot"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "metal_plate",
@@ -1519,7 +1619,8 @@
       "metal",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "metal_gear",
@@ -1535,7 +1636,8 @@
       "component",
       "machine"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "nail",
@@ -1550,7 +1652,8 @@
       "metal",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wire",
@@ -1565,7 +1668,8 @@
       "metal",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "stone_hammer",
@@ -1582,7 +1686,8 @@
     "tool": {
       "maxDurability": 40,
       "tier": 1
-    }
+    },
+    "consumable": null
   },
   {
     "id": "stone_axe",
@@ -1600,7 +1705,8 @@
     "tool": {
       "maxDurability": 50,
       "tier": 1
-    }
+    },
+    "consumable": null
   },
   {
     "id": "stone_pickaxe",
@@ -1618,7 +1724,8 @@
     "tool": {
       "maxDurability": 50,
       "tier": 1
-    }
+    },
+    "consumable": null
   },
   {
     "id": "stone_hoe",
@@ -1636,7 +1743,8 @@
     "tool": {
       "maxDurability": 50,
       "tier": 1
-    }
+    },
+    "consumable": null
   },
   {
     "id": "iron_axe",
@@ -1654,7 +1762,8 @@
     "tool": {
       "maxDurability": 120,
       "tier": 3
-    }
+    },
+    "consumable": null
   },
   {
     "id": "iron_pickaxe",
@@ -1672,7 +1781,8 @@
     "tool": {
       "maxDurability": 120,
       "tier": 3
-    }
+    },
+    "consumable": null
   },
   {
     "id": "iron_hoe",
@@ -1690,7 +1800,8 @@
     "tool": {
       "maxDurability": 120,
       "tier": 3
-    }
+    },
+    "consumable": null
   },
   {
     "id": "iron_sword",
@@ -1708,7 +1819,8 @@
     "tool": {
       "maxDurability": 120,
       "tier": 3
-    }
+    },
+    "consumable": null
   },
   {
     "id": "steel_axe",
@@ -1726,7 +1838,8 @@
     "tool": {
       "maxDurability": 250,
       "tier": 4
-    }
+    },
+    "consumable": null
   },
   {
     "id": "steel_pickaxe",
@@ -1744,7 +1857,8 @@
     "tool": {
       "maxDurability": 250,
       "tier": 4
-    }
+    },
+    "consumable": null
   },
   {
     "id": "steel_hoe",
@@ -1762,7 +1876,8 @@
     "tool": {
       "maxDurability": 250,
       "tier": 4
-    }
+    },
+    "consumable": null
   },
   {
     "id": "steel_sword",
@@ -1780,7 +1895,8 @@
     "tool": {
       "maxDurability": 250,
       "tier": 4
-    }
+    },
+    "consumable": null
   },
   {
     "id": "hammer",
@@ -1797,7 +1913,8 @@
     "tool": {
       "maxDurability": 150,
       "tier": 2
-    }
+    },
+    "consumable": null
   },
   {
     "id": "wheat_seed",
@@ -1812,7 +1929,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wheat_plant",
@@ -1827,7 +1945,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wheat_harvest",
@@ -1842,7 +1961,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "corn_seed",
@@ -1857,7 +1977,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "corn_plant",
@@ -1872,7 +1993,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "corn_harvest",
@@ -1887,7 +2009,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cotton_seed",
@@ -1902,7 +2025,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cotton_plant",
@@ -1917,7 +2041,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cotton_harvest",
@@ -1932,7 +2057,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "flax_seed",
@@ -1947,7 +2073,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "flax_plant",
@@ -1962,7 +2089,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "flax_harvest",
@@ -1977,7 +2105,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sugarcane_seed",
@@ -1992,7 +2121,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sugarcane_plant",
@@ -2007,7 +2137,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sugarcane_harvest",
@@ -2022,7 +2153,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "grape_seed",
@@ -2037,7 +2169,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "grape_plant",
@@ -2052,7 +2185,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "grape_harvest",
@@ -2067,7 +2201,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "coffee_seed",
@@ -2082,7 +2217,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "coffee_plant",
@@ -2097,7 +2233,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "coffee_harvest",
@@ -2112,7 +2249,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cocoa_seed",
@@ -2127,7 +2265,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cocoa_plant",
@@ -2142,7 +2281,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cocoa_harvest",
@@ -2157,7 +2297,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "rice_seed",
@@ -2172,7 +2313,8 @@
       "seed",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "rice_plant",
@@ -2187,7 +2329,8 @@
       "plant",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "rice_harvest",
@@ -2202,7 +2345,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "flour",
@@ -2216,7 +2360,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "dough",
@@ -2230,7 +2375,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "bread",
@@ -2245,7 +2391,8 @@
       "food",
       "cooked"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "toasted_bread",
@@ -2260,7 +2407,8 @@
       "food",
       "cooked"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sandwich",
@@ -2275,7 +2423,8 @@
       "food",
       "meal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sandwich_deluxe",
@@ -2291,7 +2440,8 @@
       "meal",
       "advanced"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "feast_platter",
@@ -2307,7 +2457,8 @@
       "meal",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sugar",
@@ -2321,7 +2472,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "berries",
@@ -2336,7 +2488,8 @@
       "raw",
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "jam",
@@ -2350,7 +2503,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wine",
@@ -2365,7 +2519,8 @@
       "food",
       "beverage"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "roasted_coffee",
@@ -2379,7 +2534,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "coffee_drink",
@@ -2394,7 +2550,8 @@
       "food",
       "beverage"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "chocolate",
@@ -2408,7 +2565,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cooked_rice",
@@ -2423,7 +2581,8 @@
       "food",
       "cooked"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "vegetable",
@@ -2438,7 +2597,8 @@
       "food",
       "agriculture"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "vegetable_stew",
@@ -2453,7 +2613,8 @@
       "food",
       "meal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cow_raised",
@@ -2468,7 +2629,8 @@
       "animal",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "chicken_raised",
@@ -2483,7 +2645,8 @@
       "animal",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "pig_raised",
@@ -2498,7 +2661,8 @@
       "animal",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "sheep_raised",
@@ -2513,7 +2677,8 @@
       "animal",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "horse_raised",
@@ -2528,7 +2693,8 @@
       "animal",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "goat_raised",
@@ -2543,7 +2709,8 @@
       "animal",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "raw_meat",
@@ -2558,7 +2725,8 @@
       "food",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cooked_meat",
@@ -2573,7 +2741,8 @@
       "food",
       "cooked"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "raw_fish",
@@ -2588,7 +2757,8 @@
       "food",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "fish_cooked",
@@ -2603,7 +2773,8 @@
       "food",
       "cooked"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "egg",
@@ -2618,7 +2789,8 @@
       "food",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "milk",
@@ -2633,7 +2805,8 @@
       "food",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "butter",
@@ -2647,7 +2820,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cheese",
@@ -2661,7 +2835,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wool",
@@ -2676,7 +2851,8 @@
       "fiber",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "hide",
@@ -2690,7 +2866,8 @@
     "tags": [
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "feather",
@@ -2704,7 +2881,8 @@
     "tags": [
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "horsehair",
@@ -2719,7 +2897,8 @@
       "fiber",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "fine_brush",
@@ -2736,7 +2915,8 @@
     "tool": {
       "maxDurability": 60,
       "tier": 2
-    }
+    },
+    "consumable": null
   },
   {
     "id": "goat_milk",
@@ -2751,7 +2931,8 @@
       "food",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "goat_cheese",
@@ -2765,7 +2946,8 @@
     "tags": [
       "food"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "mohair",
@@ -2780,7 +2962,8 @@
       "fiber",
       "raw"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather",
@@ -2794,7 +2977,8 @@
     "tags": [
       "leather"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather_strap",
@@ -2809,7 +2993,8 @@
       "leather",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather_boots",
@@ -2823,7 +3008,8 @@
     "tags": [
       "equipment"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather_armor",
@@ -2837,7 +3023,8 @@
     "tags": [
       "equipment"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "thread",
@@ -2851,7 +3038,8 @@
     "tags": [
       "textile"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cloth",
@@ -2865,7 +3053,8 @@
     "tags": [
       "textile"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "dyed_cloth",
@@ -2879,7 +3068,8 @@
     "tags": [
       "textile"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cashmere_thread",
@@ -2894,7 +3084,8 @@
       "textile",
       "luxury"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cashmere_cloth",
@@ -2909,7 +3100,8 @@
       "textile",
       "luxury"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cloth_shirt",
@@ -2924,7 +3116,8 @@
       "equipment",
       "clothing"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "backpack",
@@ -2938,7 +3131,8 @@
     "tags": [
       "equipment"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "tool_belt",
@@ -2952,7 +3146,8 @@
     "tags": [
       "equipment"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "engine",
@@ -2967,7 +3162,8 @@
       "machine",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "generator",
@@ -2982,7 +3178,8 @@
       "machine",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "crusher_machine",
@@ -2996,7 +3193,8 @@
     "tags": [
       "machine"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "mixer_machine",
@@ -3010,7 +3208,8 @@
     "tags": [
       "machine"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "conveyor_belt",
@@ -3025,7 +3224,8 @@
       "machine",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "factory_core",
@@ -3041,7 +3241,8 @@
       "endgame",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_campfire",
@@ -3055,7 +3256,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_workbench",
@@ -3069,7 +3271,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_sawmill",
@@ -3083,7 +3286,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_charcoal_kiln",
@@ -3097,7 +3301,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_stonecutter",
@@ -3111,7 +3316,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_furnace",
@@ -3125,7 +3331,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_blast_furnace",
@@ -3139,7 +3346,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_forge",
@@ -3153,7 +3361,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_anvil_station",
@@ -3167,7 +3376,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_windmill",
@@ -3181,7 +3391,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_oven",
@@ -3195,7 +3406,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_kitchen_counter",
@@ -3209,7 +3421,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_loom",
@@ -3223,7 +3436,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_tannery",
@@ -3237,7 +3451,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_press",
@@ -3251,7 +3466,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_chemistry_lab",
@@ -3265,7 +3481,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_refinery",
@@ -3279,7 +3496,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_assembler",
@@ -3293,7 +3511,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_factory",
@@ -3307,7 +3526,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_farm_plot",
@@ -3321,7 +3541,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_pasture",
@@ -3335,7 +3556,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_well",
@@ -3349,7 +3571,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cut_gem",
@@ -3364,7 +3587,8 @@
       "gem",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "golden_ring",
@@ -3379,7 +3603,8 @@
       "rare",
       "jewelry"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "silver_amulet",
@@ -3394,7 +3619,8 @@
       "rare",
       "jewelry"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "enchanted_blade",
@@ -3410,7 +3636,8 @@
       "weapon",
       "legendary"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "masterwork_hammer",
@@ -3428,7 +3655,8 @@
     "tool": {
       "maxDurability": 600,
       "tier": 5
-    }
+    },
+    "consumable": null
   },
   {
     "id": "diamond",
@@ -3444,7 +3672,8 @@
       "gem",
       "endgame"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "ancient_relic",
@@ -3460,7 +3689,8 @@
       "endgame",
       "trophy"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "trophy",
@@ -3476,7 +3706,8 @@
       "endgame",
       "trophy"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "medicinal_herb",
@@ -3491,7 +3722,8 @@
       "raw",
       "medicine"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "bandage",
@@ -3505,7 +3737,8 @@
     "tags": [
       "medicine"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "healing_salve",
@@ -3519,7 +3752,8 @@
     "tags": [
       "medicine"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "torch",
@@ -3536,7 +3770,8 @@
     "tool": {
       "maxDurability": 30,
       "tier": 1
-    }
+    },
+    "consumable": null
   },
   {
     "id": "lantern",
@@ -3553,7 +3788,8 @@
     "tool": {
       "maxDurability": 100,
       "tier": 2
-    }
+    },
+    "consumable": null
   },
   {
     "id": "wooden_bow",
@@ -3567,7 +3803,8 @@
     "tags": [
       "weapon"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "arrow",
@@ -3582,7 +3819,8 @@
       "weapon",
       "ammo"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "fishing_rod",
@@ -3599,7 +3837,8 @@
     "tool": {
       "maxDurability": 80,
       "tier": 1
-    }
+    },
+    "consumable": null
   },
   {
     "id": "cloth_pants",
@@ -3614,7 +3853,8 @@
       "equipment",
       "clothing"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cloth_hat",
@@ -3629,7 +3869,8 @@
       "equipment",
       "clothing"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather_gloves",
@@ -3643,7 +3884,8 @@
     "tags": [
       "equipment"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "stone_wall",
@@ -3658,7 +3900,8 @@
       "building",
       "stone"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "stone_floor",
@@ -3673,7 +3916,8 @@
       "building",
       "stone"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "brick_wall",
@@ -3687,7 +3931,8 @@
     "tags": [
       "building"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "stone_house",
@@ -3702,7 +3947,8 @@
       "building",
       "endgame"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "soup",
@@ -3717,7 +3963,8 @@
       "food",
       "meal"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "cake",
@@ -3733,7 +3980,8 @@
       "meal",
       "advanced"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "corn_bread",
@@ -3748,7 +3996,8 @@
       "food",
       "cooked"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "wool_coat",
@@ -3763,7 +4012,8 @@
       "equipment",
       "clothing"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "brass_knob",
@@ -3778,7 +4028,8 @@
       "metal",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "clockwork",
@@ -3794,7 +4045,8 @@
       "component",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "silicon",
@@ -3808,7 +4060,8 @@
     "tags": [
       "electronics"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "silicon_wafer",
@@ -3822,7 +4075,8 @@
     "tags": [
       "electronics"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "titanium_plate",
@@ -3837,7 +4091,8 @@
       "metal",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "circuit_board",
@@ -3852,7 +4107,8 @@
       "electronics",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "microchip",
@@ -3867,7 +4123,8 @@
       "electronics",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "processor_unit",
@@ -3882,7 +4139,8 @@
       "electronics",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "computer",
@@ -3898,7 +4156,8 @@
       "machine",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "uranium_ore",
@@ -3914,7 +4173,8 @@
       "raw",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "enriched_uranium",
@@ -3929,7 +4189,8 @@
       "nuclear",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "uranium_fuel_rod",
@@ -3945,7 +4206,8 @@
       "rare",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "battery",
@@ -3960,7 +4222,8 @@
       "electronics",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "solar_panel",
@@ -3975,7 +4238,8 @@
       "energy",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "robotic_arm",
@@ -3990,7 +4254,8 @@
       "automation",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "drone",
@@ -4005,7 +4270,49 @@
       "automation",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "production_catalyst",
+    "name": "Catalisador de Produção",
+    "description": "Frasco de reagente instável que acelera temporariamente toda a linha de produção. Perde a potência depois de 3 usos.",
+    "category": "consumable",
+    "subcategory": "booster",
+    "weight": 0.5,
+    "value": 150,
+    "stackSize": 99,
+    "tags": [
+      "consumable",
+      "booster"
+    ],
+    "tool": null,
+    "consumable": {
+      "charges": 3,
+      "effect": "queue_boost",
+      "boostAmount": 4,
+      "durationMs": 180000
+    }
+  },
+  {
+    "id": "automation_module",
+    "name": "Módulo de Automação",
+    "description": "Programa uma rodada de produção inteira de uma vez. Se consome por completo depois de um único uso.",
+    "category": "consumable",
+    "subcategory": "automation",
+    "weight": 1,
+    "value": 200,
+    "stackSize": 99,
+    "tags": [
+      "consumable",
+      "automation"
+    ],
+    "tool": null,
+    "consumable": {
+      "charges": 1,
+      "effect": "batch_craft",
+      "batchSize": 10
+    }
   },
   {
     "id": "mega_factory",
@@ -4022,7 +4329,8 @@
       "rare",
       "automation"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "rocket_fuel",
@@ -4037,7 +4345,8 @@
       "fuel",
       "rare"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "rocket_engine",
@@ -4053,7 +4362,8 @@
       "rare",
       "component"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "satellite",
@@ -4069,7 +4379,8 @@
       "rare",
       "endgame"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "space_station",
@@ -4086,7 +4397,8 @@
       "rare",
       "trophy"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "legacy_trophy",
@@ -4103,7 +4415,8 @@
       "trophy",
       "legendary"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather_helmet",
@@ -4118,7 +4431,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather_chestplate",
@@ -4133,7 +4447,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "leather_leggings",
@@ -4148,7 +4463,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "iron_helmet",
@@ -4163,7 +4479,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "iron_chestplate",
@@ -4178,7 +4495,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "iron_leggings",
@@ -4193,7 +4511,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "steel_helmet",
@@ -4208,7 +4527,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "steel_chestplate",
@@ -4223,7 +4543,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "steel_leggings",
@@ -4238,7 +4559,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "titanium_helmet",
@@ -4253,7 +4575,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "titanium_chestplate",
@@ -4268,7 +4591,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "titanium_leggings",
@@ -4283,7 +4607,8 @@
       "equipment",
       "armor"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_advanced_foundry",
@@ -4297,7 +4622,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_electronics_workshop",
@@ -4311,7 +4637,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_automation_lab",
@@ -4325,7 +4652,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_reactor",
@@ -4339,7 +4667,8 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   },
   {
     "id": "station_launch_pad",
@@ -4353,6 +4682,7 @@
     "tags": [
       "station"
     ],
-    "tool": null
+    "tool": null,
+    "consumable": null
   }
 ]

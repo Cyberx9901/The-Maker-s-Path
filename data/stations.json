@@ -189,7 +189,7 @@
     "description": "Forno de altíssima temperatura para metais leves e refratários como titânio e alumínio.",
     "tier": 7,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_299"
+    "buildRecipe": "estacoes_301"
   },
   {
     "id": "electronics_workshop",
@@ -197,7 +197,7 @@
     "description": "Bancada limpa e precisa para montar componentes eletrônicos.",
     "tier": 7,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_300"
+    "buildRecipe": "estacoes_302"
   },
   {
     "id": "reactor",
@@ -205,7 +205,7 @@
     "description": "Instalação para enriquecer urânio e gerar energia em escala industrial.",
     "tier": 9,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_302"
+    "buildRecipe": "estacoes_304"
   },
   {
     "id": "automation_lab",
@@ -213,7 +213,7 @@
     "description": "Monta e programa braços robóticos e drones.",
     "tier": 8,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_301"
+    "buildRecipe": "estacoes_303"
   },
   {
     "id": "launch_pad",
@@ -221,6 +221,6 @@
     "description": "Estrutura para montar e lançar foguetes e satélites — o ápice da engenharia do artesão.",
     "tier": 9,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_303"
+    "buildRecipe": "estacoes_305"
   }
 ]

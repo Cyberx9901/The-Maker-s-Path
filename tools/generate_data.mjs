@@ -44,6 +44,7 @@ function addItem(item) {
     stackSize: item.stackSize ?? 99,
     tags: item.tags || [],
     tool: item.tool || null, // { maxDurability, tier }
+    consumable: item.consumable || null, // { charges, effect, ...parâmetros do efeito }
   });
   return item.id;
 }
@@ -987,6 +988,32 @@ addRecipe({ name: "Montar Braço Robótico", category: "automacao", station: "au
 
 const drone = addItem({ id: "drone", name: "Drone", description: "Veículo aéreo autônomo movido a bateria, usado para transporte e inspeção.", category: "machine", subcategory: "automation", weight: 6, value: 420, tags: ["automation", "rare"] });
 addRecipe({ name: "Montar Drone", category: "automacao", station: "automation_lab", inputs: [{ item: roboticArm, qty: 1 }, { item: battery, qty: 2 }, { item: "aluminum_ingot", qty: 3 }, { item: processorUnit, qty: 1 }], outputs: [{ item: drone, qty: 1 }], time: 50, tier: 8 });
+
+const productionCatalyst = addItem({
+  id: "production_catalyst",
+  name: "Catalisador de Produção",
+  description: "Frasco de reagente instável que acelera temporariamente toda a linha de produção. Perde a potência depois de 3 usos.",
+  category: "consumable",
+  subcategory: "booster",
+  weight: 0.5,
+  value: 150,
+  tags: ["consumable", "booster"],
+  consumable: { charges: 3, effect: "queue_boost", boostAmount: 4, durationMs: 180000 },
+});
+addRecipe({ name: "Preparar Catalisador de Produção", category: "automacao", station: "automation_lab", inputs: [{ item: clockwork, qty: 1 }, { item: battery, qty: 1 }, { item: lubricant, qty: 2 }], outputs: [{ item: productionCatalyst, qty: 1 }], time: 30, tier: 8 });
+
+const automationModule = addItem({
+  id: "automation_module",
+  name: "Módulo de Automação",
+  description: "Programa uma rodada de produção inteira de uma vez. Se consome por completo depois de um único uso.",
+  category: "consumable",
+  subcategory: "automation",
+  weight: 1,
+  value: 200,
+  tags: ["consumable", "automation"],
+  consumable: { charges: 1, effect: "batch_craft", batchSize: 10 },
+});
+addRecipe({ name: "Programar Módulo de Automação", category: "automacao", station: "automation_lab", inputs: [{ item: roboticArm, qty: 1 }, { item: processorUnit, qty: 1 }, { item: wire, qty: 4 }], outputs: [{ item: automationModule, qty: 1 }], time: 35, tier: 8 });
 
 const megaFactory = addItem({ id: "mega_factory", name: "Mega-Fábrica", description: "Upgrade definitivo da fábrica: braços robóticos e energia solar automatizam toda a produção.", category: "machine", subcategory: "endgame", weight: 200, value: 3000, tags: ["machine", "endgame", "rare", "automation"] });
 addRecipe({ name: "Construir Mega-Fábrica", category: "automacao", station: "factory", inputs: [{ item: factoryItem, qty: 1 }, { item: roboticArm, qty: 4 }, { item: solarPanel, qty: 6 }, { item: computer, qty: 2 }], outputs: [{ item: megaFactory, qty: 1 }], time: 100, tier: 8 });

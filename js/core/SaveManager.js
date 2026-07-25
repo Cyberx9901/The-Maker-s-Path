@@ -17,6 +17,15 @@ export function captureState(state, engine) {
         list.map((i) => ({ durability: i.durability, maxDurability: i.maxDurability })),
       ])
     ),
+    consumableInstances: Object.fromEntries(
+      [...state.consumableInstances.entries()].map(([id, list]) => [
+        id,
+        list.map((i) => ({ charges: i.charges, maxCharges: i.maxCharges })),
+      ])
+    ),
+    // expiresAt já é um timestamp absoluto (Date.now() + duração), então
+    // sobrevive corretamente a qualquer tempo offline sem tratamento especial.
+    activeBoosts: state.activeBoosts,
     discoveredRecipes: [...state.discoveredRecipes],
     log: state.log.slice(0, 50),
     jobs: engine.jobs.map((j) => ({
@@ -44,6 +53,15 @@ export function applyState(save, data, state, engine) {
   state.toolInstances = new Map(
     Object.entries(save.toolInstances || {}).filter(([id]) => data.getItem(id))
   );
+
+  state.consumableInstances = new Map(
+    Object.entries(save.consumableInstances || {}).filter(([id]) => data.getItem(id))
+  );
+
+  const now = Date.now();
+  state.activeBoosts = Array.isArray(save.activeBoosts)
+    ? save.activeBoosts.filter((b) => b && typeof b.expiresAt === "number" && b.expiresAt > now)
+    : [];
 
   state.discoveredRecipes = new Set((save.discoveredRecipes || []).filter((id) => data.getRecipe(id)));
 

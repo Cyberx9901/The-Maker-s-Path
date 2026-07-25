@@ -7685,6 +7685,72 @@
   },
   {
     "id": "automacao_281",
+    "name": "Preparar Catalisador de Produção",
+    "description": "",
+    "category": "automacao",
+    "station": "automation_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "clockwork",
+        "qty": 1
+      },
+      {
+        "item": "battery",
+        "qty": 1
+      },
+      {
+        "item": "lubricant",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "production_catalyst",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "automacao_282",
+    "name": "Programar Módulo de Automação",
+    "description": "",
+    "category": "automacao",
+    "station": "automation_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "robotic_arm",
+        "qty": 1
+      },
+      {
+        "item": "processor_unit",
+        "qty": 1
+      },
+      {
+        "item": "wire",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "automation_module",
+        "qty": 1
+      }
+    ],
+    "time": 35,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "automacao_283",
     "name": "Construir Mega-Fábrica",
     "description": "",
     "category": "automacao",
@@ -7721,7 +7787,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_282",
+    "id": "aeroespacial_284",
     "name": "Refinar Combustível de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -7750,7 +7816,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_283",
+    "id": "aeroespacial_285",
     "name": "Montar Motor de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -7783,7 +7849,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_284",
+    "id": "aeroespacial_286",
     "name": "Montar Satélite",
     "description": "",
     "category": "aeroespacial",
@@ -7820,7 +7886,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_285",
+    "id": "aeroespacial_287",
     "name": "Montar Estação Espacial",
     "description": "",
     "category": "aeroespacial",
@@ -7861,7 +7927,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_286",
+    "id": "aeroespacial_288",
     "name": "Consagrar o Legado do Artesão",
     "description": "",
     "category": "aeroespacial",
@@ -7894,7 +7960,7 @@
     "tier": 10
   },
   {
-    "id": "armaduras_287",
+    "id": "armaduras_289",
     "name": "Fabricar Capacete de Couro",
     "description": "",
     "category": "armaduras",
@@ -7923,7 +7989,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_288",
+    "id": "armaduras_290",
     "name": "Fabricar Peitoral de Couro",
     "description": "",
     "category": "armaduras",
@@ -7952,7 +8018,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_289",
+    "id": "armaduras_291",
     "name": "Fabricar Perneira de Couro",
     "description": "",
     "category": "armaduras",
@@ -7981,7 +8047,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_290",
+    "id": "armaduras_292",
     "name": "Fabricar Capacete de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8012,7 +8078,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_291",
+    "id": "armaduras_293",
     "name": "Fabricar Peitoral de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8043,7 +8109,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_292",
+    "id": "armaduras_294",
     "name": "Fabricar Perneira de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8074,7 +8140,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_293",
+    "id": "armaduras_295",
     "name": "Fabricar Capacete de Aço",
     "description": "",
     "category": "armaduras",
@@ -8105,7 +8171,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_294",
+    "id": "armaduras_296",
     "name": "Fabricar Peitoral de Aço",
     "description": "",
     "category": "armaduras",
@@ -8136,7 +8202,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_295",
+    "id": "armaduras_297",
     "name": "Fabricar Perneira de Aço",
     "description": "",
     "category": "armaduras",
@@ -8167,7 +8233,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_296",
+    "id": "armaduras_298",
     "name": "Fabricar Capacete de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8198,7 +8264,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_297",
+    "id": "armaduras_299",
     "name": "Fabricar Peitoral de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8229,7 +8295,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_298",
+    "id": "armaduras_300",
     "name": "Fabricar Perneira de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8260,7 +8326,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_299",
+    "id": "estacoes_301",
     "name": "Construir Fundição Avançada",
     "description": "Constrói a estação \"Fundição Avançada\".",
     "category": "estacoes",
@@ -8293,7 +8359,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_300",
+    "id": "estacoes_302",
     "name": "Construir Oficina de Eletrônica",
     "description": "Constrói a estação \"Oficina de Eletrônica\".",
     "category": "estacoes",
@@ -8330,7 +8396,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_301",
+    "id": "estacoes_303",
     "name": "Construir Laboratório de Automação",
     "description": "Constrói a estação \"Laboratório de Automação\".",
     "category": "estacoes",
@@ -8363,7 +8429,7 @@
     "tier": 8
   },
   {
-    "id": "estacoes_302",
+    "id": "estacoes_304",
     "name": "Construir Reator",
     "description": "Constrói a estação \"Reator\".",
     "category": "estacoes",
@@ -8396,7 +8462,7 @@
     "tier": 9
   },
   {
-    "id": "estacoes_303",
+    "id": "estacoes_305",
     "name": "Construir Plataforma de Lançamento",
     "description": "Constrói a estação \"Plataforma de Lançamento\".",
     "category": "estacoes",
