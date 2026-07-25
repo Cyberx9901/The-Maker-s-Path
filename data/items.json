@@ -4210,6 +4210,229 @@
     "consumable": null
   },
   {
+    "id": "bearing",
+    "name": "Rolamento",
+    "description": "Anel de esferas de aço que sustenta um eixo giratório reduzindo o atrito.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 0.5,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "metal_shaft",
+    "name": "Eixo Metálico",
+    "description": "Haste torneada que transmite rotação entre as partes de uma máquina.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 1,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "shaft_seal",
+    "name": "Retentor de Eixo",
+    "description": "Vedação flexível que impede vazamento de óleo onde o eixo gira.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 0.1,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "stator_coil",
+    "name": "Bobina do Estator",
+    "description": "Fio de cobre enrolado sobre um núcleo fixo, gera o campo magnético do motor.",
+    "category": "component",
+    "subcategory": "electronics",
+    "weight": 1,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "rotor",
+    "name": "Rotor",
+    "description": "Núcleo giratório que entrega o torque do motor ao eixo.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 2,
+    "value": 35,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "piston",
+    "name": "Pistão",
+    "description": "Êmbolo que desliza dentro do cilindro sob a pressão da combustão.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 1,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "engine_cylinder",
+    "name": "Cilindro do Motor",
+    "description": "Tubo usinado onde o pistão se move para converter combustão em movimento.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 3,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "connecting_rod",
+    "name": "Biela",
+    "description": "Liga o pistão ao virabrequim, convertendo vaivém em rotação.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 0.8,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "crankshaft",
+    "name": "Virabrequim",
+    "description": "Eixo excêntrico que transforma o movimento dos pistões em rotação contínua.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 4,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "engine_valve",
+    "name": "Válvula do Motor",
+    "description": "Controla a entrada e saída de gases do cilindro no momento certo.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 0.2,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "spark_plug",
+    "name": "Vela de Ignição",
+    "description": "Gera a centelha que inicia a combustão dentro do cilindro.",
+    "category": "component",
+    "subcategory": "electronics",
+    "weight": 0.1,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "actuator",
+    "name": "Atuador",
+    "description": "Motor compacto que aciona uma junta do braço robótico com precisão.",
+    "category": "component",
+    "subcategory": "automation",
+    "weight": 3,
+    "value": 90,
+    "stackSize": 99,
+    "tags": [
+      "automation",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "gripper",
+    "name": "Garra",
+    "description": "Efetuador final que se fecha sobre o objeto a ser manipulado.",
+    "category": "component",
+    "subcategory": "automation",
+    "weight": 1.5,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "automation",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "motion_sensor",
+    "name": "Sensor de Movimento",
+    "description": "Detecta posição e presença, dando ao braço robótico retroalimentação sobre o que está manipulando.",
+    "category": "component",
+    "subcategory": "electronics",
+    "weight": 0.3,
+    "value": 70,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
     "id": "battery",
     "name": "Bateria",
     "description": "Armazena energia elétrica para uso em máquinas móveis e portáteis.",

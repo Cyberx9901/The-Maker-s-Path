@@ -7548,7 +7548,556 @@
     "tier": 9
   },
   {
-    "id": "energia_277",
+    "id": "mecanica_277",
+    "name": "Usinar Rolamento",
+    "description": "",
+    "category": "mecanica",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      },
+      {
+        "item": "lubricant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "bearing",
+        "qty": 2
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_278",
+    "name": "Tornear Eixo Metálico",
+    "description": "",
+    "category": "mecanica",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "metal_shaft",
+        "qty": 2
+      }
+    ],
+    "time": 14,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_279",
+    "name": "Cortar Retentor de Eixo",
+    "description": "",
+    "category": "mecanica",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 1
+      },
+      {
+        "item": "lubricant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "shaft_seal",
+        "qty": 3
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_280",
+    "name": "Enrolar Bobina do Estator",
+    "description": "",
+    "category": "mecanica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wire",
+        "qty": 6
+      },
+      {
+        "item": "iron_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stator_coil",
+        "qty": 1
+      }
+    ],
+    "time": 16,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_281",
+    "name": "Montar Rotor",
+    "description": "",
+    "category": "mecanica",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      },
+      {
+        "item": "wire",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "rotor",
+        "qty": 1
+      }
+    ],
+    "time": 16,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_282",
+    "name": "Montar Motor Elétrico",
+    "description": "Monta um motor a partir de rotor, estator, rolamentos e eixo — a anatomia real de um motor elétrico.",
+    "category": "mecanica",
+    "station": "electronics_workshop",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "rotor",
+        "qty": 1
+      },
+      {
+        "item": "stator_coil",
+        "qty": 1
+      },
+      {
+        "item": "bearing",
+        "qty": 2
+      },
+      {
+        "item": "metal_shaft",
+        "qty": 1
+      },
+      {
+        "item": "shaft_seal",
+        "qty": 1
+      },
+      {
+        "item": "metal_plate",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "engine",
+        "qty": 1
+      }
+    ],
+    "time": 35,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_283",
+    "name": "Usinar Pistão",
+    "description": "",
+    "category": "mecanica",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "piston",
+        "qty": 2
+      }
+    ],
+    "time": 14,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_284",
+    "name": "Usinar Cilindro do Motor",
+    "description": "",
+    "category": "mecanica",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 2
+      },
+      {
+        "item": "metal_plate",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "engine_cylinder",
+        "qty": 1
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_285",
+    "name": "Forjar Biela",
+    "description": "",
+    "category": "mecanica",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "connecting_rod",
+        "qty": 2
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_286",
+    "name": "Usinar Virabrequim",
+    "description": "",
+    "category": "mecanica",
+    "station": "advanced_foundry",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 3
+      },
+      {
+        "item": "metal_shaft",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crankshaft",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "mecanica_287",
+    "name": "Forjar Válvula do Motor",
+    "description": "",
+    "category": "mecanica",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "engine_valve",
+        "qty": 4
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_288",
+    "name": "Montar Vela de Ignição",
+    "description": "",
+    "category": "mecanica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "silicon",
+        "qty": 1
+      },
+      {
+        "item": "metal_plate",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "spark_plug",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "mecanica_289",
+    "name": "Montar Motor de Combustão",
+    "description": "Monta um motor a partir de pistões, cilindros, bielas, virabrequim, válvulas e velas — a anatomia real de um motor a combustão interna.",
+    "category": "mecanica",
+    "station": "assembler",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "piston",
+        "qty": 4
+      },
+      {
+        "item": "engine_cylinder",
+        "qty": 4
+      },
+      {
+        "item": "connecting_rod",
+        "qty": 4
+      },
+      {
+        "item": "crankshaft",
+        "qty": 1
+      },
+      {
+        "item": "engine_valve",
+        "qty": 8
+      },
+      {
+        "item": "spark_plug",
+        "qty": 4
+      },
+      {
+        "item": "bearing",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "engine",
+        "qty": 2
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "mecanica_290",
+    "name": "Montar Atuador",
+    "description": "",
+    "category": "mecanica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "rotor",
+        "qty": 1
+      },
+      {
+        "item": "stator_coil",
+        "qty": 1
+      },
+      {
+        "item": "bearing",
+        "qty": 1
+      },
+      {
+        "item": "metal_gear",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "actuator",
+        "qty": 1
+      }
+    ],
+    "time": 22,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "mecanica_291",
+    "name": "Montar Garra",
+    "description": "",
+    "category": "mecanica",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_plate",
+        "qty": 2
+      },
+      {
+        "item": "leather_strap",
+        "qty": 2
+      },
+      {
+        "item": "actuator",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "gripper",
+        "qty": 1
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "mecanica_292",
+    "name": "Montar Sensor de Movimento",
+    "description": "",
+    "category": "mecanica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "microchip",
+        "qty": 1
+      },
+      {
+        "item": "glass",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "motion_sensor",
+        "qty": 1
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "mecanica_293",
+    "name": "Montar Braço Robótico (Industrial)",
+    "description": "Monta o braço a partir das 5 partes reais de um robô industrial: controlador, atuadores (juntas), efetuador final e sensor.",
+    "category": "mecanica",
+    "station": "automation_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "actuator",
+        "qty": 3
+      },
+      {
+        "item": "gripper",
+        "qty": 1
+      },
+      {
+        "item": "motion_sensor",
+        "qty": 1
+      },
+      {
+        "item": "processor_unit",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "robotic_arm",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "energia_294",
     "name": "Montar Bateria",
     "description": "",
     "category": "energia",
@@ -7581,7 +8130,7 @@
     "tier": 7
   },
   {
-    "id": "energia_278",
+    "id": "energia_295",
     "name": "Montar Painel Solar",
     "description": "",
     "category": "energia",
@@ -7614,7 +8163,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_279",
+    "id": "automacao_296",
     "name": "Montar Braço Robótico",
     "description": "",
     "category": "automacao",
@@ -7647,7 +8196,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_280",
+    "id": "automacao_297",
     "name": "Montar Drone",
     "description": "",
     "category": "automacao",
@@ -7684,7 +8233,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_281",
+    "id": "automacao_298",
     "name": "Preparar Catalisador de Produção",
     "description": "",
     "category": "automacao",
@@ -7717,7 +8266,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_282",
+    "id": "automacao_299",
     "name": "Programar Módulo de Automação",
     "description": "",
     "category": "automacao",
@@ -7750,7 +8299,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_283",
+    "id": "automacao_300",
     "name": "Construir Mega-Fábrica",
     "description": "",
     "category": "automacao",
@@ -7787,7 +8336,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_284",
+    "id": "aeroespacial_301",
     "name": "Refinar Combustível de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -7816,7 +8365,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_285",
+    "id": "aeroespacial_302",
     "name": "Montar Motor de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -7849,7 +8398,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_286",
+    "id": "aeroespacial_303",
     "name": "Montar Satélite",
     "description": "",
     "category": "aeroespacial",
@@ -7886,7 +8435,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_287",
+    "id": "aeroespacial_304",
     "name": "Montar Estação Espacial",
     "description": "",
     "category": "aeroespacial",
@@ -7927,7 +8476,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_288",
+    "id": "aeroespacial_305",
     "name": "Consagrar o Legado do Artesão",
     "description": "",
     "category": "aeroespacial",
@@ -7960,7 +8509,7 @@
     "tier": 10
   },
   {
-    "id": "armaduras_289",
+    "id": "armaduras_306",
     "name": "Fabricar Capacete de Couro",
     "description": "",
     "category": "armaduras",
@@ -7989,7 +8538,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_290",
+    "id": "armaduras_307",
     "name": "Fabricar Peitoral de Couro",
     "description": "",
     "category": "armaduras",
@@ -8018,7 +8567,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_291",
+    "id": "armaduras_308",
     "name": "Fabricar Perneira de Couro",
     "description": "",
     "category": "armaduras",
@@ -8047,7 +8596,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_292",
+    "id": "armaduras_309",
     "name": "Fabricar Capacete de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8078,7 +8627,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_293",
+    "id": "armaduras_310",
     "name": "Fabricar Peitoral de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8109,7 +8658,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_294",
+    "id": "armaduras_311",
     "name": "Fabricar Perneira de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8140,7 +8689,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_295",
+    "id": "armaduras_312",
     "name": "Fabricar Capacete de Aço",
     "description": "",
     "category": "armaduras",
@@ -8171,7 +8720,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_296",
+    "id": "armaduras_313",
     "name": "Fabricar Peitoral de Aço",
     "description": "",
     "category": "armaduras",
@@ -8202,7 +8751,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_297",
+    "id": "armaduras_314",
     "name": "Fabricar Perneira de Aço",
     "description": "",
     "category": "armaduras",
@@ -8233,7 +8782,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_298",
+    "id": "armaduras_315",
     "name": "Fabricar Capacete de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8264,7 +8813,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_299",
+    "id": "armaduras_316",
     "name": "Fabricar Peitoral de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8295,7 +8844,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_300",
+    "id": "armaduras_317",
     "name": "Fabricar Perneira de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8326,7 +8875,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_301",
+    "id": "estacoes_318",
     "name": "Construir Fundição Avançada",
     "description": "Constrói a estação \"Fundição Avançada\".",
     "category": "estacoes",
@@ -8359,7 +8908,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_302",
+    "id": "estacoes_319",
     "name": "Construir Oficina de Eletrônica",
     "description": "Constrói a estação \"Oficina de Eletrônica\".",
     "category": "estacoes",
@@ -8396,7 +8945,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_303",
+    "id": "estacoes_320",
     "name": "Construir Laboratório de Automação",
     "description": "Constrói a estação \"Laboratório de Automação\".",
     "category": "estacoes",
@@ -8429,7 +8978,7 @@
     "tier": 8
   },
   {
-    "id": "estacoes_304",
+    "id": "estacoes_321",
     "name": "Construir Reator",
     "description": "Constrói a estação \"Reator\".",
     "category": "estacoes",
@@ -8462,7 +9011,7 @@
     "tier": 9
   },
   {
-    "id": "estacoes_305",
+    "id": "estacoes_322",
     "name": "Construir Plataforma de Lançamento",
     "description": "Constrói a estação \"Plataforma de Lançamento\".",
     "category": "estacoes",

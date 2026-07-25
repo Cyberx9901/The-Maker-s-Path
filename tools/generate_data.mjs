@@ -975,6 +975,98 @@ const uraniumFuelRod = addItem({ id: "uranium_fuel_rod", name: "Vareta de Combus
 addRecipe({ name: "Encapsular Vareta de Combustível", category: "eletronica", station: "reactor", inputs: [{ item: enrichedUranium, qty: 2 }, { item: titaniumPlate, qty: 1 }], outputs: [{ item: uraniumFuelRod, qty: 1 }], time: 30, tier: 9 });
 
 // ---------------------------------------------------------------------------
+// 12.5 MECANISMOS REAIS — motor elétrico e motor de combustão como formas
+// alternativas de montar "Motor", e peças de braço robótico baseadas na
+// anatomia real de um robô industrial (controlador, atuadores, efetuador
+// final, sensor). Isso dá mais de uma receita para os mesmos itens finais e
+// aprofunda a cadeia sem quebrar nada que já dependia deles.
+// ---------------------------------------------------------------------------
+const bearing = addItem({ id: "bearing", name: "Rolamento", description: "Anel de esferas de aço que sustenta um eixo giratório reduzindo o atrito.", category: "component", subcategory: "metal", weight: 0.5, value: 25, tags: ["metal", "component"] });
+addRecipe({ name: "Usinar Rolamento", category: "mecanica", station: "anvil_station", tools: ["hammer"], inputs: [{ item: steelIngot, qty: 1 }, { item: lubricant, qty: 1 }], outputs: [{ item: bearing, qty: 2 }], time: 15, tier: 6 });
+
+const metalShaft = addItem({ id: "metal_shaft", name: "Eixo Metálico", description: "Haste torneada que transmite rotação entre as partes de uma máquina.", category: "component", subcategory: "metal", weight: 1, value: 20, tags: ["metal", "component"] });
+addRecipe({ name: "Tornear Eixo Metálico", category: "mecanica", station: "anvil_station", tools: ["hammer"], inputs: [{ item: steelIngot, qty: 1 }], outputs: [{ item: metalShaft, qty: 2 }], time: 14, tier: 6 });
+
+const shaftSeal = addItem({ id: "shaft_seal", name: "Retentor de Eixo", description: "Vedação flexível que impede vazamento de óleo onde o eixo gira.", category: "component", subcategory: "metal", weight: 0.1, value: 8, tags: ["component"] });
+addRecipe({ name: "Cortar Retentor de Eixo", category: "mecanica", station: "workbench", inputs: [{ item: leather, qty: 1 }, { item: lubricant, qty: 1 }], outputs: [{ item: shaftSeal, qty: 3 }], time: 8, tier: 6 });
+
+const statorCoil = addItem({ id: "stator_coil", name: "Bobina do Estator", description: "Fio de cobre enrolado sobre um núcleo fixo, gera o campo magnético do motor.", category: "component", subcategory: "electronics", weight: 1, value: 30, tags: ["electronics", "component"] });
+addRecipe({ name: "Enrolar Bobina do Estator", category: "mecanica", station: "electronics_workshop", inputs: [{ item: wire, qty: 6 }, { item: "iron_ingot", qty: 1 }], outputs: [{ item: statorCoil, qty: 1 }], time: 16, tier: 6 });
+
+const rotor = addItem({ id: "rotor", name: "Rotor", description: "Núcleo giratório que entrega o torque do motor ao eixo.", category: "component", subcategory: "metal", weight: 2, value: 35, tags: ["metal", "component"] });
+addRecipe({ name: "Montar Rotor", category: "mecanica", station: "anvil_station", tools: ["hammer"], inputs: [{ item: steelIngot, qty: 1 }, { item: wire, qty: 3 }], outputs: [{ item: rotor, qty: 1 }], time: 16, tier: 6 });
+
+addRecipe({
+  name: "Montar Motor Elétrico",
+  description: "Monta um motor a partir de rotor, estator, rolamentos e eixo — a anatomia real de um motor elétrico.",
+  category: "mecanica",
+  station: "electronics_workshop",
+  tools: ["hammer"],
+  inputs: [{ item: rotor, qty: 1 }, { item: statorCoil, qty: 1 }, { item: bearing, qty: 2 }, { item: metalShaft, qty: 1 }, { item: shaftSeal, qty: 1 }, { item: metalPlate, qty: 1 }],
+  outputs: [{ item: engine, qty: 1 }],
+  time: 35,
+  tier: 6,
+});
+
+const piston = addItem({ id: "piston", name: "Pistão", description: "Êmbolo que desliza dentro do cilindro sob a pressão da combustão.", category: "component", subcategory: "metal", weight: 1, value: 22, tags: ["metal", "component"] });
+addRecipe({ name: "Usinar Pistão", category: "mecanica", station: "forge", tools: ["hammer"], inputs: [{ item: steelIngot, qty: 1 }], outputs: [{ item: piston, qty: 2 }], time: 14, tier: 6 });
+
+const engineCylinder = addItem({ id: "engine_cylinder", name: "Cilindro do Motor", description: "Tubo usinado onde o pistão se move para converter combustão em movimento.", category: "component", subcategory: "metal", weight: 3, value: 30, tags: ["metal", "component"] });
+addRecipe({ name: "Usinar Cilindro do Motor", category: "mecanica", station: "forge", inputs: [{ item: steelIngot, qty: 2 }, { item: metalPlate, qty: 1 }], outputs: [{ item: engineCylinder, qty: 1 }], time: 18, tier: 6 });
+
+const connectingRod = addItem({ id: "connecting_rod", name: "Biela", description: "Liga o pistão ao virabrequim, convertendo vaivém em rotação.", category: "component", subcategory: "metal", weight: 0.8, value: 20, tags: ["metal", "component"] });
+addRecipe({ name: "Forjar Biela", category: "mecanica", station: "forge", tools: ["hammer"], inputs: [{ item: steelIngot, qty: 1 }], outputs: [{ item: connectingRod, qty: 2 }], time: 15, tier: 6 });
+
+const crankshaft = addItem({ id: "crankshaft", name: "Virabrequim", description: "Eixo excêntrico que transforma o movimento dos pistões em rotação contínua.", category: "component", subcategory: "metal", weight: 4, value: 60, tags: ["metal", "component"] });
+addRecipe({ name: "Usinar Virabrequim", category: "mecanica", station: "advanced_foundry", inputs: [{ item: steelIngot, qty: 3 }, { item: metalShaft, qty: 1 }], outputs: [{ item: crankshaft, qty: 1 }], time: 30, tier: 7 });
+
+const engineValve = addItem({ id: "engine_valve", name: "Válvula do Motor", description: "Controla a entrada e saída de gases do cilindro no momento certo.", category: "component", subcategory: "metal", weight: 0.2, value: 10, tags: ["metal", "component"] });
+addRecipe({ name: "Forjar Válvula do Motor", category: "mecanica", station: "forge", inputs: [{ item: steelIngot, qty: 1 }], outputs: [{ item: engineValve, qty: 4 }], time: 12, tier: 6 });
+
+const sparkPlug = addItem({ id: "spark_plug", name: "Vela de Ignição", description: "Gera a centelha que inicia a combustão dentro do cilindro.", category: "component", subcategory: "electronics", weight: 0.1, value: 15, tags: ["electronics", "component"] });
+addRecipe({ name: "Montar Vela de Ignição", category: "mecanica", station: "electronics_workshop", inputs: [{ item: silicon, qty: 1 }, { item: metalPlate, qty: 1 }], outputs: [{ item: sparkPlug, qty: 2 }], time: 12, tier: 6 });
+
+addRecipe({
+  name: "Montar Motor de Combustão",
+  description: "Monta um motor a partir de pistões, cilindros, bielas, virabrequim, válvulas e velas — a anatomia real de um motor a combustão interna.",
+  category: "mecanica",
+  station: "assembler",
+  tools: ["hammer"],
+  inputs: [
+    { item: piston, qty: 4 },
+    { item: engineCylinder, qty: 4 },
+    { item: connectingRod, qty: 4 },
+    { item: crankshaft, qty: 1 },
+    { item: engineValve, qty: 8 },
+    { item: sparkPlug, qty: 4 },
+    { item: bearing, qty: 2 },
+  ],
+  outputs: [{ item: engine, qty: 2 }],
+  time: 60,
+  tier: 7,
+});
+
+const actuator = addItem({ id: "actuator", name: "Atuador", description: "Motor compacto que aciona uma junta do braço robótico com precisão.", category: "component", subcategory: "automation", weight: 3, value: 90, tags: ["automation", "component"] });
+addRecipe({ name: "Montar Atuador", category: "mecanica", station: "electronics_workshop", inputs: [{ item: rotor, qty: 1 }, { item: statorCoil, qty: 1 }, { item: bearing, qty: 1 }, { item: metalGear, qty: 1 }], outputs: [{ item: actuator, qty: 1 }], time: 22, tier: 7 });
+
+const gripper = addItem({ id: "gripper", name: "Garra", description: "Efetuador final que se fecha sobre o objeto a ser manipulado.", category: "component", subcategory: "automation", weight: 1.5, value: 60, tags: ["automation", "component"] });
+addRecipe({ name: "Montar Garra", category: "mecanica", station: "workbench", tools: ["hammer"], inputs: [{ item: metalPlate, qty: 2 }, { item: leatherStrap, qty: 2 }, { item: actuator, qty: 1 }], outputs: [{ item: gripper, qty: 1 }], time: 18, tier: 7 });
+
+const motionSensor = addItem({ id: "motion_sensor", name: "Sensor de Movimento", description: "Detecta posição e presença, dando ao braço robótico retroalimentação sobre o que está manipulando.", category: "component", subcategory: "electronics", weight: 0.3, value: 70, tags: ["electronics", "component"] });
+addRecipe({ name: "Montar Sensor de Movimento", category: "mecanica", station: "electronics_workshop", inputs: [{ item: microchip, qty: 1 }, { item: glass, qty: 1 }], outputs: [{ item: motionSensor, qty: 1 }], time: 18, tier: 7 });
+
+addRecipe({
+  name: "Montar Braço Robótico (Industrial)",
+  description: "Monta o braço a partir das 5 partes reais de um robô industrial: controlador, atuadores (juntas), efetuador final e sensor.",
+  category: "mecanica",
+  station: "automation_lab",
+  inputs: [{ item: actuator, qty: 3 }, { item: gripper, qty: 1 }, { item: motionSensor, qty: 1 }, { item: processorUnit, qty: 1 }],
+  outputs: [{ item: "robotic_arm", qty: 1 }],
+  time: 50,
+  tier: 8,
+});
+
+// ---------------------------------------------------------------------------
 // 13. ENERGIA E AUTOMAÇÃO (tier 8)
 // ---------------------------------------------------------------------------
 const battery = addItem({ id: "battery", name: "Bateria", description: "Armazena energia elétrica para uso em máquinas móveis e portáteis.", category: "component", subcategory: "electronics", weight: 2, value: 70, tags: ["electronics", "component"] });
