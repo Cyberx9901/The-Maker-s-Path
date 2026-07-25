@@ -1,0 +1,186 @@
+[
+  {
+    "id": "hand",
+    "name": "Mãos / Coleta",
+    "description": "Nenhuma estação necessária: coleta e tarefas simples feitas à mão.",
+    "tier": 0,
+    "parallelSlots": 3,
+    "buildRecipe": null
+  },
+  {
+    "id": "campfire",
+    "name": "Fogueira",
+    "description": "Fogo simples para cozinhar e queimar madeira.",
+    "tier": 1,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_160"
+  },
+  {
+    "id": "workbench",
+    "name": "Bancada de Trabalho",
+    "description": "Estação básica para talhar madeira e montar ferramentas simples.",
+    "tier": 1,
+    "parallelSlots": 2,
+    "buildRecipe": "estacoes_161"
+  },
+  {
+    "id": "sawmill",
+    "name": "Serraria",
+    "description": "Corta troncos em tábuas de forma eficiente.",
+    "tier": 2,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_162"
+  },
+  {
+    "id": "charcoal_kiln",
+    "name": "Forno de Carvão",
+    "description": "Carboniza madeira lentamente para produzir carvão vegetal.",
+    "tier": 2,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_163"
+  },
+  {
+    "id": "stonecutter",
+    "name": "Cortador de Pedra",
+    "description": "Talha pedra bruta em blocos e tijolos.",
+    "tier": 1,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_164"
+  },
+  {
+    "id": "furnace",
+    "name": "Forno de Fundição",
+    "description": "Funde minérios em metal líquido.",
+    "tier": 2,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_165"
+  },
+  {
+    "id": "blast_furnace",
+    "name": "Alto-Forno",
+    "description": "Forno de alta temperatura para ligas avançadas como o aço.",
+    "tier": 4,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_166"
+  },
+  {
+    "id": "forge",
+    "name": "Forja",
+    "description": "Trabalha metal quente em peças e ferramentas.",
+    "tier": 3,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_167"
+  },
+  {
+    "id": "anvil_station",
+    "name": "Bigorna",
+    "description": "Martela e molda metal resfriado em componentes precisos.",
+    "tier": 3,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_168"
+  },
+  {
+    "id": "windmill",
+    "name": "Moinho de Vento",
+    "description": "Mói grãos em farinha.",
+    "tier": 2,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_169"
+  },
+  {
+    "id": "oven",
+    "name": "Forno de Padaria",
+    "description": "Assa massas e pães.",
+    "tier": 2,
+    "parallelSlots": 2,
+    "buildRecipe": "estacoes_170"
+  },
+  {
+    "id": "kitchen_counter",
+    "name": "Bancada de Cozinha",
+    "description": "Prepara e combina ingredientes.",
+    "tier": 1,
+    "parallelSlots": 2,
+    "buildRecipe": "estacoes_171"
+  },
+  {
+    "id": "loom",
+    "name": "Tear",
+    "description": "Tece fibras em tecido.",
+    "tier": 2,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_172"
+  },
+  {
+    "id": "tannery",
+    "name": "Curtume",
+    "description": "Transforma peles em couro curtido.",
+    "tier": 2,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_173"
+  },
+  {
+    "id": "press",
+    "name": "Prensa",
+    "description": "Prensa sementes, cana e uvas para extrair óleo, açúcar e suco.",
+    "tier": 2,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_174"
+  },
+  {
+    "id": "chemistry_lab",
+    "name": "Laboratório Químico",
+    "description": "Reações químicas controladas para materiais avançados.",
+    "tier": 4,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_175"
+  },
+  {
+    "id": "refinery",
+    "name": "Refinaria",
+    "description": "Refina óleo cru em produtos derivados.",
+    "tier": 4,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_176"
+  },
+  {
+    "id": "assembler",
+    "name": "Montadora",
+    "description": "Monta componentes em máquinas complexas.",
+    "tier": 5,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_177"
+  },
+  {
+    "id": "factory",
+    "name": "Fábrica",
+    "description": "Produção industrial em larga escala, o topo da cadeia produtiva.",
+    "tier": 6,
+    "parallelSlots": 3,
+    "buildRecipe": "estacoes_178"
+  },
+  {
+    "id": "farm_plot",
+    "name": "Canteiro de Cultivo",
+    "description": "Terra preparada para plantio de culturas.",
+    "tier": 1,
+    "parallelSlots": 4,
+    "buildRecipe": "estacoes_179"
+  },
+  {
+    "id": "pasture",
+    "name": "Pasto",
+    "description": "Área para criação de animais.",
+    "tier": 1,
+    "parallelSlots": 4,
+    "buildRecipe": "estacoes_180"
+  },
+  {
+    "id": "well",
+    "name": "Poço",
+    "description": "Fonte de água limpa.",
+    "tier": 1,
+    "parallelSlots": 1,
+    "buildRecipe": "estacoes_181"
+  }
+]

@@ -1,0 +1,5803 @@
+[
+  {
+    "id": "coleta_1",
+    "name": "Coletar Tora de Carvalho",
+    "description": "Coleta manual de Tora de Carvalho.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "oak_log",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_2",
+    "name": "Serrar Tábua de Carvalho",
+    "description": "Corta uma tora de Carvalho em tábuas na serraria.",
+    "category": "madeira",
+    "station": "sawmill",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "oak_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "oak_plank",
+        "qty": 4
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_3",
+    "name": "Talhar Tábua de Carvalho à Mão",
+    "description": "Talha uma tora de Carvalho manualmente, sem precisar de estação.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "oak_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "oak_plank",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_4",
+    "name": "Rachar Lenha de Carvalho",
+    "description": "Racha uma tora de Carvalho em lenha.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "oak_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "oak_firewood",
+        "qty": 3
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_5",
+    "name": "Carbonizar Carvalho",
+    "description": "Queima lentamente lenha de Carvalho sem oxigênio suficiente para virar carvão vegetal.",
+    "category": "madeira",
+    "station": "charcoal_kiln",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "oak_firewood",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "oak_charcoal",
+        "qty": 2
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_6",
+    "name": "Coletar Tora de Pinho",
+    "description": "Coleta manual de Tora de Pinho.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "pine_log",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_7",
+    "name": "Serrar Tábua de Pinho",
+    "description": "Corta uma tora de Pinho em tábuas na serraria.",
+    "category": "madeira",
+    "station": "sawmill",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pine_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "pine_plank",
+        "qty": 4
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_8",
+    "name": "Talhar Tábua de Pinho à Mão",
+    "description": "Talha uma tora de Pinho manualmente, sem precisar de estação.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pine_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "pine_plank",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_9",
+    "name": "Rachar Lenha de Pinho",
+    "description": "Racha uma tora de Pinho em lenha.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pine_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "pine_firewood",
+        "qty": 3
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_10",
+    "name": "Carbonizar Pinho",
+    "description": "Queima lentamente lenha de Pinho sem oxigênio suficiente para virar carvão vegetal.",
+    "category": "madeira",
+    "station": "charcoal_kiln",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pine_firewood",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "pine_charcoal",
+        "qty": 2
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_11",
+    "name": "Coletar Tora de Bétula",
+    "description": "Coleta manual de Tora de Bétula.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "birch_log",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_12",
+    "name": "Serrar Tábua de Bétula",
+    "description": "Corta uma tora de Bétula em tábuas na serraria.",
+    "category": "madeira",
+    "station": "sawmill",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "birch_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "birch_plank",
+        "qty": 4
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_13",
+    "name": "Talhar Tábua de Bétula à Mão",
+    "description": "Talha uma tora de Bétula manualmente, sem precisar de estação.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "birch_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "birch_plank",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_14",
+    "name": "Rachar Lenha de Bétula",
+    "description": "Racha uma tora de Bétula em lenha.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "birch_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "birch_firewood",
+        "qty": 3
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_15",
+    "name": "Carbonizar Bétula",
+    "description": "Queima lentamente lenha de Bétula sem oxigênio suficiente para virar carvão vegetal.",
+    "category": "madeira",
+    "station": "charcoal_kiln",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "birch_firewood",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "birch_charcoal",
+        "qty": 2
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_16",
+    "name": "Padronizar Tábua de Carvalho",
+    "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "oak_plank",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "plank",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_17",
+    "name": "Padronizar Tábua de Pinho",
+    "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pine_plank",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "plank",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_18",
+    "name": "Padronizar Tábua de Bétula",
+    "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "birch_plank",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "plank",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_19",
+    "name": "Triturar Polpa de Madeira",
+    "description": "Tritura tábuas com água para formar polpa de madeira.",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wood_pulp",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_20",
+    "name": "Prensar Papel",
+    "description": "Prensa e seca a polpa de madeira formando folhas de papel.",
+    "category": "madeira",
+    "station": "press",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wood_pulp",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "paper",
+        "qty": 3
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_21",
+    "name": "Talhar Cabo de Ferramenta",
+    "description": "Talha uma tábua em formato de cabo para ferramentas.",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "tool_handle",
+        "qty": 2
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_22",
+    "name": "Montar Mesa de Madeira",
+    "description": "",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 6
+      },
+      {
+        "item": "nail",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wooden_table",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_23",
+    "name": "Montar Cadeira de Madeira",
+    "description": "",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 3
+      },
+      {
+        "item": "nail",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wooden_chair",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_24",
+    "name": "Montar Armário de Madeira",
+    "description": "",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 8
+      },
+      {
+        "item": "nail",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wooden_cabinet",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_25",
+    "name": "Montar Baú de Armazenamento",
+    "description": "",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 5
+      },
+      {
+        "item": "nail",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "storage_chest",
+        "qty": 1
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_26",
+    "name": "Construir Parede de Madeira",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 6
+      },
+      {
+        "item": "nail",
+        "qty": 6
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wooden_wall",
+        "qty": 1
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_27",
+    "name": "Construir Piso de Madeira",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 6
+      },
+      {
+        "item": "nail",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wooden_floor",
+        "qty": 1
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_28",
+    "name": "Construir Telhado de Madeira",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 8
+      },
+      {
+        "item": "nail",
+        "qty": 6
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wooden_roof",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_29",
+    "name": "Construir Casa Pequena",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wooden_wall",
+        "qty": 4
+      },
+      {
+        "item": "wooden_floor",
+        "qty": 2
+      },
+      {
+        "item": "wooden_roof",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "small_house",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_30",
+    "name": "Coletar Seiva de Árvore",
+    "description": "Coleta manual de Seiva de Árvore.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "tree_sap",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_31",
+    "name": "Purificar Resina",
+    "description": "",
+    "category": "madeira",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "tree_sap",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "resin",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_32",
+    "name": "Destilar Alcatrão",
+    "description": "",
+    "category": "madeira",
+    "station": "charcoal_kiln",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "tar",
+        "qty": 1
+      },
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_33",
+    "name": "Padronizar Carvão de Carvalho",
+    "description": "",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "oak_charcoal",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "time": 1,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_34",
+    "name": "Padronizar Carvão de Pinho",
+    "description": "",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pine_charcoal",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "time": 1,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_35",
+    "name": "Padronizar Carvão de Bétula",
+    "description": "",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "birch_charcoal",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "time": 1,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_36",
+    "name": "Coletar Pedra Bruta",
+    "description": "Coleta manual de Pedra Bruta.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "stone",
+        "qty": 1
+      }
+    ],
+    "time": 3,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pedra_37",
+    "name": "Quebrar Pedregulho",
+    "description": "",
+    "category": "pedra",
+    "station": "hand",
+    "tools": [
+      "stone_hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cobblestone",
+        "qty": 2
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pedra_38",
+    "name": "Talhar Tijolo de Pedra",
+    "description": "",
+    "category": "pedra",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cobblestone",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_brick",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pedra_39",
+    "name": "Triturar Cascalho",
+    "description": "",
+    "category": "pedra",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cobblestone",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "gravel",
+        "qty": 3
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_40",
+    "name": "Coletar Sílex",
+    "description": "Coleta manual de Sílex.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "flint",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_41",
+    "name": "Coletar Argila",
+    "description": "Coleta manual de Argila.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "clay",
+        "qty": 1
+      }
+    ],
+    "time": 3,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "ceramica_42",
+    "name": "Assar Tijolo",
+    "description": "",
+    "category": "ceramica",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "clay",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "brick",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "ceramica_43",
+    "name": "Moldar Pote de Cerâmica",
+    "description": "",
+    "category": "ceramica",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "clay",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "ceramic_pot",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_44",
+    "name": "Coletar Areia",
+    "description": "Coleta manual de Areia.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "sand",
+        "qty": 1
+      }
+    ],
+    "time": 3,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "vidro_45",
+    "name": "Fundir Vidro",
+    "description": "",
+    "category": "vidro",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sand",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "glass",
+        "qty": 1
+      }
+    ],
+    "time": 14,
+    "fuel": [
+      {
+        "item": "coal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_46",
+    "name": "Coletar Sal",
+    "description": "Coleta manual de Sal.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "salt",
+        "qty": 1
+      }
+    ],
+    "time": 3,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_47",
+    "name": "Coletar Quartzo",
+    "description": "Coleta manual de Quartzo.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "quartz",
+        "qty": 1
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_48",
+    "name": "Coletar Enxofre",
+    "description": "Coleta manual de Enxofre.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "sulfur",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_49",
+    "name": "Coletar Salitre",
+    "description": "Coleta manual de Salitre.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "saltpeter",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_50",
+    "name": "Coletar Carvão Mineral",
+    "description": "Coleta manual de Carvão Mineral.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "coal",
+        "qty": 1
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_51",
+    "name": "Coletar Petróleo Bruto",
+    "description": "Coleta manual de Petróleo Bruto.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "crude_oil",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "quimica_52",
+    "name": "Refinar Óleo",
+    "description": "",
+    "category": "quimica",
+    "station": "refinery",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crude_oil",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "refined_oil",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "coal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "quimica_53",
+    "name": "Destilar Óleo de Lamparina",
+    "description": "",
+    "category": "quimica",
+    "station": "refinery",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "refined_oil",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "lamp_oil",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "quimica_54",
+    "name": "Produzir Lubrificante",
+    "description": "",
+    "category": "quimica",
+    "station": "refinery",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "refined_oil",
+        "qty": 1
+      },
+      {
+        "item": "tar",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "lubricant",
+        "qty": 2
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "quimica_55",
+    "name": "Polimerizar Plástico",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "refined_oil",
+        "qty": 2
+      },
+      {
+        "item": "sulfur",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "plastic",
+        "qty": 2
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "quimica_56",
+    "name": "Misturar Pólvora",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sulfur",
+        "qty": 1
+      },
+      {
+        "item": "saltpeter",
+        "qty": 2
+      },
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "gunpowder",
+        "qty": 2
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "coleta_57",
+    "name": "Coletar Água do Poço",
+    "description": "",
+    "category": "coleta",
+    "station": "well",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "water",
+        "qty": 5
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_58",
+    "name": "Coletar Minério de Ferro",
+    "description": "Coleta manual de Minério de Ferro.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "iron_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_59",
+    "name": "Britar Minério de Ferro",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_iron_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_60",
+    "name": "Fundir Ferro",
+    "description": "Funde minério de Ferro triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_iron_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_iron",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_61",
+    "name": "Moldar Lingote de Ferro",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_iron",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_62",
+    "name": "Coletar Minério de Cobre",
+    "description": "Coleta manual de Minério de Cobre.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "copper_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_63",
+    "name": "Britar Minério de Cobre",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "copper_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_copper_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_64",
+    "name": "Fundir Cobre",
+    "description": "Funde minério de Cobre triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_copper_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_copper",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_65",
+    "name": "Moldar Lingote de Cobre",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_copper",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "copper_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_66",
+    "name": "Coletar Minério de Estanho",
+    "description": "Coleta manual de Minério de Estanho.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "tin_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_67",
+    "name": "Britar Minério de Estanho",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "tin_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_tin_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_68",
+    "name": "Fundir Estanho",
+    "description": "Funde minério de Estanho triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_tin_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_tin",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_69",
+    "name": "Moldar Lingote de Estanho",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_tin",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "tin_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_70",
+    "name": "Coletar Minério de Ouro",
+    "description": "Coleta manual de Minério de Ouro.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "gold_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_71",
+    "name": "Britar Minério de Ouro",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "gold_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_gold_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_72",
+    "name": "Fundir Ouro",
+    "description": "Funde minério de Ouro triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_gold_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_gold",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_73",
+    "name": "Moldar Lingote de Ouro",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_gold",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "gold_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_74",
+    "name": "Coletar Minério de Prata",
+    "description": "Coleta manual de Minério de Prata.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "silver_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_75",
+    "name": "Britar Minério de Prata",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "silver_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_silver_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_76",
+    "name": "Fundir Prata",
+    "description": "Funde minério de Prata triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_silver_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_silver",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_77",
+    "name": "Moldar Lingote de Prata",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_silver",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "silver_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_78",
+    "name": "Ligar Bronze",
+    "description": "",
+    "category": "metalurgia",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "copper_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tin_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "bronze_ingot",
+        "qty": 2
+      }
+    ],
+    "time": 15,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_79",
+    "name": "Fundir Aço",
+    "description": "",
+    "category": "metalurgia",
+    "station": "blast_furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      },
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [
+      {
+        "item": "coal",
+        "qty": 2
+      }
+    ],
+    "energy": 1500,
+    "tier": 4
+  },
+  {
+    "id": "metalurgia_80",
+    "name": "Martelar Chapa de Ferro",
+    "description": "",
+    "category": "metalurgia",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "metal_plate",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_81",
+    "name": "Usinar Engrenagem",
+    "description": "",
+    "category": "metalurgia",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "metal_gear",
+        "qty": 2
+      }
+    ],
+    "time": 14,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "metalurgia_82",
+    "name": "Forjar Pregos",
+    "description": "",
+    "category": "metalurgia",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "nail",
+        "qty": 20
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_83",
+    "name": "Estirar Fio de Cobre",
+    "description": "",
+    "category": "metalurgia",
+    "station": "anvil_station",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "copper_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wire",
+        "qty": 6
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "ferramentas_84",
+    "name": "Amarrar Martelo de Pedra",
+    "description": "",
+    "category": "ferramentas",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_hammer",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "ferramentas_85",
+    "name": "Fabricar Machado de Pedra",
+    "description": "",
+    "category": "ferramentas",
+    "station": "workbench",
+    "tools": [
+      "stone_hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone",
+        "qty": 3
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_axe",
+        "qty": 1
+      }
+    ],
+    "time": 14,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "ferramentas_86",
+    "name": "Fabricar Picareta de Pedra",
+    "description": "",
+    "category": "ferramentas",
+    "station": "workbench",
+    "tools": [
+      "stone_hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone",
+        "qty": 3
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_pickaxe",
+        "qty": 1
+      }
+    ],
+    "time": 14,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "ferramentas_87",
+    "name": "Fabricar Enxada de Pedra",
+    "description": "",
+    "category": "ferramentas",
+    "station": "workbench",
+    "tools": [
+      "stone_hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone",
+        "qty": 3
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_hoe",
+        "qty": 1
+      }
+    ],
+    "time": 14,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "ferramentas_88",
+    "name": "Fabricar Machado de Ferro",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_axe",
+        "qty": 1
+      }
+    ],
+    "time": 22,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "ferramentas_89",
+    "name": "Fabricar Picareta de Ferro",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_pickaxe",
+        "qty": 1
+      }
+    ],
+    "time": 22,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "ferramentas_90",
+    "name": "Fabricar Enxada de Ferro",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_hoe",
+        "qty": 1
+      }
+    ],
+    "time": 22,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "ferramentas_91",
+    "name": "Fabricar Espada de Ferro",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_sword",
+        "qty": 1
+      }
+    ],
+    "time": 22,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "ferramentas_92",
+    "name": "Fabricar Machado de Aço",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_axe",
+        "qty": 1
+      }
+    ],
+    "time": 26,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "ferramentas_93",
+    "name": "Fabricar Picareta de Aço",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_pickaxe",
+        "qty": 1
+      }
+    ],
+    "time": 26,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "ferramentas_94",
+    "name": "Fabricar Enxada de Aço",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_hoe",
+        "qty": 1
+      }
+    ],
+    "time": 26,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "ferramentas_95",
+    "name": "Fabricar Espada de Aço",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_sword",
+        "qty": 1
+      }
+    ],
+    "time": 26,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "ferramentas_96",
+    "name": "Forjar Martelo",
+    "description": "",
+    "category": "ferramentas",
+    "station": "forge",
+    "tools": [
+      "stone_hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "hammer",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_97",
+    "name": "Coletar Semente de Trigo",
+    "description": "Coleta manual de Semente de Trigo.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "wheat_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_98",
+    "name": "Plantar Trigo",
+    "description": "Planta sementes de Trigo no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wheat_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wheat_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_99",
+    "name": "Colher Trigo",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wheat_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wheat_harvest",
+        "qty": 3
+      },
+      {
+        "item": "wheat_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_100",
+    "name": "Coletar Semente de Milho",
+    "description": "Coleta manual de Semente de Milho.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "corn_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_101",
+    "name": "Plantar Milho",
+    "description": "Planta sementes de Milho no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "corn_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "corn_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_102",
+    "name": "Colher Milho",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "corn_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "corn_harvest",
+        "qty": 3
+      },
+      {
+        "item": "corn_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_103",
+    "name": "Coletar Semente de Algodão",
+    "description": "Coleta manual de Semente de Algodão.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "cotton_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_104",
+    "name": "Plantar Algodão",
+    "description": "Planta sementes de Algodão no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cotton_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cotton_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_105",
+    "name": "Colher Algodão",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cotton_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cotton_harvest",
+        "qty": 3
+      },
+      {
+        "item": "cotton_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_106",
+    "name": "Coletar Semente de Linho",
+    "description": "Coleta manual de Semente de Linho.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "flax_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_107",
+    "name": "Plantar Linho",
+    "description": "Planta sementes de Linho no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "flax_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "flax_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_108",
+    "name": "Colher Linho",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "flax_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "flax_harvest",
+        "qty": 3
+      },
+      {
+        "item": "flax_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_109",
+    "name": "Coletar Semente de Cana-de-Açúcar",
+    "description": "Coleta manual de Semente de Cana-de-Açúcar.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "sugarcane_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_110",
+    "name": "Plantar Cana-de-Açúcar",
+    "description": "Planta sementes de Cana-de-Açúcar no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sugarcane_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sugarcane_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_111",
+    "name": "Colher Cana-de-Açúcar",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sugarcane_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sugarcane_harvest",
+        "qty": 3
+      },
+      {
+        "item": "sugarcane_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_112",
+    "name": "Coletar Semente de Uva",
+    "description": "Coleta manual de Semente de Uva.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "grape_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_113",
+    "name": "Plantar Uva",
+    "description": "Planta sementes de Uva no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "grape_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "grape_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_114",
+    "name": "Colher Uva",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "grape_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "grape_harvest",
+        "qty": 3
+      },
+      {
+        "item": "grape_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_115",
+    "name": "Moer Farinha",
+    "description": "Mói grãos de trigo no moinho de vento até virarem farinha fina.",
+    "category": "alimentos",
+    "station": "windmill",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wheat_harvest",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "flour",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_116",
+    "name": "Preparar Massa",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "flour",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "salt",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "dough",
+        "qty": 2
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_117",
+    "name": "Assar Pão",
+    "description": "",
+    "category": "alimentos",
+    "station": "oven",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "dough",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "bread",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_118",
+    "name": "Torrar Pão",
+    "description": "",
+    "category": "alimentos",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "bread",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "toasted_bread",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_119",
+    "name": "Montar Sanduíche Simples",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "toasted_bread",
+        "qty": 2
+      },
+      {
+        "item": "butter",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sandwich",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "alimentos_120",
+    "name": "Montar Sanduíche Completo",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "toasted_bread",
+        "qty": 2
+      },
+      {
+        "item": "cheese",
+        "qty": 1
+      },
+      {
+        "item": "cooked_meat",
+        "qty": 1
+      },
+      {
+        "item": "corn_harvest",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sandwich_deluxe",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "alimentos_121",
+    "name": "Preparar Banquete Festivo",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sandwich_deluxe",
+        "qty": 1
+      },
+      {
+        "item": "wine",
+        "qty": 1
+      },
+      {
+        "item": "jam",
+        "qty": 1
+      },
+      {
+        "item": "fish_cooked",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "feast_platter",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "alimentos_122",
+    "name": "Extrair Açúcar",
+    "description": "",
+    "category": "alimentos",
+    "station": "press",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sugarcane_harvest",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sugar",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_123",
+    "name": "Coletar Frutas Silvestres",
+    "description": "Coleta manual de Frutas Silvestres.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "berries",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_124",
+    "name": "Cozinhar Geleia",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "berries",
+        "qty": 3
+      },
+      {
+        "item": "sugar",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "jam",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "alimentos_125",
+    "name": "Fermentar Vinho",
+    "description": "",
+    "category": "alimentos",
+    "station": "press",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "grape_harvest",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wine",
+        "qty": 2
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_126",
+    "name": "Coletar Vegetais Variados",
+    "description": "Coleta manual de Vegetais Variados.",
+    "category": "coleta",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "vegetable",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_127",
+    "name": "Cozinhar Ensopado",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "vegetable",
+        "qty": 3
+      },
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "salt",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "vegetable_stew",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_128",
+    "name": "Criar Vaca",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cow_raised",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_129",
+    "name": "Criar Galinha",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "chicken_raised",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_130",
+    "name": "Criar Porco",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "pig_raised",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_131",
+    "name": "Criar Ovelha",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sheep_raised",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_132",
+    "name": "Abater Animal para Carne",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pig_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "raw_meat",
+        "qty": 4
+      },
+      {
+        "item": "hide",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_133",
+    "name": "Cozinhar Carne",
+    "description": "",
+    "category": "alimentos",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "raw_meat",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cooked_meat",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_134",
+    "name": "Coletar Peixe Cru",
+    "description": "Coleta manual de Peixe Cru.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "raw_fish",
+        "qty": 1
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_135",
+    "name": "Grelhar Peixe",
+    "description": "",
+    "category": "alimentos",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "raw_fish",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "fish_cooked",
+        "qty": 1
+      }
+    ],
+    "time": 6,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_136",
+    "name": "Coletar Ovos",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "chicken_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "egg",
+        "qty": 3
+      },
+      {
+        "item": "chicken_raised",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_137",
+    "name": "Ordenhar Vaca",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cow_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "milk",
+        "qty": 4
+      },
+      {
+        "item": "cow_raised",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_138",
+    "name": "Bater Manteiga",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "milk",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "butter",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_139",
+    "name": "Curar Queijo",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "milk",
+        "qty": 4
+      },
+      {
+        "item": "salt",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cheese",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_140",
+    "name": "Tosquiar Ovelha",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sheep_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wool",
+        "qty": 3
+      },
+      {
+        "item": "sheep_raised",
+        "qty": 1
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_141",
+    "name": "Coletar Penas",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "chicken_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "feather",
+        "qty": 5
+      },
+      {
+        "item": "chicken_raised",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "couro_142",
+    "name": "Curtir Couro",
+    "description": "",
+    "category": "couro",
+    "station": "tannery",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "hide",
+        "qty": 1
+      },
+      {
+        "item": "salt",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "couro_143",
+    "name": "Cortar Tiras de Couro",
+    "description": "",
+    "category": "couro",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather_strap",
+        "qty": 4
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "couro_144",
+    "name": "Costurar Botas de Couro",
+    "description": "",
+    "category": "couro",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 3
+      },
+      {
+        "item": "leather_strap",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather_boots",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "couro_145",
+    "name": "Costurar Armadura de Couro",
+    "description": "",
+    "category": "couro",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 6
+      },
+      {
+        "item": "leather_strap",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather_armor",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "textil_146",
+    "name": "Fiar Algodão",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cotton_harvest",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "thread",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_147",
+    "name": "Fiar Linho",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "flax_harvest",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "thread",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_148",
+    "name": "Fiar Lã",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wool",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "thread",
+        "qty": 3
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_149",
+    "name": "Tecer Tecido",
+    "description": "",
+    "category": "textil",
+    "station": "loom",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "thread",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cloth",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_150",
+    "name": "Tingir Tecido",
+    "description": "",
+    "category": "textil",
+    "station": "loom",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cloth",
+        "qty": 1
+      },
+      {
+        "item": "berries",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "dyed_cloth",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "textil_151",
+    "name": "Costurar Camisa",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cloth",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cloth_shirt",
+        "qty": 1
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_152",
+    "name": "Costurar Mochila",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cloth",
+        "qty": 4
+      },
+      {
+        "item": "leather",
+        "qty": 2
+      },
+      {
+        "item": "leather_strap",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "backpack",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "couro_153",
+    "name": "Costurar Cinto de Ferramentas",
+    "description": "",
+    "category": "couro",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 3
+      },
+      {
+        "item": "leather_strap",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "tool_belt",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "maquinas_154",
+    "name": "Montar Motor",
+    "description": "",
+    "category": "maquinas",
+    "station": "assembler",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_gear",
+        "qty": 4
+      },
+      {
+        "item": "metal_plate",
+        "qty": 4
+      },
+      {
+        "item": "lubricant",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "engine",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "maquinas_155",
+    "name": "Montar Gerador",
+    "description": "",
+    "category": "maquinas",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "engine",
+        "qty": 1
+      },
+      {
+        "item": "wire",
+        "qty": 6
+      },
+      {
+        "item": "metal_plate",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "generator",
+        "qty": 1
+      }
+    ],
+    "time": 45,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "maquinas_156",
+    "name": "Montar Trituradora",
+    "description": "",
+    "category": "maquinas",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_gear",
+        "qty": 6
+      },
+      {
+        "item": "metal_plate",
+        "qty": 6
+      },
+      {
+        "item": "engine",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crusher_machine",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "maquinas_157",
+    "name": "Montar Misturadora",
+    "description": "",
+    "category": "maquinas",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_gear",
+        "qty": 4
+      },
+      {
+        "item": "metal_plate",
+        "qty": 5
+      },
+      {
+        "item": "wire",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mixer_machine",
+        "qty": 1
+      }
+    ],
+    "time": 45,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "maquinas_158",
+    "name": "Montar Esteira Transportadora",
+    "description": "",
+    "category": "maquinas",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_gear",
+        "qty": 2
+      },
+      {
+        "item": "leather",
+        "qty": 2
+      },
+      {
+        "item": "plastic",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "conveyor_belt",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "maquinas_159",
+    "name": "Construir Núcleo de Fábrica",
+    "description": "",
+    "category": "maquinas",
+    "station": "factory",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "engine",
+        "qty": 2
+      },
+      {
+        "item": "generator",
+        "qty": 2
+      },
+      {
+        "item": "crusher_machine",
+        "qty": 1
+      },
+      {
+        "item": "mixer_machine",
+        "qty": 1
+      },
+      {
+        "item": "conveyor_belt",
+        "qty": 4
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "factory_core",
+        "qty": 1
+      }
+    ],
+    "time": 90,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "estacoes_160",
+    "name": "Construir Fogueira",
+    "description": "Constrói a estação \"Fogueira\".",
+    "category": "estacoes",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone",
+        "qty": 5
+      },
+      {
+        "item": "plank",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_campfire",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "estacoes_161",
+    "name": "Construir Bancada de Trabalho",
+    "description": "Constrói a estação \"Bancada de Trabalho\".",
+    "category": "estacoes",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 6
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_workbench",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "estacoes_162",
+    "name": "Construir Serraria",
+    "description": "Constrói a estação \"Serraria\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_sawmill",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_163",
+    "name": "Construir Forno de Carvão",
+    "description": "Constrói a estação \"Forno de Carvão\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone_brick",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_charcoal_kiln",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_164",
+    "name": "Construir Cortador de Pedra",
+    "description": "Constrói a estação \"Cortador de Pedra\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cobblestone",
+        "qty": 8
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_stonecutter",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "estacoes_165",
+    "name": "Construir Forno de Fundição",
+    "description": "Constrói a estação \"Forno de Fundição\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone_brick",
+        "qty": 15
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_furnace",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_166",
+    "name": "Construir Alto-Forno",
+    "description": "Constrói a estação \"Alto-Forno\".",
+    "category": "estacoes",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "brick",
+        "qty": 25
+      },
+      {
+        "item": "iron_ingot",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_blast_furnace",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "estacoes_167",
+    "name": "Construir Forja",
+    "description": "Constrói a estação \"Forja\".",
+    "category": "estacoes",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone_brick",
+        "qty": 10
+      },
+      {
+        "item": "iron_ingot",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_forge",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "estacoes_168",
+    "name": "Construir Bigorna",
+    "description": "Constrói a estação \"Bigorna\".",
+    "category": "estacoes",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 8
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_anvil_station",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "estacoes_169",
+    "name": "Construir Moinho de Vento",
+    "description": "Constrói a estação \"Moinho de Vento\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 15
+      },
+      {
+        "item": "cobblestone",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_windmill",
+        "qty": 1
+      }
+    ],
+    "time": 35,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_170",
+    "name": "Construir Forno de Padaria",
+    "description": "Constrói a estação \"Forno de Padaria\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "brick",
+        "qty": 15
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_oven",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_171",
+    "name": "Construir Bancada de Cozinha",
+    "description": "Constrói a estação \"Bancada de Cozinha\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 8
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_kitchen_counter",
+        "qty": 1
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "estacoes_172",
+    "name": "Construir Tear",
+    "description": "Constrói a estação \"Tear\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_loom",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_173",
+    "name": "Construir Curtume",
+    "description": "Constrói a estação \"Curtume\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 8
+      },
+      {
+        "item": "ceramic_pot",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_tannery",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_174",
+    "name": "Construir Prensa",
+    "description": "Constrói a estação \"Prensa\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 12
+      },
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_press",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "estacoes_175",
+    "name": "Construir Laboratório Químico",
+    "description": "Constrói a estação \"Laboratório Químico\".",
+    "category": "estacoes",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "glass",
+        "qty": 10
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_chemistry_lab",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "estacoes_176",
+    "name": "Construir Refinaria",
+    "description": "Constrói a estação \"Refinaria\".",
+    "category": "estacoes",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_plate",
+        "qty": 12
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 6
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_refinery",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "estacoes_177",
+    "name": "Construir Montadora",
+    "description": "Constrói a estação \"Montadora\".",
+    "category": "estacoes",
+    "station": "anvil_station",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_gear",
+        "qty": 10
+      },
+      {
+        "item": "metal_plate",
+        "qty": 10
+      },
+      {
+        "item": "wire",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_assembler",
+        "qty": 1
+      }
+    ],
+    "time": 70,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "estacoes_178",
+    "name": "Construir Fábrica",
+    "description": "Constrói a estação \"Fábrica\".",
+    "category": "estacoes",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 30
+      },
+      {
+        "item": "metal_gear",
+        "qty": 20
+      },
+      {
+        "item": "conveyor_belt",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_factory",
+        "qty": 1
+      }
+    ],
+    "time": 120,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "estacoes_179",
+    "name": "Construir Canteiro de Cultivo",
+    "description": "Constrói a estação \"Canteiro de Cultivo\".",
+    "category": "estacoes",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_farm_plot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "estacoes_180",
+    "name": "Construir Pasto",
+    "description": "Constrói a estação \"Pasto\".",
+    "category": "estacoes",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 6
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_pasture",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "estacoes_181",
+    "name": "Construir Poço",
+    "description": "Constrói a estação \"Poço\".",
+    "category": "estacoes",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone_brick",
+        "qty": 12
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_well",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "raros_182",
+    "name": "Lapidar Gema",
+    "description": "",
+    "category": "raros",
+    "station": "chemistry_lab",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "quartz",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cut_gem",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "raros_183",
+    "name": "Forjar Anel de Ouro",
+    "description": "",
+    "category": "raros",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "gold_ingot",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "golden_ring",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "raros_184",
+    "name": "Forjar Amuleto de Prata",
+    "description": "",
+    "category": "raros",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "silver_ingot",
+        "qty": 2
+      },
+      {
+        "item": "cut_gem",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "silver_amulet",
+        "qty": 1
+      }
+    ],
+    "time": 35,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "raros_185",
+    "name": "Forjar Lâmina Encantada",
+    "description": "",
+    "category": "raros",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_sword",
+        "qty": 1
+      },
+      {
+        "item": "gold_ingot",
+        "qty": 2
+      },
+      {
+        "item": "cut_gem",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "enchanted_blade",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "raros_186",
+    "name": "Forjar Martelo Primoroso",
+    "description": "",
+    "category": "raros",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 4
+      },
+      {
+        "item": "silver_ingot",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "masterwork_hammer",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "raros_187",
+    "name": "Sintetizar Diamante",
+    "description": "Submete carvão puro a calor e pressão extremos no laboratório químico até formar um diamante.",
+    "category": "raros",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "charcoal",
+        "qty": 6
+      }
+    ],
+    "outputs": [
+      {
+        "item": "diamond",
+        "qty": 1
+      }
+    ],
+    "time": 120,
+    "fuel": [
+      {
+        "item": "coal",
+        "qty": 4
+      }
+    ],
+    "energy": 3000,
+    "tier": 6
+  },
+  {
+    "id": "raros_188",
+    "name": "Montar Relíquia Ancestral",
+    "description": "",
+    "category": "raros",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "diamond",
+        "qty": 1
+      },
+      {
+        "item": "enchanted_blade",
+        "qty": 1
+      },
+      {
+        "item": "masterwork_hammer",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "ancient_relic",
+        "qty": 1
+      }
+    ],
+    "time": 180,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "raros_189",
+    "name": "Erguer Troféu do Artesão",
+    "description": "",
+    "category": "raros",
+    "station": "factory",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "ancient_relic",
+        "qty": 1
+      },
+      {
+        "item": "factory_core",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "trophy",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 6
+  },
+  {
+    "id": "coleta_190",
+    "name": "Coletar Erva Medicinal",
+    "description": "Coleta manual de Erva Medicinal.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "medicinal_herb",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "medicina_191",
+    "name": "Preparar Bandagem",
+    "description": "",
+    "category": "medicina",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cloth",
+        "qty": 1
+      },
+      {
+        "item": "medicinal_herb",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "bandage",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "medicina_192",
+    "name": "Preparar Pomada Curativa",
+    "description": "",
+    "category": "medicina",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "medicinal_herb",
+        "qty": 3
+      },
+      {
+        "item": "resin",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "healing_salve",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "iluminacao_193",
+    "name": "Fazer Tocha",
+    "description": "",
+    "category": "iluminacao",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "tool_handle",
+        "qty": 1
+      },
+      {
+        "item": "cloth",
+        "qty": 1
+      },
+      {
+        "item": "lamp_oil",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "torch",
+        "qty": 2
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "iluminacao_194",
+    "name": "Montar Lanterna a Óleo",
+    "description": "",
+    "category": "iluminacao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "glass",
+        "qty": 2
+      },
+      {
+        "item": "iron_ingot",
+        "qty": 1
+      },
+      {
+        "item": "lamp_oil",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "lantern",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "armas_195",
+    "name": "Talhar Arco de Madeira",
+    "description": "",
+    "category": "armas",
+    "station": "workbench",
+    "tools": [
+      "stone_hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 3
+      },
+      {
+        "item": "thread",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wooden_bow",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "armas_196",
+    "name": "Fabricar Flechas",
+    "description": "",
+    "category": "armas",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 1
+      },
+      {
+        "item": "flint",
+        "qty": 1
+      },
+      {
+        "item": "feather",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "arrow",
+        "qty": 5
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "ferramentas_197",
+    "name": "Montar Vara de Pesca",
+    "description": "",
+    "category": "ferramentas",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 2
+      },
+      {
+        "item": "thread",
+        "qty": 2
+      },
+      {
+        "item": "nail",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "fishing_rod",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_198",
+    "name": "Costurar Calça",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cloth",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cloth_pants",
+        "qty": 1
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_199",
+    "name": "Costurar Chapéu",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cloth",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cloth_hat",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "couro_200",
+    "name": "Costurar Luvas de Couro",
+    "description": "",
+    "category": "couro",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 2
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather_gloves",
+        "qty": 1
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_201",
+    "name": "Construir Parede de Pedra",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone_brick",
+        "qty": 8
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_wall",
+        "qty": 1
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_202",
+    "name": "Construir Piso de Pedra",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone_brick",
+        "qty": 8
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_floor",
+        "qty": 1
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_203",
+    "name": "Construir Parede de Tijolo",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "brick",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "brick_wall",
+        "qty": 1
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "construcao_204",
+    "name": "Construir Casa de Pedra",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "stone_wall",
+        "qty": 4
+      },
+      {
+        "item": "stone_floor",
+        "qty": 2
+      },
+      {
+        "item": "wooden_roof",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "stone_house",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "alimentos_205",
+    "name": "Cozinhar Sopa",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      },
+      {
+        "item": "medicinal_herb",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "soup",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_206",
+    "name": "Assar Bolo",
+    "description": "",
+    "category": "alimentos",
+    "station": "oven",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "flour",
+        "qty": 2
+      },
+      {
+        "item": "sugar",
+        "qty": 2
+      },
+      {
+        "item": "egg",
+        "qty": 2
+      },
+      {
+        "item": "butter",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cake",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "alimentos_207",
+    "name": "Assar Pão de Milho",
+    "description": "",
+    "category": "alimentos",
+    "station": "oven",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "corn_harvest",
+        "qty": 3
+      },
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "salt",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "corn_bread",
+        "qty": 1
+      }
+    ],
+    "time": 14,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_208",
+    "name": "Costurar Casaco de Lã",
+    "description": "",
+    "category": "textil",
+    "station": "loom",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "thread",
+        "qty": 6
+      },
+      {
+        "item": "cloth",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "wool_coat",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_209",
+    "name": "Usinar Componente de Precisão",
+    "description": "",
+    "category": "metalurgia",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "bronze_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "brass_knob",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "maquinas_210",
+    "name": "Montar Mecanismo de Relojoaria",
+    "description": "",
+    "category": "maquinas",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "brass_knob",
+        "qty": 3
+      },
+      {
+        "item": "metal_gear",
+        "qty": 2
+      },
+      {
+        "item": "cut_gem",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "clockwork",
+        "qty": 1
+      }
+    ],
+    "time": 35,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  }
+]

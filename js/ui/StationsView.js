@@ -1,0 +1,53 @@
+import { tierClass } from "./helpers.js";
+import { renderRecipeCard } from "./RecipeCard.js";
+
+export function renderStationsView(container, ctx) {
+  container.innerHTML = "";
+  const info = document.createElement("p");
+  info.className = "desc";
+  info.textContent = "Estações são necessárias para a maioria das receitas de processamento. Construa-as usando a receita correspondente.";
+  container.append(info);
+
+  const grid = document.createElement("div");
+  grid.className = "grid";
+
+  const sorted = [...ctx.data.stations].sort((a, b) => a.tier - b.tier);
+  for (const st of sorted) {
+    const built = ctx.state.isStationBuilt(st.id);
+    const card = document.createElement("div");
+    card.className = "card";
+
+    const title = document.createElement("div");
+    title.className = "card-title";
+    title.innerHTML = `<strong>${st.name}</strong>`;
+    const tier = document.createElement("span");
+    tier.className = `tier-chip ${tierClass(st.tier)}`;
+    tier.textContent = built ? "Construída" : `Tier ${st.tier}`;
+    title.append(tier);
+    card.append(title);
+
+    const desc = document.createElement("div");
+    desc.className = "desc";
+    desc.textContent = st.description;
+    card.append(desc);
+
+    const meta = document.createElement("div");
+    meta.className = "req-line";
+    meta.textContent = `Slots paralelos: ${st.parallelSlots} · Em uso: ${ctx.engine.activeJobsForStation(st.id)}`;
+    card.append(meta);
+
+    grid.append(card);
+  }
+  container.append(grid);
+
+  const heading = document.createElement("div");
+  heading.className = "section-heading";
+  heading.textContent = "Construir Estações";
+  container.append(heading);
+
+  const buildGrid = document.createElement("div");
+  buildGrid.className = "grid";
+  const buildRecipes = ctx.data.recipes.filter((r) => r.category === "estacoes");
+  for (const r of buildRecipes) buildGrid.append(renderRecipeCard(r, ctx));
+  container.append(buildGrid);
+}

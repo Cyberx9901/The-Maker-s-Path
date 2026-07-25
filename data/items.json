@@ -1,0 +1,3043 @@
+[
+  {
+    "id": "oak_log",
+    "name": "Tora de Carvalho",
+    "description": "Tronco recém-cortado de Carvalho.",
+    "category": "raw_material",
+    "subcategory": "wood",
+    "weight": 5,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "oak_plank",
+    "name": "Tábua de Carvalho",
+    "description": "Madeira serrada de Carvalho, pronta para construção e marcenaria.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "processed"
+    ],
+    "tool": null
+  },
+  {
+    "id": "oak_firewood",
+    "name": "Lenha de Carvalho",
+    "description": "Pedaços de Carvalho prontos para queimar.",
+    "category": "fuel",
+    "subcategory": "wood_fuel",
+    "weight": 1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "oak_charcoal",
+    "name": "Carvão Vegetal de Carvalho",
+    "description": "Carvão produzido pela carbonização lenta da madeira de Carvalho. Ótimo combustível e redutor metalúrgico.",
+    "category": "fuel",
+    "subcategory": "charcoal",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "metallurgy",
+      "charcoal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "pine_log",
+    "name": "Tora de Pinho",
+    "description": "Tronco recém-cortado de Pinho.",
+    "category": "raw_material",
+    "subcategory": "wood",
+    "weight": 5,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "pine_plank",
+    "name": "Tábua de Pinho",
+    "description": "Madeira serrada de Pinho, pronta para construção e marcenaria.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "processed"
+    ],
+    "tool": null
+  },
+  {
+    "id": "pine_firewood",
+    "name": "Lenha de Pinho",
+    "description": "Pedaços de Pinho prontos para queimar.",
+    "category": "fuel",
+    "subcategory": "wood_fuel",
+    "weight": 1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "pine_charcoal",
+    "name": "Carvão Vegetal de Pinho",
+    "description": "Carvão produzido pela carbonização lenta da madeira de Pinho. Ótimo combustível e redutor metalúrgico.",
+    "category": "fuel",
+    "subcategory": "charcoal",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "metallurgy",
+      "charcoal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "birch_log",
+    "name": "Tora de Bétula",
+    "description": "Tronco recém-cortado de Bétula.",
+    "category": "raw_material",
+    "subcategory": "wood",
+    "weight": 5,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "birch_plank",
+    "name": "Tábua de Bétula",
+    "description": "Madeira serrada de Bétula, pronta para construção e marcenaria.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "processed"
+    ],
+    "tool": null
+  },
+  {
+    "id": "birch_firewood",
+    "name": "Lenha de Bétula",
+    "description": "Pedaços de Bétula prontos para queimar.",
+    "category": "fuel",
+    "subcategory": "wood_fuel",
+    "weight": 1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "birch_charcoal",
+    "name": "Carvão Vegetal de Bétula",
+    "description": "Carvão produzido pela carbonização lenta da madeira de Bétula. Ótimo combustível e redutor metalúrgico.",
+    "category": "fuel",
+    "subcategory": "charcoal",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "metallurgy",
+      "charcoal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "plank",
+    "name": "Tábua",
+    "description": "Tábua de madeira genérica, obtida processando qualquer tábua específica.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 2,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "processed"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wood_pulp",
+    "name": "Polpa de Madeira",
+    "description": "Madeira triturada e misturada com água, matéria-prima do papel.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 1,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "paper",
+    "name": "Papel",
+    "description": "Folha fina obtida a partir da polpa de madeira prensada e seca.",
+    "category": "material",
+    "subcategory": "paper",
+    "weight": 0.1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "paper"
+    ],
+    "tool": null
+  },
+  {
+    "id": "tool_handle",
+    "name": "Cabo de Ferramenta",
+    "description": "Cabo de madeira talhado, base para montar ferramentas manuais.",
+    "category": "component",
+    "subcategory": "wood",
+    "weight": 1,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wooden_table",
+    "name": "Mesa de Madeira",
+    "description": "Mesa de Madeira construída em madeira na bancada de trabalho.",
+    "category": "furniture",
+    "subcategory": "wood",
+    "weight": 15,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "furniture",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wooden_chair",
+    "name": "Cadeira de Madeira",
+    "description": "Cadeira de Madeira construída em madeira na bancada de trabalho.",
+    "category": "furniture",
+    "subcategory": "wood",
+    "weight": 15,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "furniture",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wooden_cabinet",
+    "name": "Armário de Madeira",
+    "description": "Armário de Madeira construída em madeira na bancada de trabalho.",
+    "category": "furniture",
+    "subcategory": "wood",
+    "weight": 15,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "furniture",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "storage_chest",
+    "name": "Baú de Armazenamento",
+    "description": "Baú de Armazenamento construída em madeira na bancada de trabalho.",
+    "category": "furniture",
+    "subcategory": "wood",
+    "weight": 15,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "furniture",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wooden_wall",
+    "name": "Parede de Madeira",
+    "description": "Painel de madeira para construção de estruturas.",
+    "category": "building_part",
+    "subcategory": "wood",
+    "weight": 10,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "building",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wooden_floor",
+    "name": "Piso de Madeira",
+    "description": "Painel de piso de madeira.",
+    "category": "building_part",
+    "subcategory": "wood",
+    "weight": 10,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "building",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wooden_roof",
+    "name": "Telhado de Madeira",
+    "description": "Estrutura de telhado em madeira.",
+    "category": "building_part",
+    "subcategory": "wood",
+    "weight": 12,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "building",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "small_house",
+    "name": "Casa Pequena",
+    "description": "Uma construção completa montada a partir de paredes, piso e telhado.",
+    "category": "building",
+    "subcategory": "structure",
+    "weight": 200,
+    "value": 300,
+    "stackSize": 99,
+    "tags": [
+      "building",
+      "endgame"
+    ],
+    "tool": null
+  },
+  {
+    "id": "tree_sap",
+    "name": "Seiva de Árvore",
+    "description": "Seiva pegajosa extraída de troncos vivos.",
+    "category": "raw_material",
+    "subcategory": "wood",
+    "weight": 1,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "resin",
+    "name": "Resina",
+    "description": "Seiva endurecida e purificada, usada em vernizes e colas.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "tar",
+    "name": "Alcatrão",
+    "description": "Substância viscosa obtida da destilação seca de madeira, usada como lubrificante e impermeabilizante.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 1,
+    "value": 7,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "fuel"
+    ],
+    "tool": null
+  },
+  {
+    "id": "charcoal",
+    "name": "Carvão Vegetal",
+    "description": "Carvão vegetal genérico, obtido de qualquer tipo de madeira carbonizada.",
+    "category": "fuel",
+    "subcategory": "charcoal",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "metallurgy"
+    ],
+    "tool": null
+  },
+  {
+    "id": "stone",
+    "name": "Pedra Bruta",
+    "description": "Pedra recolhida diretamente de afloramentos rochosos.",
+    "category": "raw_material",
+    "subcategory": "stone",
+    "weight": 4,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "stone",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cobblestone",
+    "name": "Pedregulho",
+    "description": "Pedra quebrada em fragmentos manejáveis.",
+    "category": "material",
+    "subcategory": "stone",
+    "weight": 3,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "stone"
+    ],
+    "tool": null
+  },
+  {
+    "id": "stone_brick",
+    "name": "Tijolo de Pedra",
+    "description": "Bloco de pedra talhado com precisão para construção.",
+    "category": "material",
+    "subcategory": "stone",
+    "weight": 4,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "stone",
+      "building"
+    ],
+    "tool": null
+  },
+  {
+    "id": "gravel",
+    "name": "Cascalho",
+    "description": "Fragmentos finos de pedra, usados em concreto e filtragem.",
+    "category": "material",
+    "subcategory": "stone",
+    "weight": 2,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "stone"
+    ],
+    "tool": null
+  },
+  {
+    "id": "flint",
+    "name": "Sílex",
+    "description": "Pedra afiada usada para acender fogo e como ponta de ferramentas primitivas.",
+    "category": "raw_material",
+    "subcategory": "stone",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "stone",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "clay",
+    "name": "Argila",
+    "description": "Barro maleável coletado às margens de rios.",
+    "category": "raw_material",
+    "subcategory": "clay",
+    "weight": 3,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "brick",
+    "name": "Tijolo Cozido",
+    "description": "Argila endurecida no forno, material de construção resistente.",
+    "category": "material",
+    "subcategory": "clay",
+    "weight": 3,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "building"
+    ],
+    "tool": null
+  },
+  {
+    "id": "ceramic_pot",
+    "name": "Pote de Cerâmica",
+    "description": "Recipiente de argila cozida usado para armazenar líquidos e alimentos.",
+    "category": "tool",
+    "subcategory": "clay",
+    "weight": 2,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "container"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sand",
+    "name": "Areia",
+    "description": "Grãos finos de sílica coletados em praias e desertos.",
+    "category": "raw_material",
+    "subcategory": "sand",
+    "weight": 2,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "glass",
+    "name": "Vidro",
+    "description": "Areia fundida em alta temperatura, transparente e frágil.",
+    "category": "material",
+    "subcategory": "glass",
+    "weight": 1,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "glass"
+    ],
+    "tool": null
+  },
+  {
+    "id": "salt",
+    "name": "Sal",
+    "description": "Cristais minerais usados para conservar alimentos e em química.",
+    "category": "raw_material",
+    "subcategory": "mineral",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "quartz",
+    "name": "Quartzo",
+    "description": "Cristal mineral translúcido usado em joalheria e instrumentos de precisão.",
+    "category": "raw_material",
+    "subcategory": "mineral",
+    "weight": 1,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "gem"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sulfur",
+    "name": "Enxofre",
+    "description": "Mineral amarelo usado em pólvora e química.",
+    "category": "raw_material",
+    "subcategory": "mineral",
+    "weight": 1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "chemistry"
+    ],
+    "tool": null
+  },
+  {
+    "id": "saltpeter",
+    "name": "Salitre",
+    "description": "Mineral nitrogenado usado em pólvora e fertilizantes.",
+    "category": "raw_material",
+    "subcategory": "mineral",
+    "weight": 1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "chemistry"
+    ],
+    "tool": null
+  },
+  {
+    "id": "coal",
+    "name": "Carvão Mineral",
+    "description": "Combustível fóssil mineral extraído de veios subterrâneos.",
+    "category": "fuel",
+    "subcategory": "mineral_fuel",
+    "weight": 2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "mineral",
+      "metallurgy"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crude_oil",
+    "name": "Petróleo Bruto",
+    "description": "Líquido fóssil viscoso extraído do subsolo, base da petroquímica.",
+    "category": "raw_material",
+    "subcategory": "fossil",
+    "weight": 3,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "fuel"
+    ],
+    "tool": null
+  },
+  {
+    "id": "refined_oil",
+    "name": "Óleo Refinado",
+    "description": "Petróleo processado em derivados utilizáveis.",
+    "category": "material",
+    "subcategory": "fossil",
+    "weight": 2,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "chemistry"
+    ],
+    "tool": null
+  },
+  {
+    "id": "lamp_oil",
+    "name": "Óleo de Lamparina",
+    "description": "Combustível líquido leve para iluminação e máquinas simples.",
+    "category": "fuel",
+    "subcategory": "oil_fuel",
+    "weight": 1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "fuel"
+    ],
+    "tool": null
+  },
+  {
+    "id": "lubricant",
+    "name": "Lubrificante",
+    "description": "Óleo tratado para reduzir atrito em engrenagens e máquinas.",
+    "category": "material",
+    "subcategory": "fossil",
+    "weight": 1,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "machine"
+    ],
+    "tool": null
+  },
+  {
+    "id": "plastic",
+    "name": "Plástico",
+    "description": "Polímero sintético moldável, versátil na fabricação de componentes.",
+    "category": "material",
+    "subcategory": "polymer",
+    "weight": 1,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "gunpowder",
+    "name": "Pólvora",
+    "description": "Mistura explosiva de enxofre, salitre e carvão.",
+    "category": "material",
+    "subcategory": "chemistry",
+    "weight": 1,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "water",
+    "name": "Água",
+    "description": "Água limpa, essencial em incontáveis receitas.",
+    "category": "raw_material",
+    "subcategory": "liquid",
+    "weight": 1,
+    "value": 0,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "liquid"
+    ],
+    "tool": null
+  },
+  {
+    "id": "iron_ore",
+    "name": "Minério de Ferro",
+    "description": "Rocha rica em Ferro, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_iron_ore",
+    "name": "Minério de Ferro Triturado",
+    "description": "Minério de Ferro britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_iron",
+    "name": "Ferro Líquido",
+    "description": "Ferro fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "iron_ingot",
+    "name": "Lingote de Ferro",
+    "description": "Ferro resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "copper_ore",
+    "name": "Minério de Cobre",
+    "description": "Rocha rica em Cobre, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 7,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_copper_ore",
+    "name": "Minério de Cobre Triturado",
+    "description": "Minério de Cobre britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 9,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_copper",
+    "name": "Cobre Líquido",
+    "description": "Cobre fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 13,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "copper_ingot",
+    "name": "Lingote de Cobre",
+    "description": "Cobre resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 17,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "tin_ore",
+    "name": "Minério de Estanho",
+    "description": "Rocha rica em Estanho, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 9,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_tin_ore",
+    "name": "Minério de Estanho Triturado",
+    "description": "Minério de Estanho britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 11,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_tin",
+    "name": "Estanho Líquido",
+    "description": "Estanho fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "tin_ingot",
+    "name": "Lingote de Estanho",
+    "description": "Estanho resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 19,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "gold_ore",
+    "name": "Minério de Ouro",
+    "description": "Rocha rica em Ouro, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_gold_ore",
+    "name": "Minério de Ouro Triturado",
+    "description": "Minério de Ouro britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_gold",
+    "name": "Ouro Líquido",
+    "description": "Ouro fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 26,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "gold_ingot",
+    "name": "Lingote de Ouro",
+    "description": "Ouro resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "silver_ore",
+    "name": "Minério de Prata",
+    "description": "Rocha rica em Prata, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 16,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_silver_ore",
+    "name": "Minério de Prata Triturado",
+    "description": "Minério de Prata britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_silver",
+    "name": "Prata Líquido",
+    "description": "Prata fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "silver_ingot",
+    "name": "Lingote de Prata",
+    "description": "Prata resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 26,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "bronze_ingot",
+    "name": "Lingote de Bronze",
+    "description": "Liga de cobre e estanho, mais resistente que os metais puros.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "alloy",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "steel_ingot",
+    "name": "Lingote de Aço",
+    "description": "Liga de ferro e carvão temperada no alto-forno, extremamente resistente.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 35,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "alloy",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "metal_plate",
+    "name": "Chapa de Metal",
+    "description": "Lingote de metal martelado e achatado em uma chapa fina.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 2,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "metal_gear",
+    "name": "Engrenagem",
+    "description": "Engrenagem metálica de precisão, peça-chave de qualquer máquina.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 1,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component",
+      "machine"
+    ],
+    "tool": null
+  },
+  {
+    "id": "nail",
+    "name": "Prego",
+    "description": "Pequena haste de metal pontiaguda, essencial para carpintaria.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wire",
+    "name": "Fio de Metal",
+    "description": "Fio fino de metal, usado em componentes elétricos e mecânicos.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 0.2,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "stone_hammer",
+    "name": "Martelo de Pedra",
+    "description": "Ferramenta primitiva usada para quebrar pedra e montar outras ferramentas.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "tool"
+    ],
+    "tool": {
+      "maxDurability": 40,
+      "tier": 1
+    }
+  },
+  {
+    "id": "stone_axe",
+    "name": "Machado de Pedra",
+    "description": "Machado feito de pedra, corta madeira.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "axe"
+    ],
+    "tool": {
+      "maxDurability": 50,
+      "tier": 1
+    }
+  },
+  {
+    "id": "stone_pickaxe",
+    "name": "Picareta de Pedra",
+    "description": "Picareta feito de pedra, minera pedra e minérios.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "pickaxe"
+    ],
+    "tool": {
+      "maxDurability": 50,
+      "tier": 1
+    }
+  },
+  {
+    "id": "stone_hoe",
+    "name": "Enxada de Pedra",
+    "description": "Enxada feito de pedra, prepara a terra para plantio.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "hoe"
+    ],
+    "tool": {
+      "maxDurability": 50,
+      "tier": 1
+    }
+  },
+  {
+    "id": "iron_axe",
+    "name": "Machado de Ferro",
+    "description": "Machado feito de ferro, corta madeira.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "axe"
+    ],
+    "tool": {
+      "maxDurability": 120,
+      "tier": 3
+    }
+  },
+  {
+    "id": "iron_pickaxe",
+    "name": "Picareta de Ferro",
+    "description": "Picareta feito de ferro, minera pedra e minérios.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "pickaxe"
+    ],
+    "tool": {
+      "maxDurability": 120,
+      "tier": 3
+    }
+  },
+  {
+    "id": "iron_hoe",
+    "name": "Enxada de Ferro",
+    "description": "Enxada feito de ferro, prepara a terra para plantio.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "hoe"
+    ],
+    "tool": {
+      "maxDurability": 120,
+      "tier": 3
+    }
+  },
+  {
+    "id": "iron_sword",
+    "name": "Espada de Ferro",
+    "description": "Espada feito de ferro, arma corpo a corpo.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "sword"
+    ],
+    "tool": {
+      "maxDurability": 120,
+      "tier": 3
+    }
+  },
+  {
+    "id": "steel_axe",
+    "name": "Machado de Aço",
+    "description": "Machado feito de aço, corta madeira.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "axe"
+    ],
+    "tool": {
+      "maxDurability": 250,
+      "tier": 4
+    }
+  },
+  {
+    "id": "steel_pickaxe",
+    "name": "Picareta de Aço",
+    "description": "Picareta feito de aço, minera pedra e minérios.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "pickaxe"
+    ],
+    "tool": {
+      "maxDurability": 250,
+      "tier": 4
+    }
+  },
+  {
+    "id": "steel_hoe",
+    "name": "Enxada de Aço",
+    "description": "Enxada feito de aço, prepara a terra para plantio.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "hoe"
+    ],
+    "tool": {
+      "maxDurability": 250,
+      "tier": 4
+    }
+  },
+  {
+    "id": "steel_sword",
+    "name": "Espada de Aço",
+    "description": "Espada feito de aço, arma corpo a corpo.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 3,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "tool",
+      "sword"
+    ],
+    "tool": {
+      "maxDurability": 250,
+      "tier": 4
+    }
+  },
+  {
+    "id": "hammer",
+    "name": "Martelo",
+    "description": "Martelo de ferreiro, ferramenta essencial em forjas e bigornas.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 4,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "tool"
+    ],
+    "tool": {
+      "maxDurability": 150,
+      "tier": 2
+    }
+  },
+  {
+    "id": "wheat_seed",
+    "name": "Semente de Trigo",
+    "description": "Semente usada para plantar Trigo.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wheat_plant",
+    "name": "Planta de Trigo",
+    "description": "Trigo crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wheat_harvest",
+    "name": "Grão de Trigo",
+    "description": "Grão de Trigo, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "corn_seed",
+    "name": "Semente de Milho",
+    "description": "Semente usada para plantar Milho.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "corn_plant",
+    "name": "Planta de Milho",
+    "description": "Milho crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "corn_harvest",
+    "name": "Espiga de Milho",
+    "description": "Espiga de Milho, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cotton_seed",
+    "name": "Semente de Algodão",
+    "description": "Semente usada para plantar Algodão.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cotton_plant",
+    "name": "Planta de Algodão",
+    "description": "Algodão crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cotton_harvest",
+    "name": "Fibra de Algodão",
+    "description": "Fibra de Algodão, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "flax_seed",
+    "name": "Semente de Linho",
+    "description": "Semente usada para plantar Linho.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "flax_plant",
+    "name": "Planta de Linho",
+    "description": "Linho crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "flax_harvest",
+    "name": "Fibra de Linho",
+    "description": "Fibra de Linho, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sugarcane_seed",
+    "name": "Semente de Cana-de-Açúcar",
+    "description": "Semente usada para plantar Cana-de-Açúcar.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sugarcane_plant",
+    "name": "Planta de Cana-de-Açúcar",
+    "description": "Cana-de-Açúcar crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sugarcane_harvest",
+    "name": "Cana Colhida",
+    "description": "Cana Colhida, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "grape_seed",
+    "name": "Semente de Uva",
+    "description": "Semente usada para plantar Uva.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "grape_plant",
+    "name": "Planta de Uva",
+    "description": "Uva crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "grape_harvest",
+    "name": "Cacho de Uva",
+    "description": "Cacho de Uva, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "flour",
+    "name": "Farinha",
+    "description": "Farinha branca fina, moída a partir de grãos de trigo.",
+    "category": "material",
+    "subcategory": "food_ingredient",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "dough",
+    "name": "Massa de Pão",
+    "description": "Massa macia feita de farinha, água e sal.",
+    "category": "material",
+    "subcategory": "food_ingredient",
+    "weight": 1,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "bread",
+    "name": "Pão Simples",
+    "description": "Pão assado, macio e dourado por fora.",
+    "category": "food",
+    "subcategory": "baked",
+    "weight": 1,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "cooked"
+    ],
+    "tool": null
+  },
+  {
+    "id": "toasted_bread",
+    "name": "Pão Torrado",
+    "description": "Fatias de pão torradas até ficarem crocantes.",
+    "category": "food",
+    "subcategory": "baked",
+    "weight": 1,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "cooked"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sandwich",
+    "name": "Sanduíche Simples",
+    "description": "Duas fatias de pão torrado com um recheio básico.",
+    "category": "food",
+    "subcategory": "meal",
+    "weight": 1,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "meal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sandwich_deluxe",
+    "name": "Sanduíche Completo",
+    "description": "Sanduíche com queijo, carne e vegetais, uma refeição completa.",
+    "category": "food",
+    "subcategory": "meal",
+    "weight": 1,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "meal",
+      "advanced"
+    ],
+    "tool": null
+  },
+  {
+    "id": "feast_platter",
+    "name": "Banquete Festivo",
+    "description": "Um prato luxuoso reunindo os melhores ingredientes da fazenda, uma receita avançada de prestígio.",
+    "category": "food",
+    "subcategory": "meal",
+    "weight": 3,
+    "value": 120,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "meal",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sugar",
+    "name": "Açúcar",
+    "description": "Cristais doces extraídos da cana-de-açúcar.",
+    "category": "material",
+    "subcategory": "food_ingredient",
+    "weight": 1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "berries",
+    "name": "Frutas Silvestres",
+    "description": "Pequenas frutas doces colhidas de arbustos selvagens.",
+    "category": "raw_material",
+    "subcategory": "fruit",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "jam",
+    "name": "Geleia",
+    "description": "Frutas cozidas lentamente com açúcar até engrossar.",
+    "category": "food",
+    "subcategory": "preserve",
+    "weight": 1,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wine",
+    "name": "Vinho",
+    "description": "Suco de uva fermentado lentamente.",
+    "category": "food",
+    "subcategory": "beverage",
+    "weight": 1,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "beverage"
+    ],
+    "tool": null
+  },
+  {
+    "id": "vegetable",
+    "name": "Vegetais Variados",
+    "description": "Batatas, cenouras e legumes cultivados na horta.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 1,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "vegetable_stew",
+    "name": "Ensopado de Vegetais",
+    "description": "Vegetais cozidos lentamente em água e sal.",
+    "category": "food",
+    "subcategory": "meal",
+    "weight": 2,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "meal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cow_raised",
+    "name": "Vaca Criada",
+    "description": "Vaca criada no pasto, pronta para fornecer recursos.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "chicken_raised",
+    "name": "Galinha Criada",
+    "description": "Galinha criada no pasto, pronta para fornecer recursos.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "pig_raised",
+    "name": "Porco Criada",
+    "description": "Porco criada no pasto, pronta para fornecer recursos.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "sheep_raised",
+    "name": "Ovelha Criada",
+    "description": "Ovelha criada no pasto, pronta para fornecer recursos.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "raw_meat",
+    "name": "Carne Crua",
+    "description": "Carne fresca de animal abatido, precisa ser cozida antes de consumir.",
+    "category": "raw_material",
+    "subcategory": "meat",
+    "weight": 1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cooked_meat",
+    "name": "Carne Cozida",
+    "description": "Carne grelhada na fogueira, pronta para consumo.",
+    "category": "food",
+    "subcategory": "cooked",
+    "weight": 1,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "cooked"
+    ],
+    "tool": null
+  },
+  {
+    "id": "raw_fish",
+    "name": "Peixe Cru",
+    "description": "Peixe fresco pescado em rios e lagos.",
+    "category": "raw_material",
+    "subcategory": "fish",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "fish_cooked",
+    "name": "Peixe Grelhado",
+    "description": "Peixe grelhado na fogueira, leve e saboroso.",
+    "category": "food",
+    "subcategory": "cooked",
+    "weight": 1,
+    "value": 13,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "cooked"
+    ],
+    "tool": null
+  },
+  {
+    "id": "egg",
+    "name": "Ovo",
+    "description": "Ovo fresco de galinha.",
+    "category": "raw_material",
+    "subcategory": "animal_product",
+    "weight": 0.2,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "milk",
+    "name": "Leite",
+    "description": "Leite fresco de vaca.",
+    "category": "raw_material",
+    "subcategory": "animal_product",
+    "weight": 1,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "butter",
+    "name": "Manteiga",
+    "description": "Gordura do leite batida até solidificar.",
+    "category": "food",
+    "subcategory": "dairy",
+    "weight": 0.5,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cheese",
+    "name": "Queijo",
+    "description": "Leite curado e envelhecido até formar queijo.",
+    "category": "food",
+    "subcategory": "dairy",
+    "weight": 1,
+    "value": 16,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wool",
+    "name": "Lã",
+    "description": "Lã macia tosquiada de ovelhas.",
+    "category": "raw_material",
+    "subcategory": "fiber",
+    "weight": 0.5,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "fiber",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "hide",
+    "name": "Pele Crua",
+    "description": "Pele de animal recém-abatido, precisa ser curtida.",
+    "category": "raw_material",
+    "subcategory": "hide",
+    "weight": 2,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "feather",
+    "name": "Pena",
+    "description": "Pena leve de ave, usada em flechas e itens decorativos.",
+    "category": "raw_material",
+    "subcategory": "misc",
+    "weight": 0.05,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather",
+    "name": "Couro Curtido",
+    "description": "Pele tratada quimicamente no curtume, flexível e durável.",
+    "category": "material",
+    "subcategory": "leather",
+    "weight": 1,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "leather"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather_strap",
+    "name": "Tira de Couro",
+    "description": "Tira fina de couro usada para amarrar e reforçar equipamentos.",
+    "category": "component",
+    "subcategory": "leather",
+    "weight": 0.2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "leather",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather_boots",
+    "name": "Botas de Couro",
+    "description": "Botas resistentes feitas de couro curtido.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 2,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "equipment"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather_armor",
+    "name": "Armadura de Couro",
+    "description": "Peitoral de couro reforçado, proteção básica.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 5,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "equipment"
+    ],
+    "tool": null
+  },
+  {
+    "id": "thread",
+    "name": "Fio de Tecido",
+    "description": "Fibras torcidas em fio contínuo, pronto para tecer.",
+    "category": "material",
+    "subcategory": "textile",
+    "weight": 0.2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "textile"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cloth",
+    "name": "Tecido",
+    "description": "Pano tecido a partir de fios, base de roupas e sacos.",
+    "category": "material",
+    "subcategory": "textile",
+    "weight": 0.5,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "textile"
+    ],
+    "tool": null
+  },
+  {
+    "id": "dyed_cloth",
+    "name": "Tecido Tingido",
+    "description": "Tecido tingido com pigmentos naturais de frutas.",
+    "category": "material",
+    "subcategory": "textile",
+    "weight": 0.5,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "textile"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cloth_shirt",
+    "name": "Camisa de Tecido",
+    "description": "Camisa simples costurada em tecido.",
+    "category": "equipment",
+    "subcategory": "clothing",
+    "weight": 1,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "clothing"
+    ],
+    "tool": null
+  },
+  {
+    "id": "backpack",
+    "name": "Mochila",
+    "description": "Mochila de tecido reforçado com couro, aumenta a capacidade de carga.",
+    "category": "equipment",
+    "subcategory": "gear",
+    "weight": 2,
+    "value": 40,
+    "stackSize": 99,
+    "tags": [
+      "equipment"
+    ],
+    "tool": null
+  },
+  {
+    "id": "tool_belt",
+    "name": "Cinto de Ferramentas",
+    "description": "Cinto de couro com compartimentos para ferramentas.",
+    "category": "equipment",
+    "subcategory": "gear",
+    "weight": 1,
+    "value": 35,
+    "stackSize": 99,
+    "tags": [
+      "equipment"
+    ],
+    "tool": null
+  },
+  {
+    "id": "engine",
+    "name": "Motor",
+    "description": "Conjunto mecânico que converte combustível em movimento.",
+    "category": "machine_part",
+    "subcategory": "machine",
+    "weight": 20,
+    "value": 150,
+    "stackSize": 99,
+    "tags": [
+      "machine",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "generator",
+    "name": "Gerador",
+    "description": "Converte combustível em energia para alimentar máquinas.",
+    "category": "machine_part",
+    "subcategory": "machine",
+    "weight": 25,
+    "value": 180,
+    "stackSize": 99,
+    "tags": [
+      "machine",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crusher_machine",
+    "name": "Máquina Trituradora",
+    "description": "Automatiza a britagem de minérios e pedras em larga escala.",
+    "category": "machine",
+    "subcategory": "machine",
+    "weight": 40,
+    "value": 220,
+    "stackSize": 99,
+    "tags": [
+      "machine"
+    ],
+    "tool": null
+  },
+  {
+    "id": "mixer_machine",
+    "name": "Máquina Misturadora",
+    "description": "Automatiza a mistura de ingredientes em produção de alimentos e química.",
+    "category": "machine",
+    "subcategory": "machine",
+    "weight": 35,
+    "value": 200,
+    "stackSize": 99,
+    "tags": [
+      "machine"
+    ],
+    "tool": null
+  },
+  {
+    "id": "conveyor_belt",
+    "name": "Esteira Transportadora",
+    "description": "Move itens automaticamente entre estações de produção.",
+    "category": "machine_part",
+    "subcategory": "machine",
+    "weight": 10,
+    "value": 90,
+    "stackSize": 99,
+    "tags": [
+      "machine",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "factory_core",
+    "name": "Núcleo de Fábrica",
+    "description": "O núcleo definitivo que une motores, geradores e esteiras em uma fábrica automatizada — o topo absoluto da cadeia produtiva.",
+    "category": "machine",
+    "subcategory": "endgame",
+    "weight": 100,
+    "value": 1000,
+    "stackSize": 99,
+    "tags": [
+      "machine",
+      "endgame",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_campfire",
+    "name": "Fogueira",
+    "description": "Fogueira construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_workbench",
+    "name": "Bancada de Trabalho",
+    "description": "Bancada de Trabalho construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_sawmill",
+    "name": "Serraria",
+    "description": "Serraria construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_charcoal_kiln",
+    "name": "Forno de Carvão",
+    "description": "Forno de Carvão construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_stonecutter",
+    "name": "Cortador de Pedra",
+    "description": "Cortador de Pedra construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_furnace",
+    "name": "Forno de Fundição",
+    "description": "Forno de Fundição construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_blast_furnace",
+    "name": "Alto-Forno",
+    "description": "Alto-Forno construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 120,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_forge",
+    "name": "Forja",
+    "description": "Forja construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 90,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_anvil_station",
+    "name": "Bigorna",
+    "description": "Bigorna construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 90,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_windmill",
+    "name": "Moinho de Vento",
+    "description": "Moinho de Vento construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_oven",
+    "name": "Forno de Padaria",
+    "description": "Forno de Padaria construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_kitchen_counter",
+    "name": "Bancada de Cozinha",
+    "description": "Bancada de Cozinha construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_loom",
+    "name": "Tear",
+    "description": "Tear construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_tannery",
+    "name": "Curtume",
+    "description": "Curtume construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_press",
+    "name": "Prensa",
+    "description": "Prensa construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_chemistry_lab",
+    "name": "Laboratório Químico",
+    "description": "Laboratório Químico construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 120,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_refinery",
+    "name": "Refinaria",
+    "description": "Refinaria construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 120,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_assembler",
+    "name": "Montadora",
+    "description": "Montadora construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 150,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_factory",
+    "name": "Fábrica",
+    "description": "Fábrica construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 180,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_farm_plot",
+    "name": "Canteiro de Cultivo",
+    "description": "Canteiro de Cultivo construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_pasture",
+    "name": "Pasto",
+    "description": "Pasto construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_well",
+    "name": "Poço",
+    "description": "Poço construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cut_gem",
+    "name": "Gema Lapidada",
+    "description": "Quartzo lapidado com precisão, brilha intensamente.",
+    "category": "material",
+    "subcategory": "gem",
+    "weight": 0.2,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "gem",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "golden_ring",
+    "name": "Anel de Ouro",
+    "description": "Anel finamente trabalhado em ouro puro.",
+    "category": "equipment",
+    "subcategory": "jewelry",
+    "weight": 0.1,
+    "value": 150,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "jewelry"
+    ],
+    "tool": null
+  },
+  {
+    "id": "silver_amulet",
+    "name": "Amuleto de Prata",
+    "description": "Amuleto de prata cravejado com uma gema lapidada.",
+    "category": "equipment",
+    "subcategory": "jewelry",
+    "weight": 0.2,
+    "value": 220,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "jewelry"
+    ],
+    "tool": null
+  },
+  {
+    "id": "enchanted_blade",
+    "name": "Lâmina Encantada",
+    "description": "Espada de aço retrabalhada com ouro e uma gema, lendária entre os artesãos.",
+    "category": "equipment",
+    "subcategory": "weapon",
+    "weight": 4,
+    "value": 500,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "weapon",
+      "legendary"
+    ],
+    "tool": null
+  },
+  {
+    "id": "masterwork_hammer",
+    "name": "Martelo Primoroso",
+    "description": "Martelo de mestre ferreiro, forjado em aço e prata para durar gerações.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 5,
+    "value": 400,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "tool"
+    ],
+    "tool": {
+      "maxDurability": 600,
+      "tier": 5
+    }
+  },
+  {
+    "id": "diamond",
+    "name": "Diamante",
+    "description": "Carbono puro cristalizado sob calor e pressão extremos — o material mais raro e cobiçado.",
+    "category": "material",
+    "subcategory": "gem",
+    "weight": 0.1,
+    "value": 800,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "gem",
+      "endgame"
+    ],
+    "tool": null
+  },
+  {
+    "id": "ancient_relic",
+    "name": "Relíquia Ancestral",
+    "description": "Um artefato misterioso reunindo os materiais mais raros conhecidos pelo artesão. Símbolo máximo de maestria em produção.",
+    "category": "trophy",
+    "subcategory": "endgame",
+    "weight": 2,
+    "value": 2000,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "endgame",
+      "trophy"
+    ],
+    "tool": null
+  },
+  {
+    "id": "trophy",
+    "name": "Troféu do Artesão",
+    "description": "Um troféu concedido a quem domina toda a cadeia produtiva, do trigo à fábrica.",
+    "category": "trophy",
+    "subcategory": "endgame",
+    "weight": 5,
+    "value": 5000,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "endgame",
+      "trophy"
+    ],
+    "tool": null
+  },
+  {
+    "id": "medicinal_herb",
+    "name": "Erva Medicinal",
+    "description": "Planta silvestre com propriedades curativas.",
+    "category": "raw_material",
+    "subcategory": "herb",
+    "weight": 0.2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "medicine"
+    ],
+    "tool": null
+  },
+  {
+    "id": "bandage",
+    "name": "Bandagem",
+    "description": "Tira de tecido limpa usada para estancar ferimentos.",
+    "category": "consumable",
+    "subcategory": "medicine",
+    "weight": 0.2,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "medicine"
+    ],
+    "tool": null
+  },
+  {
+    "id": "healing_salve",
+    "name": "Pomada Curativa",
+    "description": "Pomada concentrada feita de ervas e resina.",
+    "category": "consumable",
+    "subcategory": "medicine",
+    "weight": 0.3,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "medicine"
+    ],
+    "tool": null
+  },
+  {
+    "id": "torch",
+    "name": "Tocha",
+    "description": "Cabo de madeira envolto em pano embebido em óleo, ilumina a escuridão.",
+    "category": "tool",
+    "subcategory": "light",
+    "weight": 0.5,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "light"
+    ],
+    "tool": {
+      "maxDurability": 30,
+      "tier": 1
+    }
+  },
+  {
+    "id": "lantern",
+    "name": "Lanterna a Óleo",
+    "description": "Lanterna de vidro e metal, iluminação estável e duradoura.",
+    "category": "tool",
+    "subcategory": "light",
+    "weight": 1,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "light"
+    ],
+    "tool": {
+      "maxDurability": 100,
+      "tier": 2
+    }
+  },
+  {
+    "id": "wooden_bow",
+    "name": "Arco de Madeira",
+    "description": "Arco simples talhado em madeira flexível com corda de fibra.",
+    "category": "equipment",
+    "subcategory": "weapon",
+    "weight": 2,
+    "value": 40,
+    "stackSize": 99,
+    "tags": [
+      "weapon"
+    ],
+    "tool": null
+  },
+  {
+    "id": "arrow",
+    "name": "Flecha",
+    "description": "Flecha com ponta de pedra ou metal e penas para estabilizar o voo.",
+    "category": "equipment",
+    "subcategory": "ammo",
+    "weight": 0.1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "weapon",
+      "ammo"
+    ],
+    "tool": null
+  },
+  {
+    "id": "fishing_rod",
+    "name": "Vara de Pesca",
+    "description": "Vara flexível com linha e anzol, melhora a coleta de peixes.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 1,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "tool"
+    ],
+    "tool": {
+      "maxDurability": 80,
+      "tier": 1
+    }
+  },
+  {
+    "id": "cloth_pants",
+    "name": "Calça de Tecido",
+    "description": "Calça simples costurada em tecido resistente.",
+    "category": "equipment",
+    "subcategory": "clothing",
+    "weight": 1,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "clothing"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cloth_hat",
+    "name": "Chapéu de Tecido",
+    "description": "Chapéu leve que protege do sol.",
+    "category": "equipment",
+    "subcategory": "clothing",
+    "weight": 0.3,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "clothing"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather_gloves",
+    "name": "Luvas de Couro",
+    "description": "Luvas reforçadas que protegem as mãos durante o trabalho pesado.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 0.5,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "equipment"
+    ],
+    "tool": null
+  },
+  {
+    "id": "stone_wall",
+    "name": "Parede de Pedra",
+    "description": "Parede robusta de tijolos de pedra.",
+    "category": "building_part",
+    "subcategory": "stone",
+    "weight": 30,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "building",
+      "stone"
+    ],
+    "tool": null
+  },
+  {
+    "id": "stone_floor",
+    "name": "Piso de Pedra",
+    "description": "Piso resistente de tijolos de pedra.",
+    "category": "building_part",
+    "subcategory": "stone",
+    "weight": 30,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "building",
+      "stone"
+    ],
+    "tool": null
+  },
+  {
+    "id": "brick_wall",
+    "name": "Parede de Tijolo",
+    "description": "Parede de tijolos cozidos, resistente ao fogo.",
+    "category": "building_part",
+    "subcategory": "brick",
+    "weight": 28,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "building"
+    ],
+    "tool": null
+  },
+  {
+    "id": "stone_house",
+    "name": "Casa de Pedra",
+    "description": "Construção durável de pedra, mais resistente que a casa de madeira.",
+    "category": "building",
+    "subcategory": "structure",
+    "weight": 400,
+    "value": 600,
+    "stackSize": 99,
+    "tags": [
+      "building",
+      "endgame"
+    ],
+    "tool": null
+  },
+  {
+    "id": "soup",
+    "name": "Sopa de Legumes",
+    "description": "Sopa quente feita de vegetais e ervas.",
+    "category": "food",
+    "subcategory": "meal",
+    "weight": 1,
+    "value": 16,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "meal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cake",
+    "name": "Bolo",
+    "description": "Bolo doce assado com farinha, açúcar, ovos e manteiga.",
+    "category": "food",
+    "subcategory": "baked",
+    "weight": 2,
+    "value": 35,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "meal",
+      "advanced"
+    ],
+    "tool": null
+  },
+  {
+    "id": "corn_bread",
+    "name": "Pão de Milho",
+    "description": "Pão denso feito de fubá de milho.",
+    "category": "food",
+    "subcategory": "baked",
+    "weight": 1,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "cooked"
+    ],
+    "tool": null
+  },
+  {
+    "id": "wool_coat",
+    "name": "Casaco de Lã",
+    "description": "Casaco quente tecido em lã grossa.",
+    "category": "equipment",
+    "subcategory": "clothing",
+    "weight": 2,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "clothing"
+    ],
+    "tool": null
+  },
+  {
+    "id": "brass_knob",
+    "name": "Componente de Precisão",
+    "description": "Peça de bronze usinada com alta precisão, usada em mecanismos delicados.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 0.5,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "clockwork",
+    "name": "Mecanismo de Relojoaria",
+    "description": "Conjunto intrincado de engrenagens pequenas e componentes de precisão.",
+    "category": "machine_part",
+    "subcategory": "machine",
+    "weight": 1,
+    "value": 80,
+    "stackSize": 99,
+    "tags": [
+      "machine",
+      "component",
+      "rare"
+    ],
+    "tool": null
+  }
+]

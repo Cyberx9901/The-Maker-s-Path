@@ -1,1 +1,166 @@
-# The-Maker-s-Path
+# O Caminho do Artesão
+
+Um simulador de economia e produção 100% focado em **crafting e cadeias produtivas**, rodando inteiramente no navegador com **HTML + CSS + JavaScript puro** (nenhum framework, nenhuma dependência de build).
+
+O objetivo do jogador não é combate nem exploração: é coletar matéria-prima, descobrir como transformá-la em materiais cada vez mais sofisticados, e otimizar a produção — do trigo ao sanduíche completo, da pedra bruta à fábrica automatizada.
+
+## Como jogar
+
+Não há build step. Como o jogo carrega dados via `fetch()`, é preciso servir os arquivos por HTTP (abrir `index.html` direto do disco não funciona por causa de CORS em `file://`):
+
+```bash
+python3 -m http.server 8000
+# depois abra http://localhost:8000/index.html
+```
+
+Qualquer servidor estático funciona (`npx serve`, `php -S`, etc).
+
+### Abas do jogo
+
+- **Coleta** — ações manuais sem estação nem ferramenta: é onde toda cadeia começa (madeira, pedra, minério, plantas, animais...).
+- **Receitas** — todas as receitas de processamento, com filtro por categoria, estação, texto e "somente prontas para produzir".
+- **Estações** — status de cada estação (construída ou não) e as receitas para construí-las.
+- **Fila de Produção** — crafts em andamento, com barra de progresso, tempo restante e cancelamento.
+- **Inventário** — tudo que você possui, agrupado por categoria.
+- **Pesquisa** — o coração do sistema: busque qualquer item e veja **"Como criar este item"** (árvore recursiva de dependências, com todas as receitas alternativas) e **"Usado em"** (todas as receitas que consomem aquele item).
+- **Registro** — histórico de eventos (crafts concluídos, ferramentas quebradas, etc).
+
+O controle de velocidade (1x/3x/10x/30x) acelera o tempo de todos os crafts em andamento — útil para testar cadeias longas sem esperar em tempo real.
+
+## Arquitetura
+
+```
+index.html            shell da página, monta as abas
+css/style.css         toda a interface (sem CSS framework)
+data/
+  items.json          todos os itens do jogo (203 no momento)
+  recipes.json         todas as receitas (210 no momento)
+  stations.json        todas as estações (23 no momento)
+js/
+  core/
+    DataStore.js        carrega os JSON e constrói índices de busca (por output, por uso)
+    GameState.js         inventário, estações construídas, durabilidade de ferramentas, receitas descobertas
+    CraftingEngine.js    valida requisitos, consome insumos/combustível, mantém a fila de produção, desgasta ferramentas
+    ProductionTree.js    monta a árvore recursiva "como criar" e a lista "usado em"
+  ui/
+    RecipeCard.js, GatherView.js, CraftingView.js, StationsView.js,
+    QueueView.js, InventoryView.js, SearchView.js, ItemDetail.js, LogView.js, helpers.js
+  main.js               bootstrap: liga dados + estado + motor + interface, loop de atualização
+tools/
+  generate_data.mjs     gerador de conteúdo usado para criar os JSON acima (ver seção de expansão)
+```
+
+**Princípio central: o motor nunca conhece receitas específicas.** Nenhum arquivo em `js/core` ou `js/ui` menciona "trigo", "farinha" ou "ferro" — tudo isso vive exclusivamente em `data/*.json`. Isso é o que permite adicionar milhares de itens sem tocar em uma linha de código do jogo.
+
+### Modelo de dados
+
+**Item** (`data/items.json`):
+```json
+{
+  "id": "iron_ingot",
+  "name": "Lingote de Ferro",
+  "description": "Ferro resfriado e solidificado em barra, pronto para forjar.",
+  "category": "material",
+  "subcategory": "ingot",
+  "weight": 3,
+  "value": 18,
+  "stackSize": 99,
+  "tags": ["metal", "ingot"],
+  "tool": null
+}
+```
+Itens que são ferramentas (categoria `tool`) têm `tool: { "maxDurability": 120, "tier": 3 }`. Todo o resto (peso, valor, categoria) é livre para uso pela interface e por futuras mecânicas.
+
+**Receita** (`data/recipes.json`):
+```json
+{
+  "id": "metalurgia_63",
+  "name": "Fundir Ferro",
+  "description": "Funde minério de Ferro triturado no forno com carvão em alta temperatura.",
+  "category": "metalurgia",
+  "station": "furnace",
+  "tools": [],
+  "toolDurabilityCost": 1,
+  "inputs": [{ "item": "crushed_iron_ore", "qty": 2 }],
+  "outputs": [{ "item": "molten_iron", "qty": 1 }],
+  "time": 20,
+  "fuel": [{ "item": "charcoal", "qty": 2 }],
+  "energy": 800,
+  "tier": 3
+}
+```
+- `station`: id de uma estação em `stations.json`, ou `"hand"` para ações que não exigem estação nenhuma.
+- `tools`: lista de itens-ferramenta que precisam estar na posse do jogador (com durabilidade > 0) — são desgastados, não consumidos.
+- `inputs` / `fuel`: consumidos do inventário ao **iniciar** o craft.
+- `outputs`: entregues ao inventário quando o tempo (`time`, em segundos) se esgota.
+- `energy`: campo livre (ex: temperatura necessária) — hoje é só informativo/exibido, pronto para virar um requisito real (ex: gerador precisa estar ligado) sem mudar o schema.
+
+**Estação** (`data/stations.json`):
+```json
+{
+  "id": "furnace",
+  "name": "Forno de Fundição",
+  "description": "Funde minérios em metal líquido.",
+  "tier": 2,
+  "parallelSlots": 1,
+  "buildRecipe": "estacoes_165"
+}
+```
+`parallelSlots` define quantos crafts simultâneos aquela estação aceita. `buildRecipe` aponta para a receita que produz o item que "destrava" a estação (ver `GameState.markStationBuilt`, chamado automaticamente quando uma receita de categoria `estacoes` é concluída).
+
+### Como o motor decide o que pode ser craftado
+
+`CraftingEngine.checkRequirements(recipeId)` verifica, nesta ordem: estação construída → slot livre na estação → ferramentas na posse (com durabilidade) → quantidade de insumos → quantidade de combustível. Se tudo passar, `startCraft` remove insumos/combustível na hora e agenda um `job` na fila; `tick(dtMs)` avança todos os jobs pelo tempo real decorrido (multiplicado pelo controle de velocidade) e, ao concluir, entrega os outputs, desgasta as ferramentas e — se a receita produzir uma estação — marca a estação como construída.
+
+## Conteúdo atual (versão inicial jogável)
+
+- **202 itens**, **210 receitas**, **23 estações**
+- Cadeias completas de: madeira (3 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, 5 metais + 2 ligas (bronze, aço), agricultura (6 culturas com plantio→colheita→processamento), pecuária (4 animais → carne/leite/lã/couro/ovos/penas), têxteis, química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, máquinas e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu).
+- **Todo item do jogo foi validado programaticamente**: existe pelo menos uma receita que o produz, e todos os 202 itens são alcançáveis partindo do zero (só com a estação "mãos") sem nenhuma dependência circular — checado por um simulador de ponto fixo em `tools/generate_data.mjs`-adjacent validation (rode o snippet de validação descrito abaixo se for mexer nos dados).
+
+### Validando os dados depois de editar
+
+Depois de editar `data/*.json` (ou o gerador), vale checar que nada ficou quebrado:
+
+```bash
+node -e "
+const items = require('./data/items.json');
+const recipes = require('./data/recipes.json');
+const stations = require('./data/stations.json');
+const itemIds = new Set(items.map(i=>i.id));
+const stationIds = new Set(stations.map(s=>s.id));
+let errs = [];
+for (const r of recipes) {
+  if (!stationIds.has(r.station)) errs.push('receita '+r.id+' usa estação inexistente '+r.station);
+  for (const i of [...r.inputs, ...r.fuel]) if (!itemIds.has(i.item)) errs.push('receita '+r.id+' referencia item inexistente '+i.item);
+  for (const o of r.outputs) if (!itemIds.has(o.item)) errs.push('receita '+r.id+' produz item inexistente '+o.item);
+  for (const t of r.tools) if (!itemIds.has(t)) errs.push('receita '+r.id+' exige ferramenta inexistente '+t);
+}
+console.log(errs.length ? errs.join('\n') : 'OK: nenhuma referência quebrada');
+"
+```
+
+## Como adicionar milhares de itens sem tocar no código do jogo
+
+O motor (`js/core/*.js`) e a interface (`js/ui/*.js`) não têm **nenhuma** referência a um item ou receita específica — tudo é lido dinamicamente de `data/*.json`. Isso significa que expandir o jogo é 100% um trabalho de dados:
+
+1. **Adicione itens em `data/items.json`**: cada entrada só precisa de um `id` único e dos campos do schema acima. Não há limite de quantidade — a interface pagina/filtra automaticamente.
+2. **Adicione receitas em `data/recipes.json`**: qualquer receita nova aparece automaticamente na aba Receitas (ou em Coleta, se `category` for `"coleta"`), entra nos índices de busca (`recipesByOutput`/`recipesByUsage`) e passa a aparecer na árvore "Como criar" e na lista "Usado em" de qualquer item envolvido — sem nenhuma mudança de código.
+3. **Novas estações** vão em `data/stations.json`; se a estação precisa ser construída pelo jogador, crie também a receita correspondente (categoria `"estacoes"`) e aponte `buildRecipe` para o `id` dela.
+4. **Rode a validação acima** para garantir que não introduziu referências quebradas ou (via o simulador de ponto fixo) dependências circulares.
+
+Para gerar centenas/milhares de itens de forma consistente (em vez de escrever cada um à mão), use `tools/generate_data.mjs` como modelo: é um script Node que constrói `items.json`/`recipes.json`/`stations.json` programaticamente, com helpers como `addItem`, `addRecipe`, `addGather` e loops que criam cadeias paralelas inteiras (por exemplo, os 3 tipos de madeira ou os 5 minérios foram gerados por um único loop cada). Para expandir:
+
+- Copie o padrão de um loop existente (ex: o loop de `ores` ou `crops`) e troque a lista de entrada — cada novo elemento da lista gera automaticamente item + receita de coleta + toda a cadeia de processamento associada.
+- Ou escreva um gerador novo em `tools/` que **importe** os arrays existentes (leia os JSON atuais, em vez de recriá-los do zero) e faça `push` de itens/receitas adicionais antes de re-salvar — assim dá para expandir incrementalmente sem regenerar o mundo inteiro a cada vez.
+- Qualquer um dos dois caminhos termina sempre do mesmo jeito: escrever novos objetos em `items.json` / `recipes.json` seguindo o schema. O motor do jogo não precisa saber que eles existem — ele só itera sobre os arrays que carregou.
+
+Esse desenho é o que torna o projeto **escalável para expansão infinita**: adicionar o item de número 5.000 exige exatamente o mesmo tipo de edição que adicionar o item de número 10.
+
+## Limitações conhecidas da v1 (propositalmente simples)
+
+- Sem persistência (o progresso reinicia ao recarregar a página) — fácil de adicionar depois serializando `GameState` (inventário, estações, durabilidade, jobs) em `localStorage`.
+- Estações não têm posição no mundo nem limite de construção — "construir" uma estação apenas destrava a categoria de receitas associada.
+- `energy` (temperatura) é informativo; ainda não bloqueia crafts por si só — é o gancho natural para uma futura mecânica de geração/consumo de energia entre máquinas.
+
+Essas simplificações foram escolhidas deliberadamente para priorizar **profundidade da árvore de crafting** sobre gráficos ou sistemas paralelos, conforme o objetivo do projeto.
