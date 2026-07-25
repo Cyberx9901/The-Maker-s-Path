@@ -13,6 +13,7 @@ import { renderSearchView } from "./ui/SearchView.js";
 import { renderLogView } from "./ui/LogView.js";
 import { renderSaveView } from "./ui/SaveView.js";
 import { renderItemDetail } from "./ui/ItemDetail.js";
+import { formatDuration } from "./ui/helpers.js";
 
 async function bootstrap() {
   const data = new DataStore();
@@ -23,7 +24,18 @@ async function bootstrap() {
   const tree = new ProductionTree(data);
 
   const existingSave = SaveManager.loadFromLocalStorage();
-  if (existingSave) SaveManager.applyState(existingSave, data, state, engine);
+  if (existingSave) {
+    SaveManager.applyState(existingSave, data, state, engine);
+    const offlineMs = Date.now() - new Date(existingSave.savedAt).getTime();
+    if (offlineMs > 1000) {
+      const { completedCount } = engine.fastForwardOffline(offlineMs);
+      if (completedCount > 0) {
+        state.addLog(
+          `Bem-vindo de volta! Você ficou offline por ${formatDuration(offlineMs)} — ${completedCount} tarefa(s) da fila de produção foram concluídas automaticamente nesse tempo.`
+        );
+      }
+    }
+  }
 
   const ctx = {
     data,

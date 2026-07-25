@@ -181,6 +181,49 @@ export class CraftingEngine {
     }
   }
 
+  /**
+   * Credita produção que teria acontecido enquanto o jogador estava fora
+   * (chamado uma vez, logo depois de carregar um save). `offlineRealMs` é o
+   * tempo real decorrido desde o último save; é multiplicado pela mesma
+   * `timeScale` salva, igual ao tick() normal. Para cada estação, consome
+   * esse tempo pela fila em ordem: completa quantas tarefas couberem
+   * (encadeando pra próxima da fila) e deixa a tarefa em andamento com o
+   * progresso parcial correto quando o tempo acaba no meio dela. Como cada
+   * fila tem no máximo 6 tarefas, o "ganho" por ficar offline é sempre
+   * limitado ao que já estava enfileirado — não dá pra acumular produção
+   * infinita só esperando.
+   */
+  fastForwardOffline(offlineRealMs) {
+    const gameMs = offlineRealMs * this.timeScale;
+    const completedRecipeNames = [];
+    if (gameMs <= 0) return { completedCount: 0, completedRecipeNames };
+
+    const stationIds = new Set(this.jobs.map((j) => j.station));
+    for (const stationId of stationIds) {
+      let remaining = gameMs;
+      const stationJobs = this.jobs.filter((j) => j.station === stationId);
+      for (const job of stationJobs) {
+        if (remaining <= 0) break;
+        const needed = job.totalTimeMs - job.elapsedMs;
+        if (remaining >= needed) {
+          remaining -= needed;
+          job.elapsedMs = job.totalTimeMs;
+          completedRecipeNames.push(this.data.getRecipe(job.recipeId).name);
+          this._completeJob(job);
+        } else {
+          job.status = "active";
+          job.elapsedMs += remaining;
+          remaining = 0;
+        }
+      }
+    }
+
+    this.jobs = this.jobs.filter((j) => !j.done);
+    for (const stationId of stationIds) this._promoteNextInQueue(stationId);
+    this._emit();
+    return { completedCount: completedRecipeNames.length, completedRecipeNames };
+  }
+
   _completeJob(job) {
     const recipe = this.data.getRecipe(job.recipeId);
     job.done = true;
