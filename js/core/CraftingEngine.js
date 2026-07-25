@@ -21,7 +21,6 @@ export class CraftingEngine {
     this.jobs = [];
     /** @type {Array<{recipeId: string, remainingCount: number}>} passos do plano do Módulo de Automação ainda não iniciados (aguardando dependências) */
     this.pendingAutomationSteps = [];
-    this.timeScale = 1;
     this.listeners = new Set();
   }
 
@@ -205,8 +204,14 @@ export class CraftingEngine {
    * `useAutomationModule` depois vai tentando iniciar conforme os recursos
    * ficam disponíveis. Simula um inventário "virtual" pra não mexer no
    * estado real durante o planejamento.
+   *
+   * `maxDepth` limita quantos níveis de insumo faltante o plano pode resolver
+   * (a receita alvo em si não conta como nível; seus insumos diretos que
+   * precisam ser craftados são o nível 1, os insumos desses são o nível 2,
+   * etc). Módulos mais baratos usam um `maxDepth` baixo; o padrão é
+   * ilimitado.
    */
-  planProduction(targetRecipeId, times) {
+  planProduction(targetRecipeId, times, maxDepth = Infinity) {
     const recipe = this.data.getRecipe(targetRecipeId);
     if (!recipe) return { ok: false, reasons: ["Receita desconhecida"], steps: [] };
 
@@ -216,21 +221,21 @@ export class CraftingEngine {
     let stepBudget = 3000;
     let failReason = null;
 
-    const ensureRecipeRuns = (r, timesToRun, visiting) => {
+    const ensureRecipeRuns = (r, timesToRun, visiting, depth) => {
       if (stepBudget <= 0) {
         failReason = failReason || "A cadeia necessária para automatizar essa receita é grande demais para planejar de uma vez.";
         return false;
       }
       if (r.station !== "hand" && !this.state.isStationBuilt(r.station)) {
         const stationItem = this.data.getStationBuildItem(r.station);
-        if (!stationItem || !ensureQty(stationItem, 1, visiting)) {
+        if (!stationItem || !ensureQty(stationItem, 1, visiting, depth + 1)) {
           failReason = failReason || `Falta construir a estação necessária para "${r.name}".`;
           return false;
         }
       }
       for (const toolId of r.tools) {
         if (!this.state.hasUsableTool(toolId) && getVQty(toolId) < 1) {
-          if (!ensureQty(toolId, 1, visiting)) {
+          if (!ensureQty(toolId, 1, visiting, depth + 1)) {
             const toolItem = this.data.getItem(toolId);
             failReason = failReason || `Falta a ferramenta "${toolItem ? toolItem.name : toolId}".`;
             return false;
@@ -238,10 +243,10 @@ export class CraftingEngine {
         }
       }
       for (const inp of r.inputs) {
-        if (!ensureQty(inp.item, getVQty(inp.item) + inp.qty * timesToRun, visiting)) return false;
+        if (!ensureQty(inp.item, getVQty(inp.item) + inp.qty * timesToRun, visiting, depth + 1)) return false;
       }
       for (const f of r.fuel) {
-        if (!ensureQty(f.item, getVQty(f.item) + f.qty * timesToRun, visiting)) return false;
+        if (!ensureQty(f.item, getVQty(f.item) + f.qty * timesToRun, visiting, depth + 1)) return false;
       }
       for (const inp of r.inputs) virtualQty.set(inp.item, getVQty(inp.item) - inp.qty * timesToRun);
       for (const f of r.fuel) virtualQty.set(f.item, getVQty(f.item) - f.qty * timesToRun);
@@ -251,9 +256,14 @@ export class CraftingEngine {
       return true;
     };
 
-    const ensureQty = (itemId, qty, visiting) => {
+    const ensureQty = (itemId, qty, visiting, depth) => {
       if (getVQty(itemId) >= qty) return true;
       if (visiting.has(itemId)) return false;
+      if (depth > maxDepth) {
+        const item = this.data.getItem(itemId);
+        failReason = failReason || `Falta "${item ? item.name : itemId}" e essa versão do módulo só resolve até ${maxDepth} nível(is) de dependência.`;
+        return false;
+      }
       const r = this._pickBestRecipeForItem(itemId);
       if (!r) {
         const item = this.data.getItem(itemId);
@@ -265,10 +275,10 @@ export class CraftingEngine {
       const missing = qty - getVQty(itemId);
       const outQty = r.outputs.find((o) => o.item === itemId)?.qty || 1;
       const runs = Math.ceil(missing / outQty);
-      return ensureRecipeRuns(r, runs, nextVisiting);
+      return ensureRecipeRuns(r, runs, nextVisiting, depth);
     };
 
-    const ok = ensureRecipeRuns(recipe, times, new Set());
+    const ok = ensureRecipeRuns(recipe, times, new Set(), 0);
     return { ok, steps, reasons: ok ? [] : [failReason || "Não foi possível montar um plano de produção."] };
   }
 
@@ -281,6 +291,9 @@ export class CraftingEngine {
    * inteiro roda em segundo plano conforme os recursos ficam prontos (cada
    * passo ainda respeita o tempo real de produção). É o único item do jogo
    * cujos jobs ignoram o limite de 6 na fila.
+   *
+   * `consumable.maxDepth`, se presente, limita a profundidade de resolução de
+   * dependências (versões baratas/iniciais do módulo só resolvem 1-2 níveis).
    */
   useAutomationModule(itemId, recipeId) {
     const item = this.data.getItem(itemId);
@@ -294,7 +307,8 @@ export class CraftingEngine {
     if (!recipe) return { ok: false, reasons: ["Receita desconhecida"] };
 
     const batchSize = item.consumable.batchSize || 1;
-    const plan = this.planProduction(recipeId, batchSize);
+    const maxDepth = item.consumable.maxDepth ?? Infinity;
+    const plan = this.planProduction(recipeId, batchSize, maxDepth);
     if (!plan.ok) return { ok: false, reasons: plan.reasons };
 
     this.state.useConsumableCharge(itemId);
@@ -374,7 +388,7 @@ export class CraftingEngine {
     const stationsToPromote = new Set();
     for (const job of this.jobs) {
       if (job.status !== "active") continue;
-      job.elapsedMs += dtMs * this.timeScale;
+      job.elapsedMs += dtMs;
       if (job.elapsedMs >= job.totalTimeMs) {
         this._completeJob(job);
         stationsToPromote.add(job.station);
@@ -392,8 +406,7 @@ export class CraftingEngine {
   /**
    * Credita produção que teria acontecido enquanto o jogador estava fora
    * (chamado uma vez, logo depois de carregar um save). `offlineRealMs` é o
-   * tempo real decorrido desde o último save; é multiplicado pela mesma
-   * `timeScale` salva, igual ao tick() normal. Para cada estação, consome
+   * tempo real decorrido desde o último save. Para cada estação, consome
    * esse tempo pela fila em ordem: completa quantas tarefas couberem
    * (encadeando pra próxima da fila) e deixa a tarefa em andamento com o
    * progresso parcial correto quando o tempo acaba no meio dela. Só processa
@@ -401,7 +414,7 @@ export class CraftingEngine {
    * offline que sobra além disso não gera produção extra.
    */
   fastForwardOffline(offlineRealMs) {
-    const gameMs = offlineRealMs * this.timeScale;
+    const gameMs = offlineRealMs;
     const completedRecipeNames = [];
     const producedItems = new Map(); // itemId -> qty total produzida
     if (gameMs <= 0) return { completedCount: 0, completedRecipeNames, producedItems };

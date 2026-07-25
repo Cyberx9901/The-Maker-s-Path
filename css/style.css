@@ -66,30 +66,6 @@ html, body {
   flex-wrap: wrap;
 }
 
-#speed-control {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-size: 0.85rem;
-  color: var(--text-dim);
-}
-
-.speed-btn {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  color: var(--text-dim);
-  padding: 0.2rem 0.55rem;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.8rem;
-}
-.speed-btn.active {
-  background: var(--accent);
-  color: #0b1520;
-  border-color: var(--accent);
-  font-weight: 600;
-}
-
 #tabs {
   display: flex;
   background: var(--bg-alt);

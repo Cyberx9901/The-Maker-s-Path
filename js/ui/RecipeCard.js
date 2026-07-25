@@ -90,14 +90,20 @@ export function renderRecipeCard(recipe, ctx) {
   });
   card.append(btn);
 
-  if (ctx.state.hasConsumableCharge("automation_module")) {
+  const automationModules = ctx.data.items.filter(
+    (it) => it.consumable && it.consumable.effect === "batch_craft" && ctx.state.hasConsumableCharge(it.id)
+  );
+  for (const modItem of automationModules) {
+    const batchSize = modItem.consumable.batchSize || 1;
+    const maxDepth = modItem.consumable.maxDepth;
+    const depthNote = Number.isFinite(maxDepth) ? ` (resolve até ${maxDepth} nível(is) de dependência)` : "";
     const autoBtn = document.createElement("button");
     autoBtn.className = "action-btn secondary";
     autoBtn.style.marginLeft = "0.5rem";
-    autoBtn.textContent = "Automatizar x10";
-    autoBtn.title = "Usa 1 Módulo de Automação para produzir 10x esta receita, resolvendo sozinho qualquer insumo em falta a partir do que você já tem.";
+    autoBtn.textContent = `Automatizar x${batchSize} (${modItem.name})`;
+    autoBtn.title = `Usa 1 ${modItem.name} para produzir ${batchSize}x esta receita, resolvendo sozinho qualquer insumo em falta a partir do que você já tem${depthNote}.`;
     autoBtn.addEventListener("click", () => {
-      const result = ctx.engine.useAutomationModule("automation_module", recipe.id);
+      const result = ctx.engine.useAutomationModule(modItem.id, recipe.id);
       if (!result.ok) {
         alert("Não foi possível automatizar:\n" + result.reasons.join("\n"));
       } else {

@@ -588,6 +588,32 @@ const stoneAxe = "stone_axe";
 const ironAxe = "iron_axe";
 const steelAxe = "steel_axe";
 
+// versão barata e bem inicial do Módulo de Automação (ver seção 13): amarrada
+// só com tábua, pedra e seiva, dá pra montar nos primeiros minutos de jogo.
+// Em troca de ser tão acessível, só resolve até 2 níveis de insumo faltante
+// (o módulo completo, de tier 8, resolve a cadeia inteira sem limite).
+const basicAutomationKit = addItem({
+  id: "basic_automation_kit",
+  name: "Kit de Automação Improvisado",
+  description: "Versão rudimentar do Módulo de Automação, amarrada com tábua, pedra e seiva. Só consegue resolver até 2 níveis de insumo em falta antes de se perder, mas já pode ser montado nos primeiros minutos de jogo.",
+  category: "consumable",
+  subcategory: "automation",
+  weight: 1,
+  value: 20,
+  tags: ["consumable", "automation"],
+  consumable: { charges: 1, effect: "batch_craft", batchSize: 5, maxDepth: 2 },
+});
+addRecipe({
+  name: "Amarrar Kit de Automação Improvisado",
+  description: "Monta um automatizador rudimentar com materiais básicos, sem precisar de nenhuma estação.",
+  category: "automacao",
+  station: "hand",
+  inputs: [{ item: "plank", qty: 2 }, { item: stone, qty: 2 }, { item: treeSap, qty: 1 }],
+  outputs: [{ item: basicAutomationKit, qty: 1 }],
+  time: 12,
+  tier: 1,
+});
+
 // ---------------------------------------------------------------------------
 // 5. AGRICULTURA — colheitas com ciclo plantar -> colher -> processar
 // ---------------------------------------------------------------------------

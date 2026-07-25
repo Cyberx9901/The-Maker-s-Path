@@ -1917,6 +1917,27 @@
     "consumable": null
   },
   {
+    "id": "basic_automation_kit",
+    "name": "Kit de Automação Improvisado",
+    "description": "Versão rudimentar do Módulo de Automação, amarrada com tábua, pedra e seiva. Só consegue resolver até 2 níveis de insumo em falta antes de se perder, mas já pode ser montado nos primeiros minutos de jogo.",
+    "category": "consumable",
+    "subcategory": "automation",
+    "weight": 1,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "consumable",
+      "automation"
+    ],
+    "tool": null,
+    "consumable": {
+      "charges": 1,
+      "effect": "batch_craft",
+      "batchSize": 5,
+      "maxDepth": 2
+    }
+  },
+  {
     "id": "wheat_seed",
     "name": "Semente de Trigo",
     "description": "Semente usada para plantar Trigo.",

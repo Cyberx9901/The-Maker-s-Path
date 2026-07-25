@@ -25,16 +25,14 @@ Qualquer servidor estático funciona (`npx serve`, `php -S`, etc).
 - **Pesquisa** — o coração do sistema: busque qualquer item e veja **"Como criar este item"** (árvore recursiva de dependências, com todas as receitas alternativas) e **"Usado em"** (todas as receitas que consomem aquele item).
 - **Registro** — histórico de eventos (crafts concluídos, ferramentas quebradas, etc).
 
-O controle de velocidade (1x/3x/10x/30x) acelera o tempo de todos os crafts em andamento — útil para testar cadeias longas sem esperar em tempo real.
-
 ## Arquitetura
 
 ```
 index.html            shell da página, monta as abas
 css/style.css         toda a interface (sem CSS framework)
 data/
-  items.json          todos os itens do jogo (289 no momento)
-  recipes.json         todas as receitas (303 no momento)
+  items.json          todos os itens do jogo (306 no momento)
+  recipes.json         todas as receitas (323 no momento)
   stations.json        todas as estações (28 no momento)
 js/
   core/
@@ -110,16 +108,17 @@ Itens que são ferramentas (categoria `tool`) têm `tool: { "maxDurability": 120
 
 ### Como o motor decide o que pode ser craftado
 
-`CraftingEngine.checkRequirements(recipeId)` verifica, nesta ordem: estação construída → slot livre na estação → ferramentas na posse (com durabilidade) → quantidade de insumos → quantidade de combustível. Se tudo passar, `startCraft` remove insumos/combustível na hora e agenda um `job` na fila; `tick(dtMs)` avança todos os jobs pelo tempo real decorrido (multiplicado pelo controle de velocidade) e, ao concluir, entrega os outputs, desgasta as ferramentas e — se a receita produzir uma estação — marca a estação como construída.
+`CraftingEngine.checkRequirements(recipeId)` verifica, nesta ordem: estação construída → slot livre na estação → ferramentas na posse (com durabilidade) → quantidade de insumos → quantidade de combustível. Se tudo passar, `startCraft` remove insumos/combustível na hora e agenda um `job` na fila; `tick(dtMs)` avança todos os jobs pelo tempo real decorrido e, ao concluir, entrega os outputs, desgasta as ferramentas e — se a receita produzir uma estação — marca a estação como construída. Não há controle de velocidade na interface: o tempo de produção sempre passa em tempo real (1:1).
 
 ## Conteúdo atual
 
-- **289 itens**, **303 receitas**, **28 estações**
-- Cadeias completas de: madeira (5 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, **10 metais** + 2 ligas (bronze, aço) + urânio (cadeia própria de enriquecimento), agricultura (9 culturas com plantio→colheita→processamento, incluindo café/cacau/arroz), pecuária (6 animais → carne/leite/lã/couro/ovos/penas/crina/mohair), têxteis (incluindo cashmere de luxo), química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, conjuntos completos de armadura (capacete/peitoral/perneira/botas em couro/ferro/aço/titânio), máquinas e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu) — e três tiers de tecnologia de ponta além disso:
+- **306 itens**, **323 receitas**, **28 estações**
+- Cadeias completas de: madeira (5 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, **10 metais** + 2 ligas (bronze, aço) + urânio (cadeia própria de enriquecimento), agricultura (9 culturas com plantio→colheita→processamento, incluindo café/cacau/arroz), pecuária (6 animais → carne/leite/lã/couro/ovos/penas/crina/mohair), têxteis (incluindo cashmere de luxo), química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, conjuntos completos de armadura (capacete/peitoral/perneira/botas em couro/ferro/aço/titânio), máquinas com peças reais (motor elétrico, braço robótico industrial, bomba de engrenagens, motor de combustão) e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu) — e três tiers de tecnologia de ponta além disso:
   - **Tier 7 — Eletrônica**: silício → wafer → placa de circuito → microchip → processador → computador.
   - **Tier 8 — Energia e Automação**: bateria, painel solar, braço robótico, drone, mega-fábrica.
   - **Tier 9-10 — Aeroespacial**: combustível de foguete, motor de foguete, satélite, estação espacial, e o troféu final **"Legado do Artesão"**.
-- **Todo item do jogo foi validado programaticamente**: existe pelo menos uma receita que o produz, e todos os 289 itens são alcançáveis partindo do zero (só com a estação "mãos") sem nenhuma dependência circular — checado por um simulador de ponto fixo (rode o snippet de validação descrito abaixo se for mexer nos dados).
+- **Consumíveis especiais**: o **Catalisador de Produção** (tier 8, 3 usos) aumenta temporariamente o limite de fila de todas as estações; o **Módulo de Automação** (tier 8, 1 uso) e o **Kit de Automação Improvisado** (tier 1, craftável só à mão nos primeiros minutos, 1 uso) programam um lote inteiro de uma receita de uma vez, resolvendo recursivamente qualquer insumo faltante a partir do que já está no inventário — o Kit resolve só até 2 níveis de dependência, o Módulo completo não tem limite. Os jobs desses planos são os únicos do jogo isentos do limite de 6 tarefas por fila.
+- **Todo item do jogo foi validado programaticamente**: existe pelo menos uma receita que o produz, e todos os itens são alcançáveis partindo do zero (só com a estação "mãos") sem nenhuma dependência circular — checado por um simulador de ponto fixo (rode o snippet de validação descrito abaixo se for mexer nos dados).
 
 ### Validando os dados depois de editar
 

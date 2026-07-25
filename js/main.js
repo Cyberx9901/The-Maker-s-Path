@@ -144,18 +144,6 @@ async function bootstrap() {
     modal.classList.remove("hidden");
   }
 
-  // --- controle de velocidade ---
-  for (const btn of document.querySelectorAll(".speed-btn")) {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".speed-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      engine.timeScale = Number(btn.dataset.speed);
-    });
-  }
-  // reflete a velocidade restaurada do save (se diferente do padrão 1x)
-  document.querySelectorAll(".speed-btn").forEach((b) => {
-    b.classList.toggle("active", Number(b.dataset.speed) === engine.timeScale);
-  });
 
   // --- salvamento automático ---
   const autosave = () => SaveManager.saveToLocalStorage(state, engine);

@@ -37,7 +37,6 @@ export function captureState(state, engine) {
       exempt: !!j.exempt,
     })),
     pendingAutomationSteps: engine.pendingAutomationSteps,
-    timeScale: engine.timeScale,
   };
 }
 
@@ -85,8 +84,6 @@ export function applyState(save, data, state, engine) {
   engine.pendingAutomationSteps = Array.isArray(save.pendingAutomationSteps)
     ? save.pendingAutomationSteps.filter((s) => s && data.getRecipe(s.recipeId) && s.remainingCount > 0)
     : [];
-
-  engine.timeScale = typeof save.timeScale === "number" ? save.timeScale : 1;
 }
 
 export function saveToLocalStorage(state, engine) {
