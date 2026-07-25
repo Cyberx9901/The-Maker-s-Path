@@ -32,6 +32,12 @@ export class CraftingEngine {
     for (const fn of this.listeners) fn();
   }
 
+  /** Gera um id de job novo e único (usado ao iniciar um craft e ao restaurar um save). */
+  generateJobId() {
+    jobCounter += 1;
+    return `job_${jobCounter}`;
+  }
+
   /** Quantos slots da estação estão ocupados por tarefas já em execução (não conta a fila de espera). */
   activeJobsForStation(stationId) {
     return this.jobs.filter((j) => j.station === stationId && j.status === "active").length;
@@ -114,10 +120,9 @@ export class CraftingEngine {
     for (const input of recipe.inputs) this.state.removeItem(input.item, input.qty);
     for (const fuel of recipe.fuel) this.state.removeItem(fuel.item, fuel.qty);
 
-    jobCounter += 1;
     const startsNow = this.stationHasFreeSlot(recipe.station);
     const job = {
-      id: `job_${jobCounter}`,
+      id: this.generateJobId(),
       recipeId,
       station: recipe.station,
       totalTimeMs: recipe.time * 1000,

@@ -2,6 +2,7 @@ import { DataStore } from "./core/DataStore.js";
 import { GameState } from "./core/GameState.js";
 import { CraftingEngine } from "./core/CraftingEngine.js";
 import { ProductionTree } from "./core/ProductionTree.js";
+import * as SaveManager from "./core/SaveManager.js";
 
 import { renderGatherView } from "./ui/GatherView.js";
 import { renderCraftingView } from "./ui/CraftingView.js";
@@ -10,6 +11,7 @@ import { renderQueueView, updateQueueProgressOnly } from "./ui/QueueView.js";
 import { renderInventoryView } from "./ui/InventoryView.js";
 import { renderSearchView } from "./ui/SearchView.js";
 import { renderLogView } from "./ui/LogView.js";
+import { renderSaveView } from "./ui/SaveView.js";
 import { renderItemDetail } from "./ui/ItemDetail.js";
 
 async function bootstrap() {
@@ -19,6 +21,9 @@ async function bootstrap() {
   const state = new GameState(data);
   const engine = new CraftingEngine(data, state);
   const tree = new ProductionTree(data);
+
+  const existingSave = SaveManager.loadFromLocalStorage();
+  if (existingSave) SaveManager.applyState(existingSave, data, state, engine);
 
   const ctx = {
     data,
@@ -37,6 +42,7 @@ async function bootstrap() {
     inventory: { el: document.getElementById("tab-inventory"), render: renderInventoryView },
     search: { el: document.getElementById("tab-search"), render: renderSearchView },
     log: { el: document.getElementById("tab-log"), render: renderLogView },
+    save: { el: document.getElementById("tab-save"), render: renderSaveView },
   };
 
   let activeTab = "gather";
@@ -100,6 +106,17 @@ async function bootstrap() {
       engine.timeScale = Number(btn.dataset.speed);
     });
   }
+  // reflete a velocidade restaurada do save (se diferente do padrão 1x)
+  document.querySelectorAll(".speed-btn").forEach((b) => {
+    b.classList.toggle("active", Number(b.dataset.speed) === engine.timeScale);
+  });
+
+  // --- salvamento automático ---
+  const autosave = () => SaveManager.saveToLocalStorage(state, engine);
+  engine.onChange(autosave);
+  setInterval(autosave, 5000);
+  window.addEventListener("beforeunload", autosave);
+  window.addEventListener("pagehide", autosave);
 
   // --- loop de atualização ---
   let lastTick = performance.now();
