@@ -69,11 +69,17 @@ export function renderRecipeCard(recipe, ctx) {
     reasonsBox.className = "req-line missing";
     reasonsBox.textContent = reasons[0] + (reasons.length > 1 ? ` (+${reasons.length - 1} outro(s))` : "");
     card.append(reasonsBox);
+  } else if (!ctx.engine.stationHasFreeSlot(recipe.station)) {
+    const busyBox = document.createElement("div");
+    busyBox.className = "req-line";
+    busyBox.textContent = "Estação ocupada — vai entrar na fila e começar automaticamente depois.";
+    card.append(busyBox);
   }
 
+  const willQueue = ok && !ctx.engine.stationHasFreeSlot(recipe.station);
   const btn = document.createElement("button");
   btn.className = "action-btn";
-  btn.textContent = "Produzir";
+  btn.textContent = willQueue ? "Adicionar à Fila" : "Produzir";
   btn.disabled = !ok;
   btn.addEventListener("click", () => {
     const result = ctx.engine.startCraft(recipe.id);

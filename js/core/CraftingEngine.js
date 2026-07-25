@@ -1,13 +1,20 @@
 // Motor de crafting: valida requisitos, mantém a fila de produção por
-// estação (com slots paralelos), consome insumos/combustível ao iniciar e
-// entrega os resultados + desgasta ferramentas ao concluir.
+// estação (com slots paralelos), consome insumos/combustível ao adicionar a
+// tarefa e entrega os resultados + desgasta ferramentas ao concluir.
+//
+// Toda tarefa nova entra sempre na fila (status "pending"). Assim que a
+// estação tiver um slot livre, o motor promove a tarefa mais antiga da fila
+// daquela estação para "active" e o cronômetro começa a contar — ou seja,
+// uma tarefa nunca roda ao mesmo tempo que a anterior na mesma estação além
+// da capacidade de slots paralelos da estação (a maioria tem só 1 slot, então
+// na prática é sempre sequencial: a próxima só começa quando a atual acaba).
 let jobCounter = 0;
 
 export class CraftingEngine {
   constructor(dataStore, gameState) {
     this.data = dataStore;
     this.state = gameState;
-    /** @type {Array<Job>} */
+    /** @type {Array<Job>} inclui tarefas "pending" (na fila) e "active" (rodando) */
     this.jobs = [];
     this.timeScale = 1;
     this.listeners = new Set();
@@ -22,12 +29,28 @@ export class CraftingEngine {
     for (const fn of this.listeners) fn();
   }
 
-  /** Quantos slots da estação estão ocupados por jobs não concluídos. */
+  /** Quantos slots da estação estão ocupados por tarefas já em execução (não conta a fila de espera). */
   activeJobsForStation(stationId) {
-    return this.jobs.filter((j) => j.station === stationId && !j.done).length;
+    return this.jobs.filter((j) => j.station === stationId && j.status === "active").length;
   }
 
-  /** Retorna { ok, reasons[] } explicando o que falta para iniciar a receita. */
+  /** Quantas tarefas estão esperando (na fila) por aquela estação. */
+  pendingJobsForStation(stationId) {
+    return this.jobs.filter((j) => j.station === stationId && j.status === "pending").length;
+  }
+
+  stationHasFreeSlot(stationId) {
+    const st = this.data.getStation(stationId);
+    const slots = st ? st.parallelSlots : 1;
+    return this.activeJobsForStation(stationId) < slots;
+  }
+
+  /**
+   * Retorna { ok, reasons[] } com o que falta para a receita poder ser
+   * adicionada (estação construída, ferramentas, insumos, combustível).
+   * Estação ocupada NÃO é motivo de falha — a tarefa simplesmente entra na
+   * fila e espera a vez dela.
+   */
   checkRequirements(recipeId) {
     const recipe = this.data.getRecipe(recipeId);
     const reasons = [];
@@ -36,12 +59,6 @@ export class CraftingEngine {
     if (!this.state.isStationBuilt(recipe.station)) {
       const st = this.data.getStation(recipe.station);
       reasons.push(`Requer estação: ${st ? st.name : recipe.station}`);
-    } else {
-      const st = this.data.getStation(recipe.station);
-      const slots = st ? st.parallelSlots : 1;
-      if (this.activeJobsForStation(recipe.station) >= slots) {
-        reasons.push(`Estação ocupada (${slots} slot(s) em uso)`);
-      }
     }
 
     for (const toolId of recipe.tools) {
@@ -79,18 +96,30 @@ export class CraftingEngine {
     for (const fuel of recipe.fuel) this.state.removeItem(fuel.item, fuel.qty);
 
     jobCounter += 1;
+    const startsNow = this.stationHasFreeSlot(recipe.station);
     const job = {
       id: `job_${jobCounter}`,
       recipeId,
       station: recipe.station,
       totalTimeMs: recipe.time * 1000,
       elapsedMs: 0,
+      status: startsNow ? "active" : "pending",
       done: false,
     };
     this.jobs.push(job);
-    this.state.addLog(`Iniciado: ${recipe.name}`);
+    this.state.addLog(startsNow ? `Iniciado: ${recipe.name}` : `Adicionado à fila: ${recipe.name}`);
     this._emit();
-    return { ok: true, job };
+    return { ok: true, job, queued: !startsNow };
+  }
+
+  /** Promove a tarefa mais antiga da fila de uma estação para "active", se houver slot livre. */
+  _promoteNextInQueue(stationId) {
+    if (!this.stationHasFreeSlot(stationId)) return;
+    const next = this.jobs.find((j) => j.station === stationId && j.status === "pending");
+    if (!next) return;
+    next.status = "active";
+    const recipe = this.data.getRecipe(next.recipeId);
+    this.state.addLog(`Iniciado: ${recipe.name}`);
   }
 
   cancelJob(jobId) {
@@ -98,11 +127,12 @@ export class CraftingEngine {
     if (idx === -1) return false;
     const job = this.jobs[idx];
     const recipe = this.data.getRecipe(job.recipeId);
-    // devolve os insumos e o combustível já consumidos (sem penalidade de cancelamento)
+    // devolve os insumos e o combustível já reservados (sem penalidade de cancelamento)
     for (const input of recipe.inputs) this.state.addItem(input.item, input.qty);
     for (const fuel of recipe.fuel) this.state.addItem(fuel.item, fuel.qty);
     this.jobs.splice(idx, 1);
     this.state.addLog(`Cancelado: ${recipe.name}`);
+    this._promoteNextInQueue(job.station);
     this._emit();
     return true;
   }
@@ -110,16 +140,19 @@ export class CraftingEngine {
   /** Chamado periodicamente (ex: a cada 100-250ms) com o delta em milissegundos reais. */
   tick(dtMs) {
     let changed = false;
+    const stationsToPromote = new Set();
     for (const job of this.jobs) {
-      if (job.done) continue;
+      if (job.status !== "active") continue;
       job.elapsedMs += dtMs * this.timeScale;
       if (job.elapsedMs >= job.totalTimeMs) {
         this._completeJob(job);
+        stationsToPromote.add(job.station);
         changed = true;
       }
     }
     if (changed) {
       this.jobs = this.jobs.filter((j) => !j.done);
+      for (const stationId of stationsToPromote) this._promoteNextInQueue(stationId);
       this._emit();
     }
   }
@@ -149,13 +182,21 @@ export class CraftingEngine {
   }
 
   getQueue() {
+    const waitingCount = new Map(); // station -> quantos "pending" já passamos, pra dar a posição na fila
     return this.jobs.map((j) => {
       const recipe = this.data.getRecipe(j.recipeId);
+      let queuePosition = null;
+      if (j.status === "pending") {
+        const n = (waitingCount.get(j.station) || 0) + 1;
+        waitingCount.set(j.station, n);
+        queuePosition = n;
+      }
       return {
         ...j,
         recipeName: recipe.name,
-        progress: Math.min(1, j.elapsedMs / j.totalTimeMs),
-        remainingMs: Math.max(0, j.totalTimeMs - j.elapsedMs),
+        progress: j.status === "pending" ? 0 : Math.min(1, j.elapsedMs / j.totalTimeMs),
+        remainingMs: j.status === "pending" ? j.totalTimeMs : Math.max(0, j.totalTimeMs - j.elapsedMs),
+        queuePosition,
       };
     });
   }

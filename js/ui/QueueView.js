@@ -10,44 +10,52 @@ export function renderQueueView(container, ctx) {
   }
 
   for (const job of jobs) {
-    const recipe = ctx.data.getRecipe(job.recipeId);
-    const card = document.createElement("div");
-    card.className = "job-card";
-    card.dataset.jobId = job.id;
-
-    const top = document.createElement("div");
-    top.className = "job-top";
-    const st = ctx.data.getStation(job.station);
-    top.innerHTML = `<span>${job.recipeName}</span><span>${st ? st.name : job.station}</span>`;
-    card.append(top);
-
-    const track = document.createElement("div");
-    track.className = "progress-track";
-    const fill = document.createElement("div");
-    fill.className = "progress-fill";
-    fill.style.width = `${(job.progress * 100).toFixed(1)}%`;
-    track.append(fill);
-    card.append(track);
-
-    const bottom = document.createElement("div");
-    bottom.className = "job-top";
-    bottom.style.marginTop = "0.35rem";
-    bottom.style.marginBottom = "0";
-    const remainingSpan = document.createElement("span");
-    remainingSpan.className = "req-line";
-    remainingSpan.textContent = `Restante: ${formatTime(job.remainingMs)}`;
-    const cancelBtn = document.createElement("button");
-    cancelBtn.className = "action-btn danger";
-    cancelBtn.textContent = "Cancelar";
-    cancelBtn.addEventListener("click", () => {
-      ctx.engine.cancelJob(job.id);
-      ctx.refreshAll();
-    });
-    bottom.append(remainingSpan, cancelBtn);
-    card.append(bottom);
-
-    container.append(card);
+    container.append(buildJobCard(job, ctx));
   }
+}
+
+function buildJobCard(job, ctx) {
+  const card = document.createElement("div");
+  card.className = "job-card";
+  card.dataset.jobId = job.id;
+  card.dataset.status = job.status;
+
+  const top = document.createElement("div");
+  top.className = "job-top";
+  const st = ctx.data.getStation(job.station);
+  top.innerHTML = `<span>${job.recipeName}</span><span>${st ? st.name : job.station}</span>`;
+  card.append(top);
+
+  const track = document.createElement("div");
+  track.className = "progress-track";
+  const fill = document.createElement("div");
+  fill.className = "progress-fill";
+  fill.style.width = `${(job.progress * 100).toFixed(1)}%`;
+  if (job.status === "pending") fill.style.opacity = "0.35";
+  track.append(fill);
+  card.append(track);
+
+  const bottom = document.createElement("div");
+  bottom.className = "job-top";
+  bottom.style.marginTop = "0.35rem";
+  bottom.style.marginBottom = "0";
+  const statusSpan = document.createElement("span");
+  statusSpan.className = "req-line";
+  statusSpan.textContent =
+    job.status === "pending"
+      ? `Na fila (posição ${job.queuePosition}) — aguardando estação liberar`
+      : `Restante: ${formatTime(job.remainingMs)}`;
+  const cancelBtn = document.createElement("button");
+  cancelBtn.className = "action-btn danger";
+  cancelBtn.textContent = "Cancelar";
+  cancelBtn.addEventListener("click", () => {
+    ctx.engine.cancelJob(job.id);
+    ctx.refreshAll();
+  });
+  bottom.append(statusSpan, cancelBtn);
+  card.append(bottom);
+
+  return card;
 }
 
 /** Atualização leve chamada a cada tick, sem reconstruir todo o DOM (evita "piscar" a UI). */
@@ -58,7 +66,11 @@ export function updateQueueProgressOnly(container, ctx) {
   const existingIds = new Set(existingCards.map((c) => c.dataset.jobId));
 
   const sameSet = jobIds.size === existingIds.size && [...jobIds].every((id) => existingIds.has(id));
-  if (!sameSet) {
+  const anyStatusChanged = jobs.some((j) => {
+    const card = container.querySelector(`.job-card[data-job-id="${j.id}"]`);
+    return !card || card.dataset.status !== j.status;
+  });
+  if (!sameSet || anyStatusChanged) {
     renderQueueView(container, ctx);
     return;
   }
@@ -68,7 +80,12 @@ export function updateQueueProgressOnly(container, ctx) {
     if (!card) continue;
     const fill = card.querySelector(".progress-fill");
     if (fill) fill.style.width = `${(job.progress * 100).toFixed(1)}%`;
-    const remainingSpan = card.querySelector(".job-top:last-child span:first-child");
-    if (remainingSpan) remainingSpan.textContent = `Restante: ${formatTime(job.remainingMs)}`;
+    const statusSpan = card.querySelector(".job-top:last-child span:first-child");
+    if (statusSpan) {
+      statusSpan.textContent =
+        job.status === "pending"
+          ? `Na fila (posição ${job.queuePosition}) — aguardando estação liberar`
+          : `Restante: ${formatTime(job.remainingMs)}`;
+    }
   }
 }
