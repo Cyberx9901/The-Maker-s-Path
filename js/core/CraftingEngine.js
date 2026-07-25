@@ -10,6 +10,9 @@
 // na prática é sempre sequencial: a próxima só começa quando a atual acaba).
 let jobCounter = 0;
 
+/** Máximo de tarefas (1 ativa + as que esperam) permitidas por estação ao mesmo tempo. */
+const MAX_QUEUE_PER_STATION = 6;
+
 export class CraftingEngine {
   constructor(dataStore, gameState) {
     this.data = dataStore;
@@ -39,6 +42,15 @@ export class CraftingEngine {
     return this.jobs.filter((j) => j.station === stationId && j.status === "pending").length;
   }
 
+  /** Total de tarefas (ativa + na fila) para uma estação, contra o limite MAX_QUEUE_PER_STATION. */
+  totalJobsForStation(stationId) {
+    return this.jobs.filter((j) => j.station === stationId).length;
+  }
+
+  get maxQueuePerStation() {
+    return MAX_QUEUE_PER_STATION;
+  }
+
   /**
    * Cada estação processa exatamente 1 tarefa por vez, sempre — mesmo que
    * `parallelSlots` nos dados declare mais de um slot. Isso garante que uma
@@ -51,9 +63,9 @@ export class CraftingEngine {
 
   /**
    * Retorna { ok, reasons[] } com o que falta para a receita poder ser
-   * adicionada (estação construída, ferramentas, insumos, combustível).
-   * Estação ocupada NÃO é motivo de falha — a tarefa simplesmente entra na
-   * fila e espera a vez dela.
+   * adicionada (estação construída, ferramentas, insumos, combustível, fila
+   * não cheia). Estação ocupada (mas com espaço na fila) NÃO é motivo de
+   * falha — a tarefa simplesmente entra na fila e espera a vez dela.
    */
   checkRequirements(recipeId) {
     const recipe = this.data.getRecipe(recipeId);
@@ -63,6 +75,9 @@ export class CraftingEngine {
     if (!this.state.isStationBuilt(recipe.station)) {
       const st = this.data.getStation(recipe.station);
       reasons.push(`Requer estação: ${st ? st.name : recipe.station}`);
+    } else if (this.totalJobsForStation(recipe.station) >= MAX_QUEUE_PER_STATION) {
+      const st = this.data.getStation(recipe.station);
+      reasons.push(`Fila cheia (${MAX_QUEUE_PER_STATION}/${MAX_QUEUE_PER_STATION}) em ${st ? st.name : recipe.station}`);
     }
 
     for (const toolId of recipe.tools) {
