@@ -183,6 +183,128 @@
     "tool": null
   },
   {
+    "id": "mahogany_log",
+    "name": "Tora de Mogno",
+    "description": "Tronco recém-cortado de Mogno.",
+    "category": "raw_material",
+    "subcategory": "wood",
+    "weight": 5,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "mahogany_plank",
+    "name": "Tábua de Mogno",
+    "description": "Madeira serrada de Mogno, pronta para construção e marcenaria.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "processed"
+    ],
+    "tool": null
+  },
+  {
+    "id": "mahogany_firewood",
+    "name": "Lenha de Mogno",
+    "description": "Pedaços de Mogno prontos para queimar.",
+    "category": "fuel",
+    "subcategory": "wood_fuel",
+    "weight": 1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "mahogany_charcoal",
+    "name": "Carvão Vegetal de Mogno",
+    "description": "Carvão produzido pela carbonização lenta da madeira de Mogno. Ótimo combustível e redutor metalúrgico.",
+    "category": "fuel",
+    "subcategory": "charcoal",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "metallurgy",
+      "charcoal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "ebony_log",
+    "name": "Tora de Ébano",
+    "description": "Tronco recém-cortado de Ébano.",
+    "category": "raw_material",
+    "subcategory": "wood",
+    "weight": 5,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "ebony_plank",
+    "name": "Tábua de Ébano",
+    "description": "Madeira serrada de Ébano, pronta para construção e marcenaria.",
+    "category": "material",
+    "subcategory": "wood",
+    "weight": 2,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "wood",
+      "processed"
+    ],
+    "tool": null
+  },
+  {
+    "id": "ebony_firewood",
+    "name": "Lenha de Ébano",
+    "description": "Pedaços de Ébano prontos para queimar.",
+    "category": "fuel",
+    "subcategory": "wood_fuel",
+    "weight": 1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "wood"
+    ],
+    "tool": null
+  },
+  {
+    "id": "ebony_charcoal",
+    "name": "Carvão Vegetal de Ébano",
+    "description": "Carvão produzido pela carbonização lenta da madeira de Ébano. Ótimo combustível e redutor metalúrgico.",
+    "category": "fuel",
+    "subcategory": "charcoal",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "metallurgy",
+      "charcoal"
+    ],
+    "tool": null
+  },
+  {
     "id": "plank",
     "name": "Tábua",
     "description": "Tábua de madeira genérica, obtida processando qualquer tábua específica.",
@@ -1048,6 +1170,311 @@
     "tool": null
   },
   {
+    "id": "aluminum_ore",
+    "name": "Minério de Alumínio",
+    "description": "Rocha rica em Alumínio, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_aluminum_ore",
+    "name": "Minério de Alumínio Triturado",
+    "description": "Minério de Alumínio britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_aluminum",
+    "name": "Alumínio Líquido",
+    "description": "Alumínio fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "aluminum_ingot",
+    "name": "Lingote de Alumínio",
+    "description": "Alumínio resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "titanium_ore",
+    "name": "Minério de Titânio",
+    "description": "Rocha rica em Titânio, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 28,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_titanium_ore",
+    "name": "Minério de Titânio Triturado",
+    "description": "Minério de Titânio britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_titanium",
+    "name": "Titânio Líquido",
+    "description": "Titânio fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 34,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "titanium_ingot",
+    "name": "Lingote de Titânio",
+    "description": "Titânio resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 38,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "nickel_ore",
+    "name": "Minério de Níquel",
+    "description": "Rocha rica em Níquel, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_nickel_ore",
+    "name": "Minério de Níquel Triturado",
+    "description": "Minério de Níquel britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 16,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_nickel",
+    "name": "Níquel Líquido",
+    "description": "Níquel fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "nickel_ingot",
+    "name": "Lingote de Níquel",
+    "description": "Níquel resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 24,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "platinum_ore",
+    "name": "Minério de Platina",
+    "description": "Rocha rica em Platina, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 40,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_platinum_ore",
+    "name": "Minério de Platina Triturado",
+    "description": "Minério de Platina britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 42,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_platinum",
+    "name": "Platina Líquido",
+    "description": "Platina fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 46,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "platinum_ingot",
+    "name": "Lingote de Platina",
+    "description": "Platina resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 50,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
+    "id": "lithium_ore",
+    "name": "Minério de Lítio",
+    "description": "Rocha rica em Lítio, extraída de veios minerais.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 5,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "crushed_lithium_ore",
+    "name": "Minério de Lítio Triturado",
+    "description": "Minério de Lítio britado, com maior superfície para fundição eficiente.",
+    "category": "material",
+    "subcategory": "ore",
+    "weight": 3,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "metal"
+    ],
+    "tool": null
+  },
+  {
+    "id": "molten_lithium",
+    "name": "Lítio Líquido",
+    "description": "Lítio fundido em altíssima temperatura, ainda incandescente.",
+    "category": "material",
+    "subcategory": "molten_metal",
+    "weight": 4,
+    "value": 24,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "molten"
+    ],
+    "tool": null
+  },
+  {
+    "id": "lithium_ingot",
+    "name": "Lingote de Lítio",
+    "description": "Lítio resfriado e solidificado em barra, pronto para forjar.",
+    "category": "material",
+    "subcategory": "ingot",
+    "weight": 3,
+    "value": 28,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "ingot"
+    ],
+    "tool": null
+  },
+  {
     "id": "bronze_ingot",
     "name": "Lingote de Bronze",
     "description": "Liga de cobre e estanho, mais resistente que os metais puros.",
@@ -1643,6 +2070,141 @@
     "tool": null
   },
   {
+    "id": "coffee_seed",
+    "name": "Semente de Café",
+    "description": "Semente usada para plantar Café.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "coffee_plant",
+    "name": "Planta de Café",
+    "description": "Café crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "coffee_harvest",
+    "name": "Grão de Café Verde",
+    "description": "Grão de Café Verde, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cocoa_seed",
+    "name": "Semente de Cacau",
+    "description": "Semente usada para plantar Cacau.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cocoa_plant",
+    "name": "Planta de Cacau",
+    "description": "Cacau crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cocoa_harvest",
+    "name": "Vagem de Cacau",
+    "description": "Vagem de Cacau, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "rice_seed",
+    "name": "Semente de Arroz",
+    "description": "Semente usada para plantar Arroz.",
+    "category": "raw_material",
+    "subcategory": "seed",
+    "weight": 0.1,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "seed",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "rice_plant",
+    "name": "Planta de Arroz",
+    "description": "Arroz crescendo no canteiro, pronto para a colheita.",
+    "category": "raw_material",
+    "subcategory": "plant",
+    "weight": 1,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "plant",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
+    "id": "rice_harvest",
+    "name": "Arroz em Casca",
+    "description": "Arroz em Casca, colhido e pronto para processamento.",
+    "category": "raw_material",
+    "subcategory": "crop",
+    "weight": 0.5,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "agriculture"
+    ],
+    "tool": null
+  },
+  {
     "id": "flour",
     "name": "Farinha",
     "description": "Farinha branca fina, moída a partir de grãos de trigo.",
@@ -1806,6 +2368,64 @@
     "tool": null
   },
   {
+    "id": "roasted_coffee",
+    "name": "Café Torrado",
+    "description": "Grãos de café torrados, prontos para moer.",
+    "category": "material",
+    "subcategory": "food_ingredient",
+    "weight": 0.5,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "coffee_drink",
+    "name": "Café Coado",
+    "description": "Bebida quente e estimulante, feita de café torrado moído e água.",
+    "category": "food",
+    "subcategory": "beverage",
+    "weight": 0.5,
+    "value": 16,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "beverage"
+    ],
+    "tool": null
+  },
+  {
+    "id": "chocolate",
+    "name": "Chocolate",
+    "description": "Cacau processado com açúcar e leite, uma iguaria doce e rica.",
+    "category": "food",
+    "subcategory": "preserve",
+    "weight": 0.5,
+    "value": 24,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cooked_rice",
+    "name": "Arroz Cozido",
+    "description": "Arroz descascado e cozido, acompanhamento básico e versátil.",
+    "category": "food",
+    "subcategory": "cooked",
+    "weight": 1,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "cooked"
+    ],
+    "tool": null
+  },
+  {
     "id": "vegetable",
     "name": "Vegetais Variados",
     "description": "Batatas, cenouras e legumes cultivados na horta.",
@@ -1884,6 +2504,36 @@
     "id": "sheep_raised",
     "name": "Ovelha Criada",
     "description": "Ovelha criada no pasto, pronta para fornecer recursos.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "horse_raised",
+    "name": "Cavalo Criada",
+    "description": "Cavalo criada no pasto, pronta para fornecer recursos.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "goat_raised",
+    "name": "Cabra Criada",
+    "description": "Cabra criada no pasto, pronta para fornecer recursos.",
     "category": "raw_material",
     "subcategory": "animal",
     "weight": 30,
@@ -2057,6 +2707,82 @@
     "tool": null
   },
   {
+    "id": "horsehair",
+    "name": "Crina de Cavalo",
+    "description": "Pelo longo e resistente da crina, usado em pincéis finos e cordas de instrumento.",
+    "category": "raw_material",
+    "subcategory": "fiber",
+    "weight": 0.1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "fiber",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "fine_brush",
+    "name": "Pincel Fino",
+    "description": "Pincel de precisão feito com crina de cavalo, usado em trabalhos delicados.",
+    "category": "tool",
+    "subcategory": "hand_tool",
+    "weight": 0.2,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "tool"
+    ],
+    "tool": {
+      "maxDurability": 60,
+      "tier": 2
+    }
+  },
+  {
+    "id": "goat_milk",
+    "name": "Leite de Cabra",
+    "description": "Leite de cabra, mais encorpado que o de vaca.",
+    "category": "raw_material",
+    "subcategory": "animal_product",
+    "weight": 1,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
+    "id": "goat_cheese",
+    "name": "Queijo de Cabra",
+    "description": "Queijo cremoso e forte, curado a partir do leite de cabra.",
+    "category": "food",
+    "subcategory": "dairy",
+    "weight": 1,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "food"
+    ],
+    "tool": null
+  },
+  {
+    "id": "mohair",
+    "name": "Mohair",
+    "description": "Fibra macia e brilhante tosquiada de cabras, matéria-prima de tecidos de luxo.",
+    "category": "raw_material",
+    "subcategory": "fiber",
+    "weight": 0.5,
+    "value": 9,
+    "stackSize": 99,
+    "tags": [
+      "fiber",
+      "raw"
+    ],
+    "tool": null
+  },
+  {
     "id": "leather",
     "name": "Couro Curtido",
     "description": "Pele tratada quimicamente no curtume, flexível e durável.",
@@ -2152,6 +2878,36 @@
     "stackSize": 99,
     "tags": [
       "textile"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cashmere_thread",
+    "name": "Fio de Mohair",
+    "description": "Fio fiado a partir de mohair, extremamente macio.",
+    "category": "material",
+    "subcategory": "textile",
+    "weight": 0.2,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "textile",
+      "luxury"
+    ],
+    "tool": null
+  },
+  {
+    "id": "cashmere_cloth",
+    "name": "Tecido de Cashmere",
+    "description": "Tecido de luxo, leve e extremamente macio, tecido a partir de mohair.",
+    "category": "material",
+    "subcategory": "textile",
+    "weight": 0.4,
+    "value": 35,
+    "stackSize": 99,
+    "tags": [
+      "textile",
+      "luxury"
     ],
     "tool": null
   },
@@ -3037,6 +3793,565 @@
       "machine",
       "component",
       "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "silicon",
+    "name": "Silício",
+    "description": "Silício purificado a partir da areia, base de toda a eletrônica.",
+    "category": "material",
+    "subcategory": "electronics",
+    "weight": 0.5,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "electronics"
+    ],
+    "tool": null
+  },
+  {
+    "id": "silicon_wafer",
+    "name": "Wafer de Silício",
+    "description": "Fatia fina e ultra-pura de silício cristalizado, base de todo circuito eletrônico.",
+    "category": "material",
+    "subcategory": "electronics",
+    "weight": 0.1,
+    "value": 40,
+    "stackSize": 99,
+    "tags": [
+      "electronics"
+    ],
+    "tool": null
+  },
+  {
+    "id": "titanium_plate",
+    "name": "Chapa de Titânio",
+    "description": "Chapa leve e extremamente resistente, usada em equipamentos de ponta.",
+    "category": "component",
+    "subcategory": "metal",
+    "weight": 1.5,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "metal",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "circuit_board",
+    "name": "Placa de Circuito",
+    "description": "Placa que interliga componentes eletrônicos através de trilhas de cobre.",
+    "category": "component",
+    "subcategory": "electronics",
+    "weight": 0.2,
+    "value": 55,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "microchip",
+    "name": "Microchip",
+    "description": "Circuito integrado com contatos de ouro, processa informação em escala minúscula.",
+    "category": "component",
+    "subcategory": "electronics",
+    "weight": 0.05,
+    "value": 90,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "processor_unit",
+    "name": "Unidade de Processamento",
+    "description": "Vários microchips combinados formam um processador completo.",
+    "category": "component",
+    "subcategory": "electronics",
+    "weight": 0.3,
+    "value": 220,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "computer",
+    "name": "Computador",
+    "description": "Máquina de processamento completa, com tela de vidro e chassi metálico.",
+    "category": "machine_part",
+    "subcategory": "electronics",
+    "weight": 5,
+    "value": 400,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "machine",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "uranium_ore",
+    "name": "Minério de Urânio",
+    "description": "Rocha radioativa rara, matéria-prima de combustível nuclear.",
+    "category": "raw_material",
+    "subcategory": "ore",
+    "weight": 6,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "ore",
+      "raw",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "enriched_uranium",
+    "name": "Urânio Enriquecido",
+    "description": "Urânio processado e concentrado, denso em energia e perigoso de manusear.",
+    "category": "material",
+    "subcategory": "nuclear",
+    "weight": 3,
+    "value": 300,
+    "stackSize": 99,
+    "tags": [
+      "nuclear",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "uranium_fuel_rod",
+    "name": "Vareta de Combustível Nuclear",
+    "description": "Urânio enriquecido encapsulado em titânio, pronto para gerar energia com segurança.",
+    "category": "component",
+    "subcategory": "nuclear",
+    "weight": 4,
+    "value": 500,
+    "stackSize": 99,
+    "tags": [
+      "nuclear",
+      "rare",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "battery",
+    "name": "Bateria",
+    "description": "Armazena energia elétrica para uso em máquinas móveis e portáteis.",
+    "category": "component",
+    "subcategory": "electronics",
+    "weight": 2,
+    "value": 70,
+    "stackSize": 99,
+    "tags": [
+      "electronics",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "solar_panel",
+    "name": "Painel Solar",
+    "description": "Converte luz solar em eletricidade, sem consumir combustível.",
+    "category": "machine_part",
+    "subcategory": "energy",
+    "weight": 8,
+    "value": 180,
+    "stackSize": 99,
+    "tags": [
+      "energy",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "robotic_arm",
+    "name": "Braço Robótico",
+    "description": "Braço mecânico programável, capaz de repetir tarefas de produção sozinho.",
+    "category": "machine_part",
+    "subcategory": "automation",
+    "weight": 15,
+    "value": 350,
+    "stackSize": 99,
+    "tags": [
+      "automation",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "drone",
+    "name": "Drone",
+    "description": "Veículo aéreo autônomo movido a bateria, usado para transporte e inspeção.",
+    "category": "machine",
+    "subcategory": "automation",
+    "weight": 6,
+    "value": 420,
+    "stackSize": 99,
+    "tags": [
+      "automation",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "mega_factory",
+    "name": "Mega-Fábrica",
+    "description": "Upgrade definitivo da fábrica: braços robóticos e energia solar automatizam toda a produção.",
+    "category": "machine",
+    "subcategory": "endgame",
+    "weight": 200,
+    "value": 3000,
+    "stackSize": 99,
+    "tags": [
+      "machine",
+      "endgame",
+      "rare",
+      "automation"
+    ],
+    "tool": null
+  },
+  {
+    "id": "rocket_fuel",
+    "name": "Combustível de Foguete",
+    "description": "Mistura líquida de alta energia, refinada para propulsão aeroespacial.",
+    "category": "fuel",
+    "subcategory": "rocket_fuel",
+    "weight": 2,
+    "value": 150,
+    "stackSize": 99,
+    "tags": [
+      "fuel",
+      "rare"
+    ],
+    "tool": null
+  },
+  {
+    "id": "rocket_engine",
+    "name": "Motor de Foguete",
+    "description": "Motor de altíssima performance, resistente a temperaturas extremas.",
+    "category": "machine_part",
+    "subcategory": "aerospace",
+    "weight": 40,
+    "value": 900,
+    "stackSize": 99,
+    "tags": [
+      "aerospace",
+      "rare",
+      "component"
+    ],
+    "tool": null
+  },
+  {
+    "id": "satellite",
+    "name": "Satélite",
+    "description": "Satélite artificial completo, pronto para ser lançado em órbita.",
+    "category": "machine",
+    "subcategory": "aerospace",
+    "weight": 60,
+    "value": 2500,
+    "stackSize": 99,
+    "tags": [
+      "aerospace",
+      "rare",
+      "endgame"
+    ],
+    "tool": null
+  },
+  {
+    "id": "space_station",
+    "name": "Estação Espacial",
+    "description": "A obra-prima definitiva: uma estação orbital completa, feita à mão, peça por peça.",
+    "category": "trophy",
+    "subcategory": "endgame",
+    "weight": 500,
+    "value": 10000,
+    "stackSize": 99,
+    "tags": [
+      "aerospace",
+      "endgame",
+      "rare",
+      "trophy"
+    ],
+    "tool": null
+  },
+  {
+    "id": "legacy_trophy",
+    "name": "Legado do Artesão",
+    "description": "O reconhecimento definitivo: da primeira semente de trigo à conquista do espaço, uma vida inteira de ofício em um único artefato.",
+    "category": "trophy",
+    "subcategory": "endgame",
+    "weight": 10,
+    "value": 50000,
+    "stackSize": 99,
+    "tags": [
+      "endgame",
+      "rare",
+      "trophy",
+      "legendary"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather_helmet",
+    "name": "Capacete de Couro",
+    "description": "Capacete feito de couro, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 6,
+    "value": 40,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather_chestplate",
+    "name": "Peitoral de Couro",
+    "description": "Peitoral feito de couro, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 6,
+    "value": 40,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "leather_leggings",
+    "name": "Perneira de Couro",
+    "description": "Perneira feito de couro, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 6,
+    "value": 40,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "iron_helmet",
+    "name": "Capacete de Ferro",
+    "description": "Capacete feito de ferro, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 9,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "iron_chestplate",
+    "name": "Peitoral de Ferro",
+    "description": "Peitoral feito de ferro, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 9,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "iron_leggings",
+    "name": "Perneira de Ferro",
+    "description": "Perneira feito de ferro, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 9,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "steel_helmet",
+    "name": "Capacete de Aço",
+    "description": "Capacete feito de aço, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 12,
+    "value": 80,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "steel_chestplate",
+    "name": "Peitoral de Aço",
+    "description": "Peitoral feito de aço, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 12,
+    "value": 80,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "steel_leggings",
+    "name": "Perneira de Aço",
+    "description": "Perneira feito de aço, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 12,
+    "value": 80,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "titanium_helmet",
+    "name": "Capacete de Titânio",
+    "description": "Capacete feito de titânio, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 21,
+    "value": 140,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "titanium_chestplate",
+    "name": "Peitoral de Titânio",
+    "description": "Peitoral feito de titânio, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 21,
+    "value": 140,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "titanium_leggings",
+    "name": "Perneira de Titânio",
+    "description": "Perneira feito de titânio, parte de um conjunto completo de proteção.",
+    "category": "equipment",
+    "subcategory": "armor",
+    "weight": 21,
+    "value": 140,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "armor"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_advanced_foundry",
+    "name": "Fundição Avançada",
+    "description": "Fundição Avançada construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 210,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_electronics_workshop",
+    "name": "Oficina de Eletrônica",
+    "description": "Oficina de Eletrônica construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 210,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_automation_lab",
+    "name": "Laboratório de Automação",
+    "description": "Laboratório de Automação construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 240,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_reactor",
+    "name": "Reator",
+    "description": "Reator construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 270,
+    "stackSize": 99,
+    "tags": [
+      "station"
+    ],
+    "tool": null
+  },
+  {
+    "id": "station_launch_pad",
+    "name": "Plataforma de Lançamento",
+    "description": "Plataforma de Lançamento construída, funciona como estação de produção quando montada.",
+    "category": "station",
+    "subcategory": "building",
+    "weight": 50,
+    "value": 270,
+    "stackSize": 99,
+    "tags": [
+      "station"
     ],
     "tool": null
   }

@@ -33,9 +33,9 @@ O controle de velocidade (1x/3x/10x/30x) acelera o tempo de todos os crafts em a
 index.html            shell da página, monta as abas
 css/style.css         toda a interface (sem CSS framework)
 data/
-  items.json          todos os itens do jogo (203 no momento)
-  recipes.json         todas as receitas (210 no momento)
-  stations.json        todas as estações (23 no momento)
+  items.json          todos os itens do jogo (289 no momento)
+  recipes.json         todas as receitas (303 no momento)
+  stations.json        todas as estações (28 no momento)
 js/
   core/
     DataStore.js        carrega os JSON e constrói índices de busca (por output, por uso)
@@ -112,11 +112,14 @@ Itens que são ferramentas (categoria `tool`) têm `tool: { "maxDurability": 120
 
 `CraftingEngine.checkRequirements(recipeId)` verifica, nesta ordem: estação construída → slot livre na estação → ferramentas na posse (com durabilidade) → quantidade de insumos → quantidade de combustível. Se tudo passar, `startCraft` remove insumos/combustível na hora e agenda um `job` na fila; `tick(dtMs)` avança todos os jobs pelo tempo real decorrido (multiplicado pelo controle de velocidade) e, ao concluir, entrega os outputs, desgasta as ferramentas e — se a receita produzir uma estação — marca a estação como construída.
 
-## Conteúdo atual (versão inicial jogável)
+## Conteúdo atual
 
-- **202 itens**, **210 receitas**, **23 estações**
-- Cadeias completas de: madeira (3 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, 5 metais + 2 ligas (bronze, aço), agricultura (6 culturas com plantio→colheita→processamento), pecuária (4 animais → carne/leite/lã/couro/ovos/penas), têxteis, química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, máquinas e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu).
-- **Todo item do jogo foi validado programaticamente**: existe pelo menos uma receita que o produz, e todos os 202 itens são alcançáveis partindo do zero (só com a estação "mãos") sem nenhuma dependência circular — checado por um simulador de ponto fixo em `tools/generate_data.mjs`-adjacent validation (rode o snippet de validação descrito abaixo se for mexer nos dados).
+- **289 itens**, **303 receitas**, **28 estações**
+- Cadeias completas de: madeira (5 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, **10 metais** + 2 ligas (bronze, aço) + urânio (cadeia própria de enriquecimento), agricultura (9 culturas com plantio→colheita→processamento, incluindo café/cacau/arroz), pecuária (6 animais → carne/leite/lã/couro/ovos/penas/crina/mohair), têxteis (incluindo cashmere de luxo), química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, conjuntos completos de armadura (capacete/peitoral/perneira/botas em couro/ferro/aço/titânio), máquinas e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu) — e três tiers de tecnologia de ponta além disso:
+  - **Tier 7 — Eletrônica**: silício → wafer → placa de circuito → microchip → processador → computador.
+  - **Tier 8 — Energia e Automação**: bateria, painel solar, braço robótico, drone, mega-fábrica.
+  - **Tier 9-10 — Aeroespacial**: combustível de foguete, motor de foguete, satélite, estação espacial, e o troféu final **"Legado do Artesão"**.
+- **Todo item do jogo foi validado programaticamente**: existe pelo menos uma receita que o produz, e todos os 289 itens são alcançáveis partindo do zero (só com a estação "mãos") sem nenhuma dependência circular — checado por um simulador de ponto fixo (rode o snippet de validação descrito abaixo se for mexer nos dados).
 
 ### Validando os dados depois de editar
 
@@ -157,9 +160,14 @@ Para gerar centenas/milhares de itens de forma consistente (em vez de escrever c
 
 Esse desenho é o que torna o projeto **escalável para expansão infinita**: adicionar o item de número 5.000 exige exatamente o mesmo tipo de edição que adicionar o item de número 10.
 
-## Limitações conhecidas da v1 (propositalmente simples)
+## Save, fila de produção e tempo offline
 
-- Sem persistência (o progresso reinicia ao recarregar a página) — fácil de adicionar depois serializando `GameState` (inventário, estações, durabilidade, jobs) em `localStorage`.
+- **Autosave** no `localStorage` a cada mudança e a cada 5s (mais ao fechar a aba). Aba **Salvar**: baixar o save (.json), copiar como base64, colar+carregar de volta.
+- Cada estação processa **1 tarefa por vez** (sempre sequencial), com fila de até **6 tarefas** (1 ativa + 5 esperando) por estação.
+- Ao recarregar, o jogo credita produção com base no tempo real que passou desde o último save, processando só o que já estava na fila (não inventa produção além disso), e mostra um resumo em modal do que foi concluído automaticamente.
+
+## Limitações conhecidas (propositalmente simples)
+
 - Estações não têm posição no mundo nem limite de construção — "construir" uma estação apenas destrava a categoria de receitas associada.
 - `energy` (temperatura) é informativo; ainda não bloqueia crafts por si só — é o gancho natural para uma futura mecânica de geração/consumo de energia entre máquinas.
 

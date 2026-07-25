@@ -105,6 +105,11 @@ addStation({ id: "factory", name: "Fábrica", description: "Produção industria
 addStation({ id: "farm_plot", name: "Canteiro de Cultivo", description: "Terra preparada para plantio de culturas.", tier: 1, parallelSlots: 4 });
 addStation({ id: "pasture", name: "Pasto", description: "Área para criação de animais.", tier: 1, parallelSlots: 4 });
 addStation({ id: "well", name: "Poço", description: "Fonte de água limpa.", tier: 1, parallelSlots: 1 });
+addStation({ id: "advanced_foundry", name: "Fundição Avançada", description: "Forno de altíssima temperatura para metais leves e refratários como titânio e alumínio.", tier: 7, parallelSlots: 1 });
+addStation({ id: "electronics_workshop", name: "Oficina de Eletrônica", description: "Bancada limpa e precisa para montar componentes eletrônicos.", tier: 7, parallelSlots: 1 });
+addStation({ id: "reactor", name: "Reator", description: "Instalação para enriquecer urânio e gerar energia em escala industrial.", tier: 9, parallelSlots: 1 });
+addStation({ id: "automation_lab", name: "Laboratório de Automação", description: "Monta e programa braços robóticos e drones.", tier: 8, parallelSlots: 1 });
+addStation({ id: "launch_pad", name: "Plataforma de Lançamento", description: "Estrutura para montar e lançar foguetes e satélites — o ápice da engenharia do artesão.", tier: 9, parallelSlots: 1 });
 
 // ---------------------------------------------------------------------------
 // Helpers genéricos de coleta (gather) — sem estação, sem insumo, tempo curto
@@ -130,6 +135,8 @@ const woodTypes = [
   { id: "oak", name: "Carvalho" },
   { id: "pine", name: "Pinho" },
   { id: "birch", name: "Bétula" },
+  { id: "mahogany", name: "Mogno" },
+  { id: "ebony", name: "Ébano" },
 ];
 
 for (const w of woodTypes) {
@@ -402,6 +409,11 @@ const ores = [
   { id: "tin", name: "Estanho", value: 9 },
   { id: "gold", name: "Ouro", value: 20 },
   { id: "silver", name: "Prata", value: 16 },
+  { id: "aluminum", name: "Alumínio", value: 12 },
+  { id: "titanium", name: "Titânio", value: 28 },
+  { id: "nickel", name: "Níquel", value: 14 },
+  { id: "platinum", name: "Platina", value: 40 },
+  { id: "lithium", name: "Lítio", value: 18 },
 ];
 
 for (const ore of ores) {
@@ -583,6 +595,9 @@ const crops = [
   { id: "flax", name: "Linho", grainName: "Fibra de Linho", isFiber: true },
   { id: "sugarcane", name: "Cana-de-Açúcar", grainName: "Cana Colhida", isSugar: true },
   { id: "grape", name: "Uva", grainName: "Cacho de Uva", isFruit: true },
+  { id: "coffee", name: "Café", grainName: "Grão de Café Verde" },
+  { id: "cocoa", name: "Cacau", grainName: "Vagem de Cacau" },
+  { id: "rice", name: "Arroz", grainName: "Arroz em Casca" },
 ];
 
 for (const c of crops) {
@@ -647,6 +662,17 @@ addRecipe({ name: "Cozinhar Geleia", category: "alimentos", station: "kitchen_co
 const wine = addItem({ id: "wine", name: "Vinho", description: "Suco de uva fermentado lentamente.", category: "food", subcategory: "beverage", weight: 1, value: 25, tags: ["food", "beverage"] });
 addRecipe({ name: "Fermentar Vinho", category: "alimentos", station: "press", inputs: [{ item: "grape_harvest", qty: 4 }], outputs: [{ item: wine, qty: 2 }], time: 40, tier: 3 });
 
+const roastedCoffee = addItem({ id: "roasted_coffee", name: "Café Torrado", description: "Grãos de café torrados, prontos para moer.", category: "material", subcategory: "food_ingredient", weight: 0.5, value: 10, tags: ["food"] });
+addRecipe({ name: "Torrar Café", category: "alimentos", station: "oven", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: "coffee_harvest", qty: 3 }], outputs: [{ item: roastedCoffee, qty: 2 }], time: 12, tier: 2 });
+const coffeeDrink = addItem({ id: "coffee_drink", name: "Café Coado", description: "Bebida quente e estimulante, feita de café torrado moído e água.", category: "food", subcategory: "beverage", weight: 0.5, value: 16, tags: ["food", "beverage"] });
+addRecipe({ name: "Coar Café", category: "alimentos", station: "kitchen_counter", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: roastedCoffee, qty: 1 }, { item: water, qty: 2 } ], outputs: [{ item: coffeeDrink, qty: 2 }], time: 8, tier: 2 });
+
+const chocolate = addItem({ id: "chocolate", name: "Chocolate", description: "Cacau processado com açúcar e leite, uma iguaria doce e rica.", category: "food", subcategory: "preserve", weight: 0.5, value: 24, tags: ["food"] });
+addRecipe({ name: "Produzir Chocolate", category: "alimentos", station: "kitchen_counter", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: "cocoa_harvest", qty: 3 }, { item: sugar, qty: 1 }, { item: "milk", qty: 1 } ], outputs: [{ item: chocolate, qty: 2 }], time: 15, tier: 3 });
+
+const cookedRice = addItem({ id: "cooked_rice", name: "Arroz Cozido", description: "Arroz descascado e cozido, acompanhamento básico e versátil.", category: "food", subcategory: "cooked", weight: 1, value: 10, tags: ["food", "cooked"] });
+addRecipe({ name: "Cozinhar Arroz", category: "alimentos", station: "kitchen_counter", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: "rice_harvest", qty: 2 }, { item: water, qty: 2 } ], outputs: [{ item: cookedRice, qty: 2 }], time: 12, tier: 2 });
+
 const vegetable = addItem({ id: "vegetable", name: "Vegetais Variados", description: "Batatas, cenouras e legumes cultivados na horta.", category: "raw_material", subcategory: "crop", weight: 1, value: 3, tags: ["food", "agriculture"] });
 addGather({ item: vegetable, name: "Vegetais Variados", time: 5, station: "farm_plot" });
 const vegetableStew = addItem({ id: "vegetable_stew", name: "Ensopado de Vegetais", description: "Vegetais cozidos lentamente em água e sal.", category: "food", subcategory: "meal", weight: 2, value: 18, tags: ["food", "meal"] });
@@ -660,6 +686,8 @@ const animals = [
   { id: "chicken", name: "Galinha" },
   { id: "pig", name: "Porco" },
   { id: "sheep", name: "Ovelha" },
+  { id: "horse", name: "Cavalo" },
+  { id: "goat", name: "Cabra" },
 ];
 for (const a of animals) {
   const raised = addItem({ id: `${a.id}_raised`, name: `${a.name} Criada`, description: `${a.name} criada no pasto, pronta para fornecer recursos.`, category: "raw_material", subcategory: "animal", weight: 30, value: 10, tags: ["animal", "raw"] });
@@ -693,6 +721,18 @@ const hide = addItem({ id: "hide", name: "Pele Crua", description: "Pele de anim
 const feather = addItem({ id: "feather", name: "Pena", description: "Pena leve de ave, usada em flechas e itens decorativos.", category: "raw_material", subcategory: "misc", weight: 0.05, value: 1, tags: ["raw"] });
 addRecipe({ name: "Coletar Penas", category: "pecuaria", station: "pasture", inputs: [{ item: "chicken_raised", qty: 1 }], outputs: [{ item: feather, qty: 5 }, { item: "chicken_raised", qty: 1 }], time: 4, tier: 1 });
 
+const horsehair = addItem({ id: "horsehair", name: "Crina de Cavalo", description: "Pelo longo e resistente da crina, usado em pincéis finos e cordas de instrumento.", category: "raw_material", subcategory: "fiber", weight: 0.1, value: 6, tags: ["fiber", "raw"] });
+addRecipe({ name: "Colher Crina de Cavalo", category: "pecuaria", station: "pasture", inputs: [{ item: "horse_raised", qty: 1 }], outputs: [{ item: horsehair, qty: 3 }, { item: "horse_raised", qty: 1 }], time: 5, tier: 1 });
+const fineBrush = addItem({ id: "fine_brush", name: "Pincel Fino", description: "Pincel de precisão feito com crina de cavalo, usado em trabalhos delicados.", category: "tool", subcategory: "hand_tool", weight: 0.2, value: 15, tags: ["tool"], tool: { maxDurability: 60, tier: 2 } });
+addRecipe({ name: "Montar Pincel Fino", category: "ferramentas", station: "workbench", inputs: [{ item: horsehair, qty: 4 }, { item: toolHandle, qty: 1 }], outputs: [{ item: fineBrush, qty: 1 }], time: 8, tier: 2 });
+
+const goatMilk = addItem({ id: "goat_milk", name: "Leite de Cabra", description: "Leite de cabra, mais encorpado que o de vaca.", category: "raw_material", subcategory: "animal_product", weight: 1, value: 4, tags: ["food", "raw"] });
+addRecipe({ name: "Ordenhar Cabra", category: "pecuaria", station: "pasture", inputs: [{ item: "goat_raised", qty: 1 }], outputs: [{ item: goatMilk, qty: 3 }, { item: "goat_raised", qty: 1 }], time: 5, tier: 1 });
+const goatCheese = addItem({ id: "goat_cheese", name: "Queijo de Cabra", description: "Queijo cremoso e forte, curado a partir do leite de cabra.", category: "food", subcategory: "dairy", weight: 1, value: 22, tags: ["food"] });
+addRecipe({ name: "Curar Queijo de Cabra", category: "alimentos", station: "kitchen_counter", inputs: [{ item: goatMilk, qty: 4 }, { item: salt, qty: 1 }], outputs: [{ item: goatCheese, qty: 1 }], time: 25, tier: 2 });
+const mohair = addItem({ id: "mohair", name: "Mohair", description: "Fibra macia e brilhante tosquiada de cabras, matéria-prima de tecidos de luxo.", category: "raw_material", subcategory: "fiber", weight: 0.5, value: 9, tags: ["fiber", "raw"] });
+addRecipe({ name: "Tosquiar Cabra", category: "pecuaria", station: "pasture", inputs: [{ item: "goat_raised", qty: 1 }], outputs: [{ item: mohair, qty: 2 }, { item: "goat_raised", qty: 1 }], time: 6, tier: 1 });
+
 const leather = addItem({ id: "leather", name: "Couro Curtido", description: "Pele tratada quimicamente no curtume, flexível e durável.", category: "material", subcategory: "leather", weight: 1, value: 14, tags: ["leather"] });
 addRecipe({ name: "Curtir Couro", category: "couro", station: "tannery", inputs: [{ item: hide, qty: 1 }, { item: salt, qty: 1 }, { item: water, qty: 1 }], outputs: [{ item: leather, qty: 1 }], time: 20, tier: 2 });
 const leatherStrap = addItem({ id: "leather_strap", name: "Tira de Couro", description: "Tira fina de couro usada para amarrar e reforçar equipamentos.", category: "component", subcategory: "leather", weight: 0.2, value: 4, tags: ["leather", "component"] });
@@ -715,6 +755,11 @@ addRecipe({ name: "Tecer Tecido", category: "textil", station: "loom", inputs: [
 
 const dyedCloth = addItem({ id: "dyed_cloth", name: "Tecido Tingido", description: "Tecido tingido com pigmentos naturais de frutas.", category: "material", subcategory: "textile", weight: 0.5, value: 18, tags: ["textile"] });
 addRecipe({ name: "Tingir Tecido", category: "textil", station: "loom", inputs: [{ item: cloth, qty: 1 }, { item: berries, qty: 2 }], outputs: [{ item: dyedCloth, qty: 1 }], time: 8, tier: 3 });
+
+const cashmereThread = addItem({ id: "cashmere_thread", name: "Fio de Mohair", description: "Fio fiado a partir de mohair, extremamente macio.", category: "material", subcategory: "textile", weight: 0.2, value: 12, tags: ["textile", "luxury"] });
+addRecipe({ name: "Fiar Mohair", category: "textil", station: "workbench", inputs: [{ item: mohair, qty: 2 }], outputs: [{ item: cashmereThread, qty: 2 }], time: 8, tier: 2 });
+const cashmereCloth = addItem({ id: "cashmere_cloth", name: "Tecido de Cashmere", description: "Tecido de luxo, leve e extremamente macio, tecido a partir de mohair.", category: "material", subcategory: "textile", weight: 0.4, value: 35, tags: ["textile", "luxury"] });
+addRecipe({ name: "Tecer Cashmere", category: "textil", station: "loom", inputs: [{ item: cashmereThread, qty: 3 }], outputs: [{ item: cashmereCloth, qty: 1 }], time: 15, tier: 3 });
 
 const clothShirt = addItem({ id: "cloth_shirt", name: "Camisa de Tecido", description: "Camisa simples costurada em tecido.", category: "equipment", subcategory: "clothing", weight: 1, value: 20, tags: ["equipment", "clothing"] });
 addRecipe({ name: "Costurar Camisa", category: "textil", station: "workbench", inputs: [{ item: cloth, qty: 3 }], outputs: [{ item: clothShirt, qty: 1 }], time: 12, tier: 2 });
@@ -787,7 +832,7 @@ const stationBuilds = [
   { stationId: "well", name: "Poço", inputs: [{ item: stoneBrick, qty: 12 }], time: 20, tier: 1, buildStation: "workbench" },
 ];
 
-for (const sb of stationBuilds) {
+function registerStationBuild(sb) {
   const stationBuildingItem = addItem({
     id: `station_${sb.stationId}`,
     name: sb.name,
@@ -811,6 +856,8 @@ for (const sb of stationBuilds) {
   const st = stations.find((s) => s.id === sb.stationId);
   if (st) st.buildRecipe = recipeId;
 }
+
+for (const sb of stationBuilds) registerStationBuild(sb);
 
 // ---------------------------------------------------------------------------
 // 10. ITENS RAROS / AVANÇADOS
@@ -893,6 +940,126 @@ const brassKnob = addItem({ id: "brass_knob", name: "Componente de Precisão", d
 addRecipe({ name: "Usinar Componente de Precisão", category: "metalurgia", station: "anvil_station", tools: ["hammer"], inputs: [{ item: bronzeIngot, qty: 1 }], outputs: [{ item: brassKnob, qty: 2 }], time: 12, tier: 3 });
 const clockwork = addItem({ id: "clockwork", name: "Mecanismo de Relojoaria", description: "Conjunto intrincado de engrenagens pequenas e componentes de precisão.", category: "machine_part", subcategory: "machine", weight: 1, value: 80, tags: ["machine", "component", "rare"] });
 addRecipe({ name: "Montar Mecanismo de Relojoaria", category: "maquinas", station: "assembler", inputs: [{ item: brassKnob, qty: 3 }, { item: metalGear, qty: 2 }, { item: cutGem, qty: 1 } ], outputs: [{ item: clockwork, qty: 1 }], time: 35, tier: 5 });
+
+// ---------------------------------------------------------------------------
+// 12. ELETRÔNICA E MATERIAIS AVANÇADOS (tier 7)
+// ---------------------------------------------------------------------------
+const silicon = addItem({ id: "silicon", name: "Silício", description: "Silício purificado a partir da areia, base de toda a eletrônica.", category: "material", subcategory: "electronics", weight: 0.5, value: 20, tags: ["electronics"] });
+addRecipe({ name: "Purificar Silício", category: "eletronica", station: "chemistry_lab", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: sand, qty: 3 }], outputs: [{ item: silicon, qty: 1 }], time: 18, tier: 7 });
+
+const siliconWafer = addItem({ id: "silicon_wafer", name: "Wafer de Silício", description: "Fatia fina e ultra-pura de silício cristalizado, base de todo circuito eletrônico.", category: "material", subcategory: "electronics", weight: 0.1, value: 40, tags: ["electronics"] });
+addRecipe({ name: "Fabricar Wafer de Silício", category: "eletronica", station: "advanced_foundry", inputs: [{ item: silicon, qty: 2 }], outputs: [{ item: siliconWafer, qty: 1 }], time: 25, tier: 7, energy: 1200 });
+
+const titaniumPlate = addItem({ id: "titanium_plate", name: "Chapa de Titânio", description: "Chapa leve e extremamente resistente, usada em equipamentos de ponta.", category: "component", subcategory: "metal", weight: 1.5, value: 45, tags: ["metal", "component"] });
+addRecipe({ name: "Martelar Chapa de Titânio", category: "eletronica", station: "advanced_foundry", tools: ["hammer"], inputs: [{ item: "titanium_ingot", qty: 1 }], outputs: [{ item: titaniumPlate, qty: 2 }], time: 18, tier: 7 });
+
+const circuitBoard = addItem({ id: "circuit_board", name: "Placa de Circuito", description: "Placa que interliga componentes eletrônicos através de trilhas de cobre.", category: "component", subcategory: "electronics", weight: 0.2, value: 55, tags: ["electronics", "component"] });
+addRecipe({ name: "Montar Placa de Circuito", category: "eletronica", station: "electronics_workshop", inputs: [{ item: siliconWafer, qty: 1 }, { item: "copper_ingot", qty: 1 }, { item: plastic, qty: 1 }], outputs: [{ item: circuitBoard, qty: 1 }], time: 20, tier: 7 });
+
+const microchip = addItem({ id: "microchip", name: "Microchip", description: "Circuito integrado com contatos de ouro, processa informação em escala minúscula.", category: "component", subcategory: "electronics", weight: 0.05, value: 90, tags: ["electronics", "component"] });
+addRecipe({ name: "Gravar Microchip", category: "eletronica", station: "electronics_workshop", inputs: [{ item: circuitBoard, qty: 2 }, { item: "gold_ingot", qty: 1 }], outputs: [{ item: microchip, qty: 1 }], time: 30, tier: 7 });
+
+const processorUnit = addItem({ id: "processor_unit", name: "Unidade de Processamento", description: "Vários microchips combinados formam um processador completo.", category: "component", subcategory: "electronics", weight: 0.3, value: 220, tags: ["electronics", "component"] });
+addRecipe({ name: "Montar Unidade de Processamento", category: "eletronica", station: "electronics_workshop", inputs: [{ item: microchip, qty: 4 }, { item: siliconWafer, qty: 2 }], outputs: [{ item: processorUnit, qty: 1 }], time: 40, tier: 7 });
+
+const computer = addItem({ id: "computer", name: "Computador", description: "Máquina de processamento completa, com tela de vidro e chassi metálico.", category: "machine_part", subcategory: "electronics", weight: 5, value: 400, tags: ["electronics", "machine", "component"] });
+addRecipe({ name: "Montar Computador", category: "eletronica", station: "electronics_workshop", inputs: [{ item: processorUnit, qty: 1 }, { item: metalPlate, qty: 2 }, { item: glass, qty: 2 }, { item: plastic, qty: 2 }], outputs: [{ item: computer, qty: 1 }], time: 45, tier: 7 });
+
+// urânio segue um processo próprio (enriquecimento no reator, não fundição comum)
+const uraniumOre = addItem({ id: "uranium_ore", name: "Minério de Urânio", description: "Rocha radioativa rara, matéria-prima de combustível nuclear.", category: "raw_material", subcategory: "ore", weight: 6, value: 60, tags: ["ore", "raw", "rare"] });
+addGather({ item: uraniumOre, name: "Minério de Urânio", time: 12 });
+const enrichedUranium = addItem({ id: "enriched_uranium", name: "Urânio Enriquecido", description: "Urânio processado e concentrado, denso em energia e perigoso de manusear.", category: "material", subcategory: "nuclear", weight: 3, value: 300, tags: ["nuclear", "rare"] });
+addRecipe({ name: "Enriquecer Urânio", category: "eletronica", station: "reactor", inputs: [{ item: uraniumOre, qty: 4 }], outputs: [{ item: enrichedUranium, qty: 1 }], time: 60, tier: 9, energy: 5000 });
+const uraniumFuelRod = addItem({ id: "uranium_fuel_rod", name: "Vareta de Combustível Nuclear", description: "Urânio enriquecido encapsulado em titânio, pronto para gerar energia com segurança.", category: "component", subcategory: "nuclear", weight: 4, value: 500, tags: ["nuclear", "rare", "component"] });
+addRecipe({ name: "Encapsular Vareta de Combustível", category: "eletronica", station: "reactor", inputs: [{ item: enrichedUranium, qty: 2 }, { item: titaniumPlate, qty: 1 }], outputs: [{ item: uraniumFuelRod, qty: 1 }], time: 30, tier: 9 });
+
+// ---------------------------------------------------------------------------
+// 13. ENERGIA E AUTOMAÇÃO (tier 8)
+// ---------------------------------------------------------------------------
+const battery = addItem({ id: "battery", name: "Bateria", description: "Armazena energia elétrica para uso em máquinas móveis e portáteis.", category: "component", subcategory: "electronics", weight: 2, value: 70, tags: ["electronics", "component"] });
+addRecipe({ name: "Montar Bateria", category: "energia", station: "electronics_workshop", inputs: [{ item: "lithium_ingot", qty: 2 }, { item: plastic, qty: 1 }, { item: "copper_ingot", qty: 1 }], outputs: [{ item: battery, qty: 1 }], time: 22, tier: 7 });
+
+const solarPanel = addItem({ id: "solar_panel", name: "Painel Solar", description: "Converte luz solar em eletricidade, sem consumir combustível.", category: "machine_part", subcategory: "energy", weight: 8, value: 180, tags: ["energy", "component"] });
+addRecipe({ name: "Montar Painel Solar", category: "energia", station: "electronics_workshop", inputs: [{ item: siliconWafer, qty: 3 }, { item: glass, qty: 2 }, { item: "aluminum_ingot", qty: 2 }], outputs: [{ item: solarPanel, qty: 1 }], time: 35, tier: 8 });
+
+const roboticArm = addItem({ id: "robotic_arm", name: "Braço Robótico", description: "Braço mecânico programável, capaz de repetir tarefas de produção sozinho.", category: "machine_part", subcategory: "automation", weight: 15, value: 350, tags: ["automation", "component"] });
+addRecipe({ name: "Montar Braço Robótico", category: "automacao", station: "automation_lab", inputs: [{ item: metalGear, qty: 3 }, { item: processorUnit, qty: 1 }, { item: engine, qty: 1 }], outputs: [{ item: roboticArm, qty: 1 }], time: 45, tier: 8 });
+
+const drone = addItem({ id: "drone", name: "Drone", description: "Veículo aéreo autônomo movido a bateria, usado para transporte e inspeção.", category: "machine", subcategory: "automation", weight: 6, value: 420, tags: ["automation", "rare"] });
+addRecipe({ name: "Montar Drone", category: "automacao", station: "automation_lab", inputs: [{ item: roboticArm, qty: 1 }, { item: battery, qty: 2 }, { item: "aluminum_ingot", qty: 3 }, { item: processorUnit, qty: 1 }], outputs: [{ item: drone, qty: 1 }], time: 50, tier: 8 });
+
+const megaFactory = addItem({ id: "mega_factory", name: "Mega-Fábrica", description: "Upgrade definitivo da fábrica: braços robóticos e energia solar automatizam toda a produção.", category: "machine", subcategory: "endgame", weight: 200, value: 3000, tags: ["machine", "endgame", "rare", "automation"] });
+addRecipe({ name: "Construir Mega-Fábrica", category: "automacao", station: "factory", inputs: [{ item: factoryItem, qty: 1 }, { item: roboticArm, qty: 4 }, { item: solarPanel, qty: 6 }, { item: computer, qty: 2 }], outputs: [{ item: megaFactory, qty: 1 }], time: 100, tier: 8 });
+
+// ---------------------------------------------------------------------------
+// 14. AEROESPACIAL (tier 9) — o ápice da engenharia do artesão
+// ---------------------------------------------------------------------------
+const rocketFuel = addItem({ id: "rocket_fuel", name: "Combustível de Foguete", description: "Mistura líquida de alta energia, refinada para propulsão aeroespacial.", category: "fuel", subcategory: "rocket_fuel", weight: 2, value: 150, tags: ["fuel", "rare"] });
+addRecipe({ name: "Refinar Combustível de Foguete", category: "aeroespacial", station: "chemistry_lab", inputs: [{ item: refinedOil, qty: 3 }, { item: saltpeter, qty: 2 }], outputs: [{ item: rocketFuel, qty: 2 }], time: 40, tier: 8 });
+
+const rocketEngine = addItem({ id: "rocket_engine", name: "Motor de Foguete", description: "Motor de altíssima performance, resistente a temperaturas extremas.", category: "machine_part", subcategory: "aerospace", weight: 40, value: 900, tags: ["aerospace", "rare", "component"] });
+addRecipe({ name: "Montar Motor de Foguete", category: "aeroespacial", station: "launch_pad", inputs: [{ item: titaniumPlate, qty: 4 }, { item: steelIngot, qty: 4 }, { item: engine, qty: 1 }], outputs: [{ item: rocketEngine, qty: 1 }], time: 70, tier: 9 });
+
+const satellite = addItem({ id: "satellite", name: "Satélite", description: "Satélite artificial completo, pronto para ser lançado em órbita.", category: "machine", subcategory: "aerospace", weight: 60, value: 2500, tags: ["aerospace", "rare", "endgame"] });
+addRecipe({ name: "Montar Satélite", category: "aeroespacial", station: "launch_pad", inputs: [{ item: computer, qty: 2 }, { item: solarPanel, qty: 4 }, { item: "aluminum_ingot", qty: 6 }, { item: rocketEngine, qty: 1 }], outputs: [{ item: satellite, qty: 1 }], time: 90, tier: 9 });
+
+const spaceStation = addItem({ id: "space_station", name: "Estação Espacial", description: "A obra-prima definitiva: uma estação orbital completa, feita à mão, peça por peça.", category: "trophy", subcategory: "endgame", weight: 500, value: 10000, tags: ["aerospace", "endgame", "rare", "trophy"] });
+addRecipe({ name: "Montar Estação Espacial", category: "aeroespacial", station: "launch_pad", inputs: [{ item: satellite, qty: 2 }, { item: megaFactory, qty: 1 }, { item: roboticArm, qty: 6 }, { item: drone, qty: 4 }, { item: uraniumFuelRod, qty: 2 }], outputs: [{ item: spaceStation, qty: 1 }], time: 180, tier: 9 });
+
+const legacyTrophy = addItem({ id: "legacy_trophy", name: "Legado do Artesão", description: "O reconhecimento definitivo: da primeira semente de trigo à conquista do espaço, uma vida inteira de ofício em um único artefato.", category: "trophy", subcategory: "endgame", weight: 10, value: 50000, tags: ["endgame", "rare", "trophy", "legendary"] });
+addRecipe({ name: "Consagrar o Legado do Artesão", category: "aeroespacial", station: "launch_pad", inputs: [{ item: trophy, qty: 1 }, { item: spaceStation, qty: 1 }, { item: ancientRelic, qty: 1 }], outputs: [{ item: legacyTrophy, qty: 1 }], time: 300, tier: 10 });
+
+// ---------------------------------------------------------------------------
+// 15. CONJUNTOS DE ARMADURA COMPLETOS
+// ---------------------------------------------------------------------------
+const armorTiers = [
+  { id: "leather", name: "Couro", material: leather, matQty: 3, station: "workbench", tools: [], tier: 2 },
+  { id: "iron", name: "Ferro", material: "iron_ingot", matQty: 3, station: "forge", tools: ["hammer"], tier: 3 },
+  { id: "steel", name: "Aço", material: "steel_ingot", matQty: 3, station: "forge", tools: ["hammer"], tier: 4 },
+  { id: "titanium", name: "Titânio", material: "titanium_ingot", matQty: 3, station: "advanced_foundry", tools: ["hammer"], tier: 7 },
+];
+const armorPieces = [
+  { id: "helmet", name: "Capacete", qtyMult: 0.6 },
+  { id: "chestplate", name: "Peitoral", qtyMult: 1.2 },
+  { id: "leggings", name: "Perneira", qtyMult: 1 },
+];
+for (const at of armorTiers) {
+  for (const piece of armorPieces) {
+    const itemId = `${at.id}_${piece.id}`;
+    const created = addItem({
+      id: itemId,
+      name: `${piece.name} de ${at.name}`,
+      description: `${piece.name} feito de ${at.name.toLowerCase()}, parte de um conjunto completo de proteção.`,
+      category: "equipment",
+      subcategory: "armor",
+      weight: 3 * (at.tier),
+      value: 20 * at.tier,
+      tags: ["equipment", "armor"],
+    });
+    addRecipe({
+      name: `Fabricar ${piece.name} de ${at.name}`,
+      category: "armaduras",
+      station: at.station,
+      tools: at.tools,
+      inputs: [{ item: at.material, qty: Math.max(1, Math.round(at.matQty * piece.qtyMult)) }, { item: leatherStrap, qty: 1 }],
+      outputs: [{ item: created, qty: 1 }],
+      time: 12 + at.tier * 4,
+      tier: at.tier,
+    });
+  }
+}
+
+// ---------------------------------------------------------------------------
+// 16. CONSTRUÇÃO DAS NOVAS ESTAÇÕES AVANÇADAS
+// ---------------------------------------------------------------------------
+const advancedStationBuilds = [
+  { stationId: "advanced_foundry", name: "Fundição Avançada", inputs: [{ item: brick, qty: 30 }, { item: steelIngot, qty: 10 }, { item: "titanium_ingot", qty: 5 }], time: 90, tier: 7, buildStation: "blast_furnace" },
+  { stationId: "electronics_workshop", name: "Oficina de Eletrônica", inputs: [{ item: glass, qty: 10 }, { item: wire, qty: 10 }, { item: steelIngot, qty: 8 }, { item: metalPlate, qty: 5 }], time: 80, tier: 7, buildStation: "assembler" },
+  { stationId: "automation_lab", name: "Laboratório de Automação", inputs: [{ item: processorUnit, qty: 3 }, { item: metalGear, qty: 10 }, { item: steelIngot, qty: 10 }], time: 100, tier: 8, buildStation: "electronics_workshop" },
+  { stationId: "reactor", name: "Reator", inputs: [{ item: titaniumPlate, qty: 10 }, { item: steelIngot, qty: 15 }, { item: brick, qty: 40 }], time: 150, tier: 9, buildStation: "advanced_foundry" },
+  { stationId: "launch_pad", name: "Plataforma de Lançamento", inputs: [{ item: steelIngot, qty: 30 }, { item: titaniumPlate, qty: 15 }, { item: computer, qty: 3 }, { item: roboticArm, qty: 2 }], time: 200, tier: 9, buildStation: "automation_lab" },
+];
+for (const sb of advancedStationBuilds) registerStationBuild(sb);
 
 // ---------------------------------------------------------------------------
 // EXPORTAÇÃO

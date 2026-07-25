@@ -360,7 +360,247 @@
     "tier": 2
   },
   {
-    "id": "madeira_16",
+    "id": "coleta_16",
+    "name": "Coletar Tora de Mogno",
+    "description": "Coleta manual de Tora de Mogno.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "mahogany_log",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_17",
+    "name": "Serrar Tábua de Mogno",
+    "description": "Corta uma tora de Mogno em tábuas na serraria.",
+    "category": "madeira",
+    "station": "sawmill",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "mahogany_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mahogany_plank",
+        "qty": 4
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_18",
+    "name": "Talhar Tábua de Mogno à Mão",
+    "description": "Talha uma tora de Mogno manualmente, sem precisar de estação.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "mahogany_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mahogany_plank",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_19",
+    "name": "Rachar Lenha de Mogno",
+    "description": "Racha uma tora de Mogno em lenha.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "mahogany_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mahogany_firewood",
+        "qty": 3
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_20",
+    "name": "Carbonizar Mogno",
+    "description": "Queima lentamente lenha de Mogno sem oxigênio suficiente para virar carvão vegetal.",
+    "category": "madeira",
+    "station": "charcoal_kiln",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "mahogany_firewood",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mahogany_charcoal",
+        "qty": 2
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_21",
+    "name": "Coletar Tora de Ébano",
+    "description": "Coleta manual de Tora de Ébano.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "ebony_log",
+        "qty": 1
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_22",
+    "name": "Serrar Tábua de Ébano",
+    "description": "Corta uma tora de Ébano em tábuas na serraria.",
+    "category": "madeira",
+    "station": "sawmill",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "ebony_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "ebony_plank",
+        "qty": 4
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_23",
+    "name": "Talhar Tábua de Ébano à Mão",
+    "description": "Talha uma tora de Ébano manualmente, sem precisar de estação.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "ebony_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "ebony_plank",
+        "qty": 2
+      }
+    ],
+    "time": 10,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_24",
+    "name": "Rachar Lenha de Ébano",
+    "description": "Racha uma tora de Ébano em lenha.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "ebony_log",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "ebony_firewood",
+        "qty": 3
+      }
+    ],
+    "time": 4,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_25",
+    "name": "Carbonizar Ébano",
+    "description": "Queima lentamente lenha de Ébano sem oxigênio suficiente para virar carvão vegetal.",
+    "category": "madeira",
+    "station": "charcoal_kiln",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "ebony_firewood",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "ebony_charcoal",
+        "qty": 2
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "madeira_26",
     "name": "Padronizar Tábua de Carvalho",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -385,7 +625,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_17",
+    "id": "madeira_27",
     "name": "Padronizar Tábua de Pinho",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -410,7 +650,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_18",
+    "id": "madeira_28",
     "name": "Padronizar Tábua de Bétula",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -435,7 +675,57 @@
     "tier": 1
   },
   {
-    "id": "madeira_19",
+    "id": "madeira_29",
+    "name": "Padronizar Tábua de Mogno",
+    "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "mahogany_plank",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "plank",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_30",
+    "name": "Padronizar Tábua de Ébano",
+    "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "ebony_plank",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "plank",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_31",
     "name": "Triturar Polpa de Madeira",
     "description": "Tritura tábuas com água para formar polpa de madeira.",
     "category": "madeira",
@@ -464,7 +754,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_20",
+    "id": "madeira_32",
     "name": "Prensar Papel",
     "description": "Prensa e seca a polpa de madeira formando folhas de papel.",
     "category": "madeira",
@@ -489,7 +779,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_21",
+    "id": "madeira_33",
     "name": "Talhar Cabo de Ferramenta",
     "description": "Talha uma tábua em formato de cabo para ferramentas.",
     "category": "madeira",
@@ -514,7 +804,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_22",
+    "id": "madeira_34",
     "name": "Montar Mesa de Madeira",
     "description": "",
     "category": "madeira",
@@ -545,7 +835,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_23",
+    "id": "madeira_35",
     "name": "Montar Cadeira de Madeira",
     "description": "",
     "category": "madeira",
@@ -576,7 +866,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_24",
+    "id": "madeira_36",
     "name": "Montar Armário de Madeira",
     "description": "",
     "category": "madeira",
@@ -607,7 +897,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_25",
+    "id": "madeira_37",
     "name": "Montar Baú de Armazenamento",
     "description": "",
     "category": "madeira",
@@ -638,7 +928,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_26",
+    "id": "construcao_38",
     "name": "Construir Parede de Madeira",
     "description": "",
     "category": "construcao",
@@ -669,7 +959,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_27",
+    "id": "construcao_39",
     "name": "Construir Piso de Madeira",
     "description": "",
     "category": "construcao",
@@ -700,7 +990,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_28",
+    "id": "construcao_40",
     "name": "Construir Telhado de Madeira",
     "description": "",
     "category": "construcao",
@@ -731,7 +1021,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_29",
+    "id": "construcao_41",
     "name": "Construir Casa Pequena",
     "description": "",
     "category": "construcao",
@@ -766,7 +1056,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_30",
+    "id": "coleta_42",
     "name": "Coletar Seiva de Árvore",
     "description": "Coleta manual de Seiva de Árvore.",
     "category": "coleta",
@@ -786,7 +1076,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_31",
+    "id": "madeira_43",
     "name": "Purificar Resina",
     "description": "",
     "category": "madeira",
@@ -811,7 +1101,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_32",
+    "id": "madeira_44",
     "name": "Destilar Alcatrão",
     "description": "",
     "category": "madeira",
@@ -840,7 +1130,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_33",
+    "id": "madeira_45",
     "name": "Padronizar Carvão de Carvalho",
     "description": "",
     "category": "madeira",
@@ -865,7 +1155,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_34",
+    "id": "madeira_46",
     "name": "Padronizar Carvão de Pinho",
     "description": "",
     "category": "madeira",
@@ -890,7 +1180,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_35",
+    "id": "madeira_47",
     "name": "Padronizar Carvão de Bétula",
     "description": "",
     "category": "madeira",
@@ -915,7 +1205,57 @@
     "tier": 1
   },
   {
-    "id": "coleta_36",
+    "id": "madeira_48",
+    "name": "Padronizar Carvão de Mogno",
+    "description": "",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "mahogany_charcoal",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "time": 1,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "madeira_49",
+    "name": "Padronizar Carvão de Ébano",
+    "description": "",
+    "category": "madeira",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "ebony_charcoal",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "time": 1,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_50",
     "name": "Coletar Pedra Bruta",
     "description": "Coleta manual de Pedra Bruta.",
     "category": "coleta",
@@ -935,7 +1275,7 @@
     "tier": 1
   },
   {
-    "id": "pedra_37",
+    "id": "pedra_51",
     "name": "Quebrar Pedregulho",
     "description": "",
     "category": "pedra",
@@ -962,7 +1302,7 @@
     "tier": 1
   },
   {
-    "id": "pedra_38",
+    "id": "pedra_52",
     "name": "Talhar Tijolo de Pedra",
     "description": "",
     "category": "pedra",
@@ -987,7 +1327,7 @@
     "tier": 1
   },
   {
-    "id": "pedra_39",
+    "id": "pedra_53",
     "name": "Triturar Cascalho",
     "description": "",
     "category": "pedra",
@@ -1012,7 +1352,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_40",
+    "id": "coleta_54",
     "name": "Coletar Sílex",
     "description": "Coleta manual de Sílex.",
     "category": "coleta",
@@ -1032,7 +1372,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_41",
+    "id": "coleta_55",
     "name": "Coletar Argila",
     "description": "Coleta manual de Argila.",
     "category": "coleta",
@@ -1052,7 +1392,7 @@
     "tier": 1
   },
   {
-    "id": "ceramica_42",
+    "id": "ceramica_56",
     "name": "Assar Tijolo",
     "description": "",
     "category": "ceramica",
@@ -1082,7 +1422,7 @@
     "tier": 2
   },
   {
-    "id": "ceramica_43",
+    "id": "ceramica_57",
     "name": "Moldar Pote de Cerâmica",
     "description": "",
     "category": "ceramica",
@@ -1112,7 +1452,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_44",
+    "id": "coleta_58",
     "name": "Coletar Areia",
     "description": "Coleta manual de Areia.",
     "category": "coleta",
@@ -1132,7 +1472,7 @@
     "tier": 1
   },
   {
-    "id": "vidro_45",
+    "id": "vidro_59",
     "name": "Fundir Vidro",
     "description": "",
     "category": "vidro",
@@ -1162,7 +1502,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_46",
+    "id": "coleta_60",
     "name": "Coletar Sal",
     "description": "Coleta manual de Sal.",
     "category": "coleta",
@@ -1182,7 +1522,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_47",
+    "id": "coleta_61",
     "name": "Coletar Quartzo",
     "description": "Coleta manual de Quartzo.",
     "category": "coleta",
@@ -1202,7 +1542,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_48",
+    "id": "coleta_62",
     "name": "Coletar Enxofre",
     "description": "Coleta manual de Enxofre.",
     "category": "coleta",
@@ -1222,7 +1562,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_49",
+    "id": "coleta_63",
     "name": "Coletar Salitre",
     "description": "Coleta manual de Salitre.",
     "category": "coleta",
@@ -1242,7 +1582,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_50",
+    "id": "coleta_64",
     "name": "Coletar Carvão Mineral",
     "description": "Coleta manual de Carvão Mineral.",
     "category": "coleta",
@@ -1262,7 +1602,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_51",
+    "id": "coleta_65",
     "name": "Coletar Petróleo Bruto",
     "description": "Coleta manual de Petróleo Bruto.",
     "category": "coleta",
@@ -1282,7 +1622,7 @@
     "tier": 1
   },
   {
-    "id": "quimica_52",
+    "id": "quimica_66",
     "name": "Refinar Óleo",
     "description": "",
     "category": "quimica",
@@ -1312,7 +1652,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_53",
+    "id": "quimica_67",
     "name": "Destilar Óleo de Lamparina",
     "description": "",
     "category": "quimica",
@@ -1337,7 +1677,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_54",
+    "id": "quimica_68",
     "name": "Produzir Lubrificante",
     "description": "",
     "category": "quimica",
@@ -1366,7 +1706,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_55",
+    "id": "quimica_69",
     "name": "Polimerizar Plástico",
     "description": "",
     "category": "quimica",
@@ -1395,7 +1735,7 @@
     "tier": 5
   },
   {
-    "id": "quimica_56",
+    "id": "quimica_70",
     "name": "Misturar Pólvora",
     "description": "",
     "category": "quimica",
@@ -1428,7 +1768,7 @@
     "tier": 4
   },
   {
-    "id": "coleta_57",
+    "id": "coleta_71",
     "name": "Coletar Água do Poço",
     "description": "",
     "category": "coleta",
@@ -1448,7 +1788,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_58",
+    "id": "coleta_72",
     "name": "Coletar Minério de Ferro",
     "description": "Coleta manual de Minério de Ferro.",
     "category": "coleta",
@@ -1468,7 +1808,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_59",
+    "id": "metalurgia_73",
     "name": "Britar Minério de Ferro",
     "description": "",
     "category": "metalurgia",
@@ -1493,7 +1833,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_60",
+    "id": "metalurgia_74",
     "name": "Fundir Ferro",
     "description": "Funde minério de Ferro triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -1523,7 +1863,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_61",
+    "id": "metalurgia_75",
     "name": "Moldar Lingote de Ferro",
     "description": "",
     "category": "metalurgia",
@@ -1548,7 +1888,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_62",
+    "id": "coleta_76",
     "name": "Coletar Minério de Cobre",
     "description": "Coleta manual de Minério de Cobre.",
     "category": "coleta",
@@ -1568,7 +1908,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_63",
+    "id": "metalurgia_77",
     "name": "Britar Minério de Cobre",
     "description": "",
     "category": "metalurgia",
@@ -1593,7 +1933,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_64",
+    "id": "metalurgia_78",
     "name": "Fundir Cobre",
     "description": "Funde minério de Cobre triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -1623,7 +1963,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_65",
+    "id": "metalurgia_79",
     "name": "Moldar Lingote de Cobre",
     "description": "",
     "category": "metalurgia",
@@ -1648,7 +1988,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_66",
+    "id": "coleta_80",
     "name": "Coletar Minério de Estanho",
     "description": "Coleta manual de Minério de Estanho.",
     "category": "coleta",
@@ -1668,7 +2008,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_67",
+    "id": "metalurgia_81",
     "name": "Britar Minério de Estanho",
     "description": "",
     "category": "metalurgia",
@@ -1693,7 +2033,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_68",
+    "id": "metalurgia_82",
     "name": "Fundir Estanho",
     "description": "Funde minério de Estanho triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -1723,7 +2063,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_69",
+    "id": "metalurgia_83",
     "name": "Moldar Lingote de Estanho",
     "description": "",
     "category": "metalurgia",
@@ -1748,7 +2088,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_70",
+    "id": "coleta_84",
     "name": "Coletar Minério de Ouro",
     "description": "Coleta manual de Minério de Ouro.",
     "category": "coleta",
@@ -1768,7 +2108,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_71",
+    "id": "metalurgia_85",
     "name": "Britar Minério de Ouro",
     "description": "",
     "category": "metalurgia",
@@ -1793,7 +2133,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_72",
+    "id": "metalurgia_86",
     "name": "Fundir Ouro",
     "description": "Funde minério de Ouro triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -1823,7 +2163,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_73",
+    "id": "metalurgia_87",
     "name": "Moldar Lingote de Ouro",
     "description": "",
     "category": "metalurgia",
@@ -1848,7 +2188,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_74",
+    "id": "coleta_88",
     "name": "Coletar Minério de Prata",
     "description": "Coleta manual de Minério de Prata.",
     "category": "coleta",
@@ -1868,7 +2208,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_75",
+    "id": "metalurgia_89",
     "name": "Britar Minério de Prata",
     "description": "",
     "category": "metalurgia",
@@ -1893,7 +2233,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_76",
+    "id": "metalurgia_90",
     "name": "Fundir Prata",
     "description": "Funde minério de Prata triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -1923,7 +2263,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_77",
+    "id": "metalurgia_91",
     "name": "Moldar Lingote de Prata",
     "description": "",
     "category": "metalurgia",
@@ -1948,7 +2288,507 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_78",
+    "id": "coleta_92",
+    "name": "Coletar Minério de Alumínio",
+    "description": "Coleta manual de Minério de Alumínio.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "aluminum_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_93",
+    "name": "Britar Minério de Alumínio",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "aluminum_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_aluminum_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_94",
+    "name": "Fundir Alumínio",
+    "description": "Funde minério de Alumínio triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_aluminum_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_aluminum",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_95",
+    "name": "Moldar Lingote de Alumínio",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_aluminum",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "aluminum_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_96",
+    "name": "Coletar Minério de Titânio",
+    "description": "Coleta manual de Minério de Titânio.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "titanium_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_97",
+    "name": "Britar Minério de Titânio",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "titanium_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_titanium_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_98",
+    "name": "Fundir Titânio",
+    "description": "Funde minério de Titânio triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_titanium_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_titanium",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_99",
+    "name": "Moldar Lingote de Titânio",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_titanium",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "titanium_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_100",
+    "name": "Coletar Minério de Níquel",
+    "description": "Coleta manual de Minério de Níquel.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "nickel_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_101",
+    "name": "Britar Minério de Níquel",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "nickel_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_nickel_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_102",
+    "name": "Fundir Níquel",
+    "description": "Funde minério de Níquel triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_nickel_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_nickel",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_103",
+    "name": "Moldar Lingote de Níquel",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_nickel",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "nickel_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_104",
+    "name": "Coletar Minério de Platina",
+    "description": "Coleta manual de Minério de Platina.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "platinum_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_105",
+    "name": "Britar Minério de Platina",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "platinum_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_platinum_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_106",
+    "name": "Fundir Platina",
+    "description": "Funde minério de Platina triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_platinum_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_platinum",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_107",
+    "name": "Moldar Lingote de Platina",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_platinum",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "platinum_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "coleta_108",
+    "name": "Coletar Minério de Lítio",
+    "description": "Coleta manual de Minério de Lítio.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "lithium_ore",
+        "qty": 1
+      }
+    ],
+    "time": 7,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "metalurgia_109",
+    "name": "Britar Minério de Lítio",
+    "description": "",
+    "category": "metalurgia",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "lithium_ore",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "crushed_lithium_ore",
+        "qty": 2
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "metalurgia_110",
+    "name": "Fundir Lítio",
+    "description": "Funde minério de Lítio triturado no forno com carvão em alta temperatura.",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "crushed_lithium_ore",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "molten_lithium",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 2
+      }
+    ],
+    "energy": 800,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_111",
+    "name": "Moldar Lingote de Lítio",
+    "description": "",
+    "category": "metalurgia",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "molten_lithium",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "lithium_ingot",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "metalurgia_112",
     "name": "Ligar Bronze",
     "description": "",
     "category": "metalurgia",
@@ -1982,7 +2822,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_79",
+    "id": "metalurgia_113",
     "name": "Fundir Aço",
     "description": "",
     "category": "metalurgia",
@@ -2016,7 +2856,7 @@
     "tier": 4
   },
   {
-    "id": "metalurgia_80",
+    "id": "metalurgia_114",
     "name": "Martelar Chapa de Ferro",
     "description": "",
     "category": "metalurgia",
@@ -2043,7 +2883,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_81",
+    "id": "metalurgia_115",
     "name": "Usinar Engrenagem",
     "description": "",
     "category": "metalurgia",
@@ -2070,7 +2910,7 @@
     "tier": 4
   },
   {
-    "id": "metalurgia_82",
+    "id": "metalurgia_116",
     "name": "Forjar Pregos",
     "description": "",
     "category": "metalurgia",
@@ -2095,7 +2935,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_83",
+    "id": "metalurgia_117",
     "name": "Estirar Fio de Cobre",
     "description": "",
     "category": "metalurgia",
@@ -2120,7 +2960,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_84",
+    "id": "ferramentas_118",
     "name": "Amarrar Martelo de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -2149,7 +2989,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_85",
+    "id": "ferramentas_119",
     "name": "Fabricar Machado de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -2180,7 +3020,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_86",
+    "id": "ferramentas_120",
     "name": "Fabricar Picareta de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -2211,7 +3051,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_87",
+    "id": "ferramentas_121",
     "name": "Fabricar Enxada de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -2242,7 +3082,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_88",
+    "id": "ferramentas_122",
     "name": "Fabricar Machado de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -2273,7 +3113,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_89",
+    "id": "ferramentas_123",
     "name": "Fabricar Picareta de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -2304,7 +3144,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_90",
+    "id": "ferramentas_124",
     "name": "Fabricar Enxada de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -2335,7 +3175,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_91",
+    "id": "ferramentas_125",
     "name": "Fabricar Espada de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -2366,7 +3206,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_92",
+    "id": "ferramentas_126",
     "name": "Fabricar Machado de Aço",
     "description": "",
     "category": "ferramentas",
@@ -2397,7 +3237,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_93",
+    "id": "ferramentas_127",
     "name": "Fabricar Picareta de Aço",
     "description": "",
     "category": "ferramentas",
@@ -2428,7 +3268,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_94",
+    "id": "ferramentas_128",
     "name": "Fabricar Enxada de Aço",
     "description": "",
     "category": "ferramentas",
@@ -2459,7 +3299,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_95",
+    "id": "ferramentas_129",
     "name": "Fabricar Espada de Aço",
     "description": "",
     "category": "ferramentas",
@@ -2490,7 +3330,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_96",
+    "id": "ferramentas_130",
     "name": "Forjar Martelo",
     "description": "",
     "category": "ferramentas",
@@ -2521,7 +3361,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_97",
+    "id": "coleta_131",
     "name": "Coletar Semente de Trigo",
     "description": "Coleta manual de Semente de Trigo.",
     "category": "coleta",
@@ -2541,7 +3381,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_98",
+    "id": "agricultura_132",
     "name": "Plantar Trigo",
     "description": "Planta sementes de Trigo no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -2570,7 +3410,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_99",
+    "id": "agricultura_133",
     "name": "Colher Trigo",
     "description": "",
     "category": "agricultura",
@@ -2599,7 +3439,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_100",
+    "id": "coleta_134",
     "name": "Coletar Semente de Milho",
     "description": "Coleta manual de Semente de Milho.",
     "category": "coleta",
@@ -2619,7 +3459,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_101",
+    "id": "agricultura_135",
     "name": "Plantar Milho",
     "description": "Planta sementes de Milho no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -2648,7 +3488,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_102",
+    "id": "agricultura_136",
     "name": "Colher Milho",
     "description": "",
     "category": "agricultura",
@@ -2677,7 +3517,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_103",
+    "id": "coleta_137",
     "name": "Coletar Semente de Algodão",
     "description": "Coleta manual de Semente de Algodão.",
     "category": "coleta",
@@ -2697,7 +3537,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_104",
+    "id": "agricultura_138",
     "name": "Plantar Algodão",
     "description": "Planta sementes de Algodão no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -2726,7 +3566,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_105",
+    "id": "agricultura_139",
     "name": "Colher Algodão",
     "description": "",
     "category": "agricultura",
@@ -2755,7 +3595,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_106",
+    "id": "coleta_140",
     "name": "Coletar Semente de Linho",
     "description": "Coleta manual de Semente de Linho.",
     "category": "coleta",
@@ -2775,7 +3615,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_107",
+    "id": "agricultura_141",
     "name": "Plantar Linho",
     "description": "Planta sementes de Linho no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -2804,7 +3644,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_108",
+    "id": "agricultura_142",
     "name": "Colher Linho",
     "description": "",
     "category": "agricultura",
@@ -2833,7 +3673,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_109",
+    "id": "coleta_143",
     "name": "Coletar Semente de Cana-de-Açúcar",
     "description": "Coleta manual de Semente de Cana-de-Açúcar.",
     "category": "coleta",
@@ -2853,7 +3693,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_110",
+    "id": "agricultura_144",
     "name": "Plantar Cana-de-Açúcar",
     "description": "Planta sementes de Cana-de-Açúcar no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -2882,7 +3722,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_111",
+    "id": "agricultura_145",
     "name": "Colher Cana-de-Açúcar",
     "description": "",
     "category": "agricultura",
@@ -2911,7 +3751,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_112",
+    "id": "coleta_146",
     "name": "Coletar Semente de Uva",
     "description": "Coleta manual de Semente de Uva.",
     "category": "coleta",
@@ -2931,7 +3771,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_113",
+    "id": "agricultura_147",
     "name": "Plantar Uva",
     "description": "Planta sementes de Uva no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -2960,7 +3800,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_114",
+    "id": "agricultura_148",
     "name": "Colher Uva",
     "description": "",
     "category": "agricultura",
@@ -2989,7 +3829,241 @@
     "tier": 1
   },
   {
-    "id": "alimentos_115",
+    "id": "coleta_149",
+    "name": "Coletar Semente de Café",
+    "description": "Coleta manual de Semente de Café.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "coffee_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_150",
+    "name": "Plantar Café",
+    "description": "Planta sementes de Café no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "coffee_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "coffee_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_151",
+    "name": "Colher Café",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "coffee_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "coffee_harvest",
+        "qty": 3
+      },
+      {
+        "item": "coffee_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_152",
+    "name": "Coletar Semente de Cacau",
+    "description": "Coleta manual de Semente de Cacau.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "cocoa_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_153",
+    "name": "Plantar Cacau",
+    "description": "Planta sementes de Cacau no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cocoa_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cocoa_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_154",
+    "name": "Colher Cacau",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cocoa_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cocoa_harvest",
+        "qty": 3
+      },
+      {
+        "item": "cocoa_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "coleta_155",
+    "name": "Coletar Semente de Arroz",
+    "description": "Coleta manual de Semente de Arroz.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "rice_seed",
+        "qty": 1
+      }
+    ],
+    "time": 2,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_156",
+    "name": "Plantar Arroz",
+    "description": "Planta sementes de Arroz no canteiro e espera o crescimento.",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "rice_seed",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "rice_plant",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "agricultura_157",
+    "name": "Colher Arroz",
+    "description": "",
+    "category": "agricultura",
+    "station": "farm_plot",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "rice_plant",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "rice_harvest",
+        "qty": 3
+      },
+      {
+        "item": "rice_seed",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_158",
     "name": "Moer Farinha",
     "description": "Mói grãos de trigo no moinho de vento até virarem farinha fina.",
     "category": "alimentos",
@@ -3014,7 +4088,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_116",
+    "id": "alimentos_159",
     "name": "Preparar Massa",
     "description": "",
     "category": "alimentos",
@@ -3047,7 +4121,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_117",
+    "id": "alimentos_160",
     "name": "Assar Pão",
     "description": "",
     "category": "alimentos",
@@ -3077,7 +4151,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_118",
+    "id": "alimentos_161",
     "name": "Torrar Pão",
     "description": "",
     "category": "alimentos",
@@ -3107,7 +4181,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_119",
+    "id": "alimentos_162",
     "name": "Montar Sanduíche Simples",
     "description": "",
     "category": "alimentos",
@@ -3136,7 +4210,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_120",
+    "id": "alimentos_163",
     "name": "Montar Sanduíche Completo",
     "description": "",
     "category": "alimentos",
@@ -3173,7 +4247,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_121",
+    "id": "alimentos_164",
     "name": "Preparar Banquete Festivo",
     "description": "",
     "category": "alimentos",
@@ -3210,7 +4284,7 @@
     "tier": 5
   },
   {
-    "id": "alimentos_122",
+    "id": "alimentos_165",
     "name": "Extrair Açúcar",
     "description": "",
     "category": "alimentos",
@@ -3235,7 +4309,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_123",
+    "id": "coleta_166",
     "name": "Coletar Frutas Silvestres",
     "description": "Coleta manual de Frutas Silvestres.",
     "category": "coleta",
@@ -3255,7 +4329,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_124",
+    "id": "alimentos_167",
     "name": "Cozinhar Geleia",
     "description": "",
     "category": "alimentos",
@@ -3289,7 +4363,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_125",
+    "id": "alimentos_168",
     "name": "Fermentar Vinho",
     "description": "",
     "category": "alimentos",
@@ -3314,7 +4388,143 @@
     "tier": 3
   },
   {
-    "id": "coleta_126",
+    "id": "alimentos_169",
+    "name": "Torrar Café",
+    "description": "",
+    "category": "alimentos",
+    "station": "oven",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "coffee_harvest",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "roasted_coffee",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_170",
+    "name": "Coar Café",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "roasted_coffee",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "coffee_drink",
+        "qty": 2
+      }
+    ],
+    "time": 8,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_171",
+    "name": "Produzir Chocolate",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cocoa_harvest",
+        "qty": 3
+      },
+      {
+        "item": "sugar",
+        "qty": 1
+      },
+      {
+        "item": "milk",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "chocolate",
+        "qty": 2
+      }
+    ],
+    "time": 15,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "alimentos_172",
+    "name": "Cozinhar Arroz",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "rice_harvest",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cooked_rice",
+        "qty": 2
+      }
+    ],
+    "time": 12,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_173",
     "name": "Coletar Vegetais Variados",
     "description": "Coleta manual de Vegetais Variados.",
     "category": "coleta",
@@ -3334,7 +4544,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_127",
+    "id": "alimentos_174",
     "name": "Cozinhar Ensopado",
     "description": "",
     "category": "alimentos",
@@ -3372,7 +4582,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_128",
+    "id": "pecuaria_175",
     "name": "Criar Vaca",
     "description": "",
     "category": "pecuaria",
@@ -3401,7 +4611,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_129",
+    "id": "pecuaria_176",
     "name": "Criar Galinha",
     "description": "",
     "category": "pecuaria",
@@ -3430,7 +4640,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_130",
+    "id": "pecuaria_177",
     "name": "Criar Porco",
     "description": "",
     "category": "pecuaria",
@@ -3459,7 +4669,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_131",
+    "id": "pecuaria_178",
     "name": "Criar Ovelha",
     "description": "",
     "category": "pecuaria",
@@ -3488,7 +4698,65 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_132",
+    "id": "pecuaria_179",
+    "name": "Criar Cavalo",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "horse_raised",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_180",
+    "name": "Criar Cabra",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "water",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "goat_raised",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "pecuaria_181",
     "name": "Abater Animal para Carne",
     "description": "",
     "category": "pecuaria",
@@ -3517,7 +4785,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_133",
+    "id": "alimentos_182",
     "name": "Cozinhar Carne",
     "description": "",
     "category": "alimentos",
@@ -3547,7 +4815,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_134",
+    "id": "coleta_183",
     "name": "Coletar Peixe Cru",
     "description": "Coleta manual de Peixe Cru.",
     "category": "coleta",
@@ -3567,7 +4835,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_135",
+    "id": "alimentos_184",
     "name": "Grelhar Peixe",
     "description": "",
     "category": "alimentos",
@@ -3597,7 +4865,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_136",
+    "id": "pecuaria_185",
     "name": "Coletar Ovos",
     "description": "",
     "category": "pecuaria",
@@ -3626,7 +4894,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_137",
+    "id": "pecuaria_186",
     "name": "Ordenhar Vaca",
     "description": "",
     "category": "pecuaria",
@@ -3655,7 +4923,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_138",
+    "id": "alimentos_187",
     "name": "Bater Manteiga",
     "description": "",
     "category": "alimentos",
@@ -3680,7 +4948,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_139",
+    "id": "alimentos_188",
     "name": "Curar Queijo",
     "description": "",
     "category": "alimentos",
@@ -3709,7 +4977,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_140",
+    "id": "pecuaria_189",
     "name": "Tosquiar Ovelha",
     "description": "",
     "category": "pecuaria",
@@ -3738,7 +5006,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_141",
+    "id": "pecuaria_190",
     "name": "Coletar Penas",
     "description": "",
     "category": "pecuaria",
@@ -3767,7 +5035,152 @@
     "tier": 1
   },
   {
-    "id": "couro_142",
+    "id": "pecuaria_191",
+    "name": "Colher Crina de Cavalo",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "horse_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "horsehair",
+        "qty": 3
+      },
+      {
+        "item": "horse_raised",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "ferramentas_192",
+    "name": "Montar Pincel Fino",
+    "description": "",
+    "category": "ferramentas",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "horsehair",
+        "qty": 4
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "fine_brush",
+        "qty": 1
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_193",
+    "name": "Ordenhar Cabra",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "goat_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "goat_milk",
+        "qty": 3
+      },
+      {
+        "item": "goat_raised",
+        "qty": 1
+      }
+    ],
+    "time": 5,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "alimentos_194",
+    "name": "Curar Queijo de Cabra",
+    "description": "",
+    "category": "alimentos",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "goat_milk",
+        "qty": 4
+      },
+      {
+        "item": "salt",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "goat_cheese",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_195",
+    "name": "Tosquiar Cabra",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "goat_raised",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mohair",
+        "qty": 2
+      },
+      {
+        "item": "goat_raised",
+        "qty": 1
+      }
+    ],
+    "time": 6,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "couro_196",
     "name": "Curtir Couro",
     "description": "",
     "category": "couro",
@@ -3800,7 +5213,7 @@
     "tier": 2
   },
   {
-    "id": "couro_143",
+    "id": "couro_197",
     "name": "Cortar Tiras de Couro",
     "description": "",
     "category": "couro",
@@ -3825,7 +5238,7 @@
     "tier": 2
   },
   {
-    "id": "couro_144",
+    "id": "couro_198",
     "name": "Costurar Botas de Couro",
     "description": "",
     "category": "couro",
@@ -3854,7 +5267,7 @@
     "tier": 2
   },
   {
-    "id": "couro_145",
+    "id": "couro_199",
     "name": "Costurar Armadura de Couro",
     "description": "",
     "category": "couro",
@@ -3883,7 +5296,7 @@
     "tier": 3
   },
   {
-    "id": "textil_146",
+    "id": "textil_200",
     "name": "Fiar Algodão",
     "description": "",
     "category": "textil",
@@ -3908,7 +5321,7 @@
     "tier": 2
   },
   {
-    "id": "textil_147",
+    "id": "textil_201",
     "name": "Fiar Linho",
     "description": "",
     "category": "textil",
@@ -3933,7 +5346,7 @@
     "tier": 2
   },
   {
-    "id": "textil_148",
+    "id": "textil_202",
     "name": "Fiar Lã",
     "description": "",
     "category": "textil",
@@ -3958,7 +5371,7 @@
     "tier": 2
   },
   {
-    "id": "textil_149",
+    "id": "textil_203",
     "name": "Tecer Tecido",
     "description": "",
     "category": "textil",
@@ -3983,7 +5396,7 @@
     "tier": 2
   },
   {
-    "id": "textil_150",
+    "id": "textil_204",
     "name": "Tingir Tecido",
     "description": "",
     "category": "textil",
@@ -4012,7 +5425,57 @@
     "tier": 3
   },
   {
-    "id": "textil_151",
+    "id": "textil_205",
+    "name": "Fiar Mohair",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "mohair",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cashmere_thread",
+        "qty": 2
+      }
+    ],
+    "time": 8,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_206",
+    "name": "Tecer Cashmere",
+    "description": "",
+    "category": "textil",
+    "station": "loom",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cashmere_thread",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cashmere_cloth",
+        "qty": 1
+      }
+    ],
+    "time": 15,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "textil_207",
     "name": "Costurar Camisa",
     "description": "",
     "category": "textil",
@@ -4037,7 +5500,7 @@
     "tier": 2
   },
   {
-    "id": "textil_152",
+    "id": "textil_208",
     "name": "Costurar Mochila",
     "description": "",
     "category": "textil",
@@ -4070,7 +5533,7 @@
     "tier": 3
   },
   {
-    "id": "couro_153",
+    "id": "couro_209",
     "name": "Costurar Cinto de Ferramentas",
     "description": "",
     "category": "couro",
@@ -4099,7 +5562,7 @@
     "tier": 3
   },
   {
-    "id": "maquinas_154",
+    "id": "maquinas_210",
     "name": "Montar Motor",
     "description": "",
     "category": "maquinas",
@@ -4134,7 +5597,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_155",
+    "id": "maquinas_211",
     "name": "Montar Gerador",
     "description": "",
     "category": "maquinas",
@@ -4167,7 +5630,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_156",
+    "id": "maquinas_212",
     "name": "Montar Trituradora",
     "description": "",
     "category": "maquinas",
@@ -4200,7 +5663,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_157",
+    "id": "maquinas_213",
     "name": "Montar Misturadora",
     "description": "",
     "category": "maquinas",
@@ -4233,7 +5696,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_158",
+    "id": "maquinas_214",
     "name": "Montar Esteira Transportadora",
     "description": "",
     "category": "maquinas",
@@ -4266,7 +5729,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_159",
+    "id": "maquinas_215",
     "name": "Construir Núcleo de Fábrica",
     "description": "",
     "category": "maquinas",
@@ -4311,7 +5774,7 @@
     "tier": 6
   },
   {
-    "id": "estacoes_160",
+    "id": "estacoes_216",
     "name": "Construir Fogueira",
     "description": "Constrói a estação \"Fogueira\".",
     "category": "estacoes",
@@ -4340,7 +5803,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_161",
+    "id": "estacoes_217",
     "name": "Construir Bancada de Trabalho",
     "description": "Constrói a estação \"Bancada de Trabalho\".",
     "category": "estacoes",
@@ -4365,7 +5828,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_162",
+    "id": "estacoes_218",
     "name": "Construir Serraria",
     "description": "Constrói a estação \"Serraria\".",
     "category": "estacoes",
@@ -4390,7 +5853,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_163",
+    "id": "estacoes_219",
     "name": "Construir Forno de Carvão",
     "description": "Constrói a estação \"Forno de Carvão\".",
     "category": "estacoes",
@@ -4415,7 +5878,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_164",
+    "id": "estacoes_220",
     "name": "Construir Cortador de Pedra",
     "description": "Constrói a estação \"Cortador de Pedra\".",
     "category": "estacoes",
@@ -4440,7 +5903,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_165",
+    "id": "estacoes_221",
     "name": "Construir Forno de Fundição",
     "description": "Constrói a estação \"Forno de Fundição\".",
     "category": "estacoes",
@@ -4465,7 +5928,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_166",
+    "id": "estacoes_222",
     "name": "Construir Alto-Forno",
     "description": "Constrói a estação \"Alto-Forno\".",
     "category": "estacoes",
@@ -4494,7 +5957,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_167",
+    "id": "estacoes_223",
     "name": "Construir Forja",
     "description": "Constrói a estação \"Forja\".",
     "category": "estacoes",
@@ -4523,7 +5986,7 @@
     "tier": 3
   },
   {
-    "id": "estacoes_168",
+    "id": "estacoes_224",
     "name": "Construir Bigorna",
     "description": "Constrói a estação \"Bigorna\".",
     "category": "estacoes",
@@ -4548,7 +6011,7 @@
     "tier": 3
   },
   {
-    "id": "estacoes_169",
+    "id": "estacoes_225",
     "name": "Construir Moinho de Vento",
     "description": "Constrói a estação \"Moinho de Vento\".",
     "category": "estacoes",
@@ -4577,7 +6040,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_170",
+    "id": "estacoes_226",
     "name": "Construir Forno de Padaria",
     "description": "Constrói a estação \"Forno de Padaria\".",
     "category": "estacoes",
@@ -4602,7 +6065,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_171",
+    "id": "estacoes_227",
     "name": "Construir Bancada de Cozinha",
     "description": "Constrói a estação \"Bancada de Cozinha\".",
     "category": "estacoes",
@@ -4627,7 +6090,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_172",
+    "id": "estacoes_228",
     "name": "Construir Tear",
     "description": "Constrói a estação \"Tear\".",
     "category": "estacoes",
@@ -4652,7 +6115,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_173",
+    "id": "estacoes_229",
     "name": "Construir Curtume",
     "description": "Constrói a estação \"Curtume\".",
     "category": "estacoes",
@@ -4681,7 +6144,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_174",
+    "id": "estacoes_230",
     "name": "Construir Prensa",
     "description": "Constrói a estação \"Prensa\".",
     "category": "estacoes",
@@ -4710,7 +6173,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_175",
+    "id": "estacoes_231",
     "name": "Construir Laboratório Químico",
     "description": "Constrói a estação \"Laboratório Químico\".",
     "category": "estacoes",
@@ -4739,7 +6202,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_176",
+    "id": "estacoes_232",
     "name": "Construir Refinaria",
     "description": "Constrói a estação \"Refinaria\".",
     "category": "estacoes",
@@ -4768,7 +6231,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_177",
+    "id": "estacoes_233",
     "name": "Construir Montadora",
     "description": "Constrói a estação \"Montadora\".",
     "category": "estacoes",
@@ -4801,7 +6264,7 @@
     "tier": 5
   },
   {
-    "id": "estacoes_178",
+    "id": "estacoes_234",
     "name": "Construir Fábrica",
     "description": "Constrói a estação \"Fábrica\".",
     "category": "estacoes",
@@ -4834,7 +6297,7 @@
     "tier": 6
   },
   {
-    "id": "estacoes_179",
+    "id": "estacoes_235",
     "name": "Construir Canteiro de Cultivo",
     "description": "Constrói a estação \"Canteiro de Cultivo\".",
     "category": "estacoes",
@@ -4859,7 +6322,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_180",
+    "id": "estacoes_236",
     "name": "Construir Pasto",
     "description": "Constrói a estação \"Pasto\".",
     "category": "estacoes",
@@ -4884,7 +6347,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_181",
+    "id": "estacoes_237",
     "name": "Construir Poço",
     "description": "Constrói a estação \"Poço\".",
     "category": "estacoes",
@@ -4909,7 +6372,7 @@
     "tier": 1
   },
   {
-    "id": "raros_182",
+    "id": "raros_238",
     "name": "Lapidar Gema",
     "description": "",
     "category": "raros",
@@ -4936,7 +6399,7 @@
     "tier": 4
   },
   {
-    "id": "raros_183",
+    "id": "raros_239",
     "name": "Forjar Anel de Ouro",
     "description": "",
     "category": "raros",
@@ -4963,7 +6426,7 @@
     "tier": 4
   },
   {
-    "id": "raros_184",
+    "id": "raros_240",
     "name": "Forjar Amuleto de Prata",
     "description": "",
     "category": "raros",
@@ -4994,7 +6457,7 @@
     "tier": 4
   },
   {
-    "id": "raros_185",
+    "id": "raros_241",
     "name": "Forjar Lâmina Encantada",
     "description": "",
     "category": "raros",
@@ -5029,7 +6492,7 @@
     "tier": 5
   },
   {
-    "id": "raros_186",
+    "id": "raros_242",
     "name": "Forjar Martelo Primoroso",
     "description": "",
     "category": "raros",
@@ -5064,7 +6527,7 @@
     "tier": 5
   },
   {
-    "id": "raros_187",
+    "id": "raros_243",
     "name": "Sintetizar Diamante",
     "description": "Submete carvão puro a calor e pressão extremos no laboratório químico até formar um diamante.",
     "category": "raros",
@@ -5094,7 +6557,7 @@
     "tier": 6
   },
   {
-    "id": "raros_188",
+    "id": "raros_244",
     "name": "Montar Relíquia Ancestral",
     "description": "",
     "category": "raros",
@@ -5127,7 +6590,7 @@
     "tier": 6
   },
   {
-    "id": "raros_189",
+    "id": "raros_245",
     "name": "Erguer Troféu do Artesão",
     "description": "",
     "category": "raros",
@@ -5156,7 +6619,7 @@
     "tier": 6
   },
   {
-    "id": "coleta_190",
+    "id": "coleta_246",
     "name": "Coletar Erva Medicinal",
     "description": "Coleta manual de Erva Medicinal.",
     "category": "coleta",
@@ -5176,7 +6639,7 @@
     "tier": 1
   },
   {
-    "id": "medicina_191",
+    "id": "medicina_247",
     "name": "Preparar Bandagem",
     "description": "",
     "category": "medicina",
@@ -5205,7 +6668,7 @@
     "tier": 2
   },
   {
-    "id": "medicina_192",
+    "id": "medicina_248",
     "name": "Preparar Pomada Curativa",
     "description": "",
     "category": "medicina",
@@ -5234,7 +6697,7 @@
     "tier": 3
   },
   {
-    "id": "iluminacao_193",
+    "id": "iluminacao_249",
     "name": "Fazer Tocha",
     "description": "",
     "category": "iluminacao",
@@ -5267,7 +6730,7 @@
     "tier": 2
   },
   {
-    "id": "iluminacao_194",
+    "id": "iluminacao_250",
     "name": "Montar Lanterna a Óleo",
     "description": "",
     "category": "iluminacao",
@@ -5302,7 +6765,7 @@
     "tier": 3
   },
   {
-    "id": "armas_195",
+    "id": "armas_251",
     "name": "Talhar Arco de Madeira",
     "description": "",
     "category": "armas",
@@ -5333,7 +6796,7 @@
     "tier": 2
   },
   {
-    "id": "armas_196",
+    "id": "armas_252",
     "name": "Fabricar Flechas",
     "description": "",
     "category": "armas",
@@ -5366,7 +6829,7 @@
     "tier": 2
   },
   {
-    "id": "ferramentas_197",
+    "id": "ferramentas_253",
     "name": "Montar Vara de Pesca",
     "description": "",
     "category": "ferramentas",
@@ -5399,7 +6862,7 @@
     "tier": 2
   },
   {
-    "id": "textil_198",
+    "id": "textil_254",
     "name": "Costurar Calça",
     "description": "",
     "category": "textil",
@@ -5424,7 +6887,7 @@
     "tier": 2
   },
   {
-    "id": "textil_199",
+    "id": "textil_255",
     "name": "Costurar Chapéu",
     "description": "",
     "category": "textil",
@@ -5449,7 +6912,7 @@
     "tier": 2
   },
   {
-    "id": "couro_200",
+    "id": "couro_256",
     "name": "Costurar Luvas de Couro",
     "description": "",
     "category": "couro",
@@ -5478,7 +6941,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_201",
+    "id": "construcao_257",
     "name": "Construir Parede de Pedra",
     "description": "",
     "category": "construcao",
@@ -5505,7 +6968,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_202",
+    "id": "construcao_258",
     "name": "Construir Piso de Pedra",
     "description": "",
     "category": "construcao",
@@ -5532,7 +6995,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_203",
+    "id": "construcao_259",
     "name": "Construir Parede de Tijolo",
     "description": "",
     "category": "construcao",
@@ -5559,7 +7022,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_204",
+    "id": "construcao_260",
     "name": "Construir Casa de Pedra",
     "description": "",
     "category": "construcao",
@@ -5594,7 +7057,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_205",
+    "id": "alimentos_261",
     "name": "Cozinhar Sopa",
     "description": "",
     "category": "alimentos",
@@ -5632,7 +7095,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_206",
+    "id": "alimentos_262",
     "name": "Assar Bolo",
     "description": "",
     "category": "alimentos",
@@ -5674,7 +7137,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_207",
+    "id": "alimentos_263",
     "name": "Assar Pão de Milho",
     "description": "",
     "category": "alimentos",
@@ -5712,7 +7175,7 @@
     "tier": 2
   },
   {
-    "id": "textil_208",
+    "id": "textil_264",
     "name": "Costurar Casaco de Lã",
     "description": "",
     "category": "textil",
@@ -5741,7 +7204,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_209",
+    "id": "metalurgia_265",
     "name": "Usinar Componente de Precisão",
     "description": "",
     "category": "metalurgia",
@@ -5768,7 +7231,7 @@
     "tier": 3
   },
   {
-    "id": "maquinas_210",
+    "id": "maquinas_266",
     "name": "Montar Mecanismo de Relojoaria",
     "description": "",
     "category": "maquinas",
@@ -5799,5 +7262,1174 @@
     "fuel": [],
     "energy": 0,
     "tier": 5
+  },
+  {
+    "id": "eletronica_267",
+    "name": "Purificar Silício",
+    "description": "",
+    "category": "eletronica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sand",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "silicon",
+        "qty": 1
+      }
+    ],
+    "time": 18,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "eletronica_268",
+    "name": "Fabricar Wafer de Silício",
+    "description": "",
+    "category": "eletronica",
+    "station": "advanced_foundry",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "silicon",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "silicon_wafer",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 1200,
+    "tier": 7
+  },
+  {
+    "id": "eletronica_269",
+    "name": "Martelar Chapa de Titânio",
+    "description": "",
+    "category": "eletronica",
+    "station": "advanced_foundry",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "titanium_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "titanium_plate",
+        "qty": 2
+      }
+    ],
+    "time": 18,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "eletronica_270",
+    "name": "Montar Placa de Circuito",
+    "description": "",
+    "category": "eletronica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "silicon_wafer",
+        "qty": 1
+      },
+      {
+        "item": "copper_ingot",
+        "qty": 1
+      },
+      {
+        "item": "plastic",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "circuit_board",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "eletronica_271",
+    "name": "Gravar Microchip",
+    "description": "",
+    "category": "eletronica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "circuit_board",
+        "qty": 2
+      },
+      {
+        "item": "gold_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "microchip",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "eletronica_272",
+    "name": "Montar Unidade de Processamento",
+    "description": "",
+    "category": "eletronica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "microchip",
+        "qty": 4
+      },
+      {
+        "item": "silicon_wafer",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "processor_unit",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "eletronica_273",
+    "name": "Montar Computador",
+    "description": "",
+    "category": "eletronica",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "processor_unit",
+        "qty": 1
+      },
+      {
+        "item": "metal_plate",
+        "qty": 2
+      },
+      {
+        "item": "glass",
+        "qty": 2
+      },
+      {
+        "item": "plastic",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "computer",
+        "qty": 1
+      }
+    ],
+    "time": 45,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "coleta_274",
+    "name": "Coletar Minério de Urânio",
+    "description": "Coleta manual de Minério de Urânio.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "uranium_ore",
+        "qty": 1
+      }
+    ],
+    "time": 12,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "eletronica_275",
+    "name": "Enriquecer Urânio",
+    "description": "",
+    "category": "eletronica",
+    "station": "reactor",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "uranium_ore",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "enriched_uranium",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 5000,
+    "tier": 9
+  },
+  {
+    "id": "eletronica_276",
+    "name": "Encapsular Vareta de Combustível",
+    "description": "",
+    "category": "eletronica",
+    "station": "reactor",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "enriched_uranium",
+        "qty": 2
+      },
+      {
+        "item": "titanium_plate",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "uranium_fuel_rod",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 9
+  },
+  {
+    "id": "energia_277",
+    "name": "Montar Bateria",
+    "description": "",
+    "category": "energia",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "lithium_ingot",
+        "qty": 2
+      },
+      {
+        "item": "plastic",
+        "qty": 1
+      },
+      {
+        "item": "copper_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "battery",
+        "qty": 1
+      }
+    ],
+    "time": 22,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "energia_278",
+    "name": "Montar Painel Solar",
+    "description": "",
+    "category": "energia",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "silicon_wafer",
+        "qty": 3
+      },
+      {
+        "item": "glass",
+        "qty": 2
+      },
+      {
+        "item": "aluminum_ingot",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "solar_panel",
+        "qty": 1
+      }
+    ],
+    "time": 35,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "automacao_279",
+    "name": "Montar Braço Robótico",
+    "description": "",
+    "category": "automacao",
+    "station": "automation_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "metal_gear",
+        "qty": 3
+      },
+      {
+        "item": "processor_unit",
+        "qty": 1
+      },
+      {
+        "item": "engine",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "robotic_arm",
+        "qty": 1
+      }
+    ],
+    "time": 45,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "automacao_280",
+    "name": "Montar Drone",
+    "description": "",
+    "category": "automacao",
+    "station": "automation_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "robotic_arm",
+        "qty": 1
+      },
+      {
+        "item": "battery",
+        "qty": 2
+      },
+      {
+        "item": "aluminum_ingot",
+        "qty": 3
+      },
+      {
+        "item": "processor_unit",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "drone",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "automacao_281",
+    "name": "Construir Mega-Fábrica",
+    "description": "",
+    "category": "automacao",
+    "station": "factory",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "factory_core",
+        "qty": 1
+      },
+      {
+        "item": "robotic_arm",
+        "qty": 4
+      },
+      {
+        "item": "solar_panel",
+        "qty": 6
+      },
+      {
+        "item": "computer",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mega_factory",
+        "qty": 1
+      }
+    ],
+    "time": 100,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "aeroespacial_282",
+    "name": "Refinar Combustível de Foguete",
+    "description": "",
+    "category": "aeroespacial",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "refined_oil",
+        "qty": 3
+      },
+      {
+        "item": "saltpeter",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "rocket_fuel",
+        "qty": 2
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "aeroespacial_283",
+    "name": "Montar Motor de Foguete",
+    "description": "",
+    "category": "aeroespacial",
+    "station": "launch_pad",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "titanium_plate",
+        "qty": 4
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 4
+      },
+      {
+        "item": "engine",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "rocket_engine",
+        "qty": 1
+      }
+    ],
+    "time": 70,
+    "fuel": [],
+    "energy": 0,
+    "tier": 9
+  },
+  {
+    "id": "aeroespacial_284",
+    "name": "Montar Satélite",
+    "description": "",
+    "category": "aeroespacial",
+    "station": "launch_pad",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "computer",
+        "qty": 2
+      },
+      {
+        "item": "solar_panel",
+        "qty": 4
+      },
+      {
+        "item": "aluminum_ingot",
+        "qty": 6
+      },
+      {
+        "item": "rocket_engine",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "satellite",
+        "qty": 1
+      }
+    ],
+    "time": 90,
+    "fuel": [],
+    "energy": 0,
+    "tier": 9
+  },
+  {
+    "id": "aeroespacial_285",
+    "name": "Montar Estação Espacial",
+    "description": "",
+    "category": "aeroespacial",
+    "station": "launch_pad",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "satellite",
+        "qty": 2
+      },
+      {
+        "item": "mega_factory",
+        "qty": 1
+      },
+      {
+        "item": "robotic_arm",
+        "qty": 6
+      },
+      {
+        "item": "drone",
+        "qty": 4
+      },
+      {
+        "item": "uranium_fuel_rod",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "space_station",
+        "qty": 1
+      }
+    ],
+    "time": 180,
+    "fuel": [],
+    "energy": 0,
+    "tier": 9
+  },
+  {
+    "id": "aeroespacial_286",
+    "name": "Consagrar o Legado do Artesão",
+    "description": "",
+    "category": "aeroespacial",
+    "station": "launch_pad",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "trophy",
+        "qty": 1
+      },
+      {
+        "item": "space_station",
+        "qty": 1
+      },
+      {
+        "item": "ancient_relic",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "legacy_trophy",
+        "qty": 1
+      }
+    ],
+    "time": 300,
+    "fuel": [],
+    "energy": 0,
+    "tier": 10
+  },
+  {
+    "id": "armaduras_287",
+    "name": "Fabricar Capacete de Couro",
+    "description": "",
+    "category": "armaduras",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 2
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather_helmet",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "armaduras_288",
+    "name": "Fabricar Peitoral de Couro",
+    "description": "",
+    "category": "armaduras",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 4
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather_chestplate",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "armaduras_289",
+    "name": "Fabricar Perneira de Couro",
+    "description": "",
+    "category": "armaduras",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "leather",
+        "qty": 3
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "leather_leggings",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "armaduras_290",
+    "name": "Fabricar Capacete de Ferro",
+    "description": "",
+    "category": "armaduras",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 2
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_helmet",
+        "qty": 1
+      }
+    ],
+    "time": 24,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "armaduras_291",
+    "name": "Fabricar Peitoral de Ferro",
+    "description": "",
+    "category": "armaduras",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 4
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_chestplate",
+        "qty": 1
+      }
+    ],
+    "time": 24,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "armaduras_292",
+    "name": "Fabricar Perneira de Ferro",
+    "description": "",
+    "category": "armaduras",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 3
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_leggings",
+        "qty": 1
+      }
+    ],
+    "time": 24,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "armaduras_293",
+    "name": "Fabricar Capacete de Aço",
+    "description": "",
+    "category": "armaduras",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 2
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_helmet",
+        "qty": 1
+      }
+    ],
+    "time": 28,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "armaduras_294",
+    "name": "Fabricar Peitoral de Aço",
+    "description": "",
+    "category": "armaduras",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 4
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_chestplate",
+        "qty": 1
+      }
+    ],
+    "time": 28,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "armaduras_295",
+    "name": "Fabricar Perneira de Aço",
+    "description": "",
+    "category": "armaduras",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 3
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "steel_leggings",
+        "qty": 1
+      }
+    ],
+    "time": 28,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "armaduras_296",
+    "name": "Fabricar Capacete de Titânio",
+    "description": "",
+    "category": "armaduras",
+    "station": "advanced_foundry",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "titanium_ingot",
+        "qty": 2
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "titanium_helmet",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "armaduras_297",
+    "name": "Fabricar Peitoral de Titânio",
+    "description": "",
+    "category": "armaduras",
+    "station": "advanced_foundry",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "titanium_ingot",
+        "qty": 4
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "titanium_chestplate",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "armaduras_298",
+    "name": "Fabricar Perneira de Titânio",
+    "description": "",
+    "category": "armaduras",
+    "station": "advanced_foundry",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "titanium_ingot",
+        "qty": 3
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "titanium_leggings",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "estacoes_299",
+    "name": "Construir Fundição Avançada",
+    "description": "Constrói a estação \"Fundição Avançada\".",
+    "category": "estacoes",
+    "station": "blast_furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "brick",
+        "qty": 30
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 10
+      },
+      {
+        "item": "titanium_ingot",
+        "qty": 5
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_advanced_foundry",
+        "qty": 1
+      }
+    ],
+    "time": 90,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "estacoes_300",
+    "name": "Construir Oficina de Eletrônica",
+    "description": "Constrói a estação \"Oficina de Eletrônica\".",
+    "category": "estacoes",
+    "station": "assembler",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "glass",
+        "qty": 10
+      },
+      {
+        "item": "wire",
+        "qty": 10
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 8
+      },
+      {
+        "item": "metal_plate",
+        "qty": 5
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_electronics_workshop",
+        "qty": 1
+      }
+    ],
+    "time": 80,
+    "fuel": [],
+    "energy": 0,
+    "tier": 7
+  },
+  {
+    "id": "estacoes_301",
+    "name": "Construir Laboratório de Automação",
+    "description": "Constrói a estação \"Laboratório de Automação\".",
+    "category": "estacoes",
+    "station": "electronics_workshop",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "processor_unit",
+        "qty": 3
+      },
+      {
+        "item": "metal_gear",
+        "qty": 10
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 10
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_automation_lab",
+        "qty": 1
+      }
+    ],
+    "time": 100,
+    "fuel": [],
+    "energy": 0,
+    "tier": 8
+  },
+  {
+    "id": "estacoes_302",
+    "name": "Construir Reator",
+    "description": "Constrói a estação \"Reator\".",
+    "category": "estacoes",
+    "station": "advanced_foundry",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "titanium_plate",
+        "qty": 10
+      },
+      {
+        "item": "steel_ingot",
+        "qty": 15
+      },
+      {
+        "item": "brick",
+        "qty": 40
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_reactor",
+        "qty": 1
+      }
+    ],
+    "time": 150,
+    "fuel": [],
+    "energy": 0,
+    "tier": 9
+  },
+  {
+    "id": "estacoes_303",
+    "name": "Construir Plataforma de Lançamento",
+    "description": "Constrói a estação \"Plataforma de Lançamento\".",
+    "category": "estacoes",
+    "station": "automation_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "steel_ingot",
+        "qty": 30
+      },
+      {
+        "item": "titanium_plate",
+        "qty": 15
+      },
+      {
+        "item": "computer",
+        "qty": 3
+      },
+      {
+        "item": "robotic_arm",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "station_launch_pad",
+        "qty": 1
+      }
+    ],
+    "time": 200,
+    "fuel": [],
+    "energy": 0,
+    "tier": 9
   }
 ]

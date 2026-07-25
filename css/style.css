@@ -17,6 +17,10 @@
   --tier4: #e08e6e;
   --tier5: #c37be0;
   --tier6: #e06e9c;
+  --tier7: #4fd1c5;
+  --tier8: #4f7cd1;
+  --tier9: #9b4fd1;
+  --tier10: #d14f4f;
   font-size: 15px;
 }
 
@@ -172,6 +176,10 @@ html, body {
 .tier-4 { color: var(--tier4); border: 1px solid var(--tier4); }
 .tier-5 { color: var(--tier5); border: 1px solid var(--tier5); }
 .tier-6 { color: var(--tier6); border: 1px solid var(--tier6); }
+.tier-7 { color: var(--tier7); border: 1px solid var(--tier7); }
+.tier-8 { color: var(--tier8); border: 1px solid var(--tier8); }
+.tier-9 { color: var(--tier9); border: 1px solid var(--tier9); }
+.tier-10 { color: var(--tier10); border: 1px solid var(--tier10); }
 
 .card .desc {
   color: var(--text-dim);

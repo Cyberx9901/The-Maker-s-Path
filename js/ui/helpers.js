@@ -23,7 +23,7 @@ export function formatDuration(ms) {
 }
 
 export function tierClass(tier) {
-  const t = Math.min(6, Math.max(1, tier || 1));
+  const t = Math.min(10, Math.max(1, tier || 1));
   return `tier-${t}`;
 }
 
