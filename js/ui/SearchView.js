@@ -1,6 +1,7 @@
 import { renderItemDetail } from "./ItemDetail.js";
 
 let lastSelectedId = null;
+let searchQuery = "";
 
 export function renderSearchView(container, ctx) {
   container.innerHTML = "";
@@ -16,6 +17,7 @@ export function renderSearchView(container, ctx) {
   input.placeholder = "Buscar item (ex: trigo, ferro, pão...)";
   input.style.width = "100%";
   input.style.marginBottom = "0.6rem";
+  input.value = searchQuery;
   listPane.append(input);
 
   const resultsBox = document.createElement("div");
@@ -31,6 +33,7 @@ export function renderSearchView(container, ctx) {
   }
 
   function drawResults() {
+    searchQuery = input.value;
     const q = input.value.trim().toLowerCase();
     resultsBox.innerHTML = "";
     const items = ctx.data.items

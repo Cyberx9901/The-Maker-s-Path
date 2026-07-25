@@ -64,9 +64,33 @@ async function bootstrap() {
 
   function renderActiveTab(force = false) {
     const pane = panes[activeTab];
-    if (pane) pane.render(pane.el, ctx);
+    if (pane) renderPanePreservingFocus(pane, ctx);
     updateTopBar();
     updateQueueBadge();
+  }
+
+  // Um job concluindo em segundo plano (ou qualquer refreshAll) força um
+  // re-render completo da aba ativa — o que normalmente destruiria e
+  // recriaria um campo de texto que o jogador esteja digitando, tirando o
+  // foco a cada tecla. Aqui guardamos qual input tinha foco (por placeholder,
+  // que é estável entre re-renders) e devolvemos o foco + posição do cursor
+  // depois de redesenhar.
+  function renderPanePreservingFocus(pane, ctx) {
+    const active = document.activeElement;
+    let restore = null;
+    if (active && pane.el.contains(active) && (active.tagName === "INPUT" || active.tagName === "TEXTAREA")) {
+      restore = { placeholder: active.placeholder, selStart: active.selectionStart, selEnd: active.selectionEnd };
+    }
+    pane.render(pane.el, ctx);
+    if (restore) {
+      const candidate = [...pane.el.querySelectorAll("input, textarea")].find((el) => el.placeholder === restore.placeholder);
+      if (candidate) {
+        candidate.focus();
+        if (typeof restore.selStart === "number") {
+          try { candidate.setSelectionRange(restore.selStart, restore.selEnd); } catch { /* alguns tipos de input não suportam */ }
+        }
+      }
+    }
   }
 
   function updateTopBar() {

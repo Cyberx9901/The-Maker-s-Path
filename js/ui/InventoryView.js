@@ -1,5 +1,7 @@
 import { categoryLabel } from "./helpers.js";
 
+let inventoryQuery = "";
+
 export function renderInventoryView(container, ctx) {
   container.innerHTML = "";
 
@@ -8,6 +10,7 @@ export function renderInventoryView(container, ctx) {
   const textInput = document.createElement("input");
   textInput.type = "text";
   textInput.placeholder = "Buscar no inventário...";
+  textInput.value = inventoryQuery;
   bar.append(textInput);
   container.append(bar);
 
@@ -16,6 +19,7 @@ export function renderInventoryView(container, ctx) {
 
   function draw() {
     listWrap.innerHTML = "";
+    inventoryQuery = textInput.value;
     const q = textInput.value.trim().toLowerCase();
     const entries = [...ctx.state.inventory.entries()].filter(([, qty]) => qty > 0);
     const rows = entries
