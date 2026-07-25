@@ -23,7 +23,8 @@ function buildJobCard(job, ctx) {
   const top = document.createElement("div");
   top.className = "job-top";
   const st = ctx.data.getStation(job.station);
-  top.innerHTML = `<span>${job.recipeName}</span><span>${st ? st.name : job.station}</span>`;
+  const autoTag = job.exempt ? ` <span class="tier-chip" title="Isento do limite de fila: veio do Módulo de Automação">automação</span>` : "";
+  top.innerHTML = `<span>${job.recipeName}${autoTag}</span><span>${st ? st.name : job.station}</span>`;
   card.append(top);
 
   const track = document.createElement("div");

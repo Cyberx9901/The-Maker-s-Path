@@ -34,7 +34,9 @@ export function captureState(state, engine) {
       totalTimeMs: j.totalTimeMs,
       elapsedMs: j.elapsedMs,
       status: j.status,
+      exempt: !!j.exempt,
     })),
+    pendingAutomationSteps: engine.pendingAutomationSteps,
     timeScale: engine.timeScale,
   };
 }
@@ -77,7 +79,12 @@ export function applyState(save, data, state, engine) {
       elapsedMs: j.elapsedMs,
       status: j.status === "active" ? "active" : "pending",
       done: false,
+      exempt: !!j.exempt,
     }));
+
+  engine.pendingAutomationSteps = Array.isArray(save.pendingAutomationSteps)
+    ? save.pendingAutomationSteps.filter((s) => s && data.getRecipe(s.recipeId) && s.remainingCount > 0)
+    : [];
 
   engine.timeScale = typeof save.timeScale === "number" ? save.timeScale : 1;
 }

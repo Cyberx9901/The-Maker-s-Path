@@ -41,9 +41,11 @@ export function renderStationsView(container, ctx) {
 
     const meta = document.createElement("div");
     meta.className = "req-line";
+    const regular = ctx.engine.regularJobsForStation(st.id);
     const total = ctx.engine.totalJobsForStation(st.id);
+    const automation = total - regular;
     const busy = ctx.engine.activeJobsForStation(st.id) > 0;
-    meta.textContent = `Processa 1 tarefa por vez · ${busy ? "Em uso" : "Livre"} · Fila: ${total}/${ctx.engine.effectiveMaxQueuePerStation()}`;
+    meta.textContent = `Processa 1 tarefa por vez · ${busy ? "Em uso" : "Livre"} · Fila: ${regular}/${ctx.engine.effectiveMaxQueuePerStation()}${automation > 0 ? ` (+${automation} automação)` : ""}`;
     card.append(meta);
 
     grid.append(card);

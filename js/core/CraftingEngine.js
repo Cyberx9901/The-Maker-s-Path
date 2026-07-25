@@ -19,6 +19,8 @@ export class CraftingEngine {
     this.state = gameState;
     /** @type {Array<Job>} inclui tarefas "pending" (na fila) e "active" (rodando) */
     this.jobs = [];
+    /** @type {Array<{recipeId: string, remainingCount: number}>} passos do plano do Módulo de Automação ainda não iniciados (aguardando dependências) */
+    this.pendingAutomationSteps = [];
     this.timeScale = 1;
     this.listeners = new Set();
   }
@@ -48,9 +50,14 @@ export class CraftingEngine {
     return this.jobs.filter((j) => j.station === stationId && j.status === "pending").length;
   }
 
-  /** Total de tarefas (ativa + na fila) para uma estação, contra o limite efetivo (base + bônus de catalisador ativo). */
+  /** Total de tarefas (ativa + na fila) para uma estação, incluindo as isentas do limite (do Módulo de Automação). Uso: exibição. */
   totalJobsForStation(stationId) {
     return this.jobs.filter((j) => j.station === stationId).length;
+  }
+
+  /** Tarefas "normais" (não isentas) numa estação — é contra isso que o limite de fila vale. */
+  regularJobsForStation(stationId) {
+    return this.jobs.filter((j) => j.station === stationId && !j.exempt).length;
   }
 
   get maxQueuePerStation() {
@@ -77,8 +84,11 @@ export class CraftingEngine {
    * adicionada (estação construída, ferramentas, insumos, combustível, fila
    * não cheia). Estação ocupada (mas com espaço na fila) NÃO é motivo de
    * falha — a tarefa simplesmente entra na fila e espera a vez dela.
+   *
+   * `opts.ignoreQueueCap` pula a checagem de fila cheia — usado apenas pelo
+   * Módulo de Automação, o único item permitido a extrapolar o limite de 6.
    */
-  checkRequirements(recipeId) {
+  checkRequirements(recipeId, opts = {}) {
     const recipe = this.data.getRecipe(recipeId);
     const reasons = [];
     if (!recipe) return { ok: false, reasons: ["Receita desconhecida"] };
@@ -86,9 +96,9 @@ export class CraftingEngine {
     if (!this.state.isStationBuilt(recipe.station)) {
       const st = this.data.getStation(recipe.station);
       reasons.push(`Requer estação: ${st ? st.name : recipe.station}`);
-    } else {
+    } else if (!opts.ignoreQueueCap) {
       const max = this.effectiveMaxQueuePerStation();
-      if (this.totalJobsForStation(recipe.station) >= max) {
+      if (this.regularJobsForStation(recipe.station) >= max) {
         const st = this.data.getStation(recipe.station);
         reasons.push(`Fila cheia (${max}/${max}) em ${st ? st.name : recipe.station}`);
       }
@@ -120,8 +130,9 @@ export class CraftingEngine {
     return { ok: reasons.length === 0, reasons };
   }
 
-  startCraft(recipeId) {
-    const { ok, reasons } = this.checkRequirements(recipeId);
+  /** `opts.exemptFromQueueCap` marca o job como isento do limite de fila (usado pelo plano do Módulo de Automação). */
+  startCraft(recipeId, opts = {}) {
+    const { ok, reasons } = this.checkRequirements(recipeId, { ignoreQueueCap: opts.exemptFromQueueCap });
     if (!ok) return { ok: false, reasons };
     const recipe = this.data.getRecipe(recipeId);
 
@@ -137,6 +148,7 @@ export class CraftingEngine {
       elapsedMs: 0,
       status: startsNow ? "active" : "pending",
       done: false,
+      exempt: !!opts.exemptFromQueueCap,
     };
     this.jobs.push(job);
     this.state.addLog(startsNow ? `Iniciado: ${recipe.name}` : `Adicionado à fila: ${recipe.name}`);
@@ -166,12 +178,109 @@ export class CraftingEngine {
   }
 
   /**
+   * Escolhe a melhor receita para produzir `itemId` quando o planejador
+   * precisa repor um insumo em falta: evita receitas "auto-referentes" (que
+   * também consomem o próprio item, como "Ordenhar Vaca" que precisa de
+   * `cow_raised` para produzir mais `cow_raised`) sempre que houver
+   * alternativa, prefere estações já construídas, tier mais baixo e menos
+   * insumos — a mesma lógica que usei pra testar o jogo automaticamente.
+   */
+  _pickBestRecipeForItem(itemId) {
+    const options = this.data.getRecipesProducing(itemId);
+    const nonSelfReferencing = options.filter((r) => !r.inputs.some((i) => i.item === itemId));
+    const candidates = nonSelfReferencing.length ? nonSelfReferencing : options;
+    if (!candidates.length) return null;
+    const stationCost = (r) => (r.station === "hand" || this.state.isStationBuilt(r.station) ? 0 : 1);
+    return [...candidates].sort(
+      (a, b) => stationCost(a) - stationCost(b) || a.tier - b.tier || a.inputs.length - b.inputs.length
+    )[0];
+  }
+
+  /**
+   * Monta um plano de produção resolvendo dependências recursivamente: se
+   * faltar um insumo, procura como produzi-lo a partir do que já existe no
+   * inventário (e assim por diante, recursivamente), incluindo construir
+   * estações e obter ferramentas que faltem. Não executa nada — só devolve
+   * a lista de passos (`{ recipeId, count }`, em ordem de dependência) que
+   * `useAutomationModule` depois vai tentando iniciar conforme os recursos
+   * ficam disponíveis. Simula um inventário "virtual" pra não mexer no
+   * estado real durante o planejamento.
+   */
+  planProduction(targetRecipeId, times) {
+    const recipe = this.data.getRecipe(targetRecipeId);
+    if (!recipe) return { ok: false, reasons: ["Receita desconhecida"], steps: [] };
+
+    const virtualQty = new Map(this.state.inventory);
+    const getVQty = (id) => virtualQty.get(id) || 0;
+    const steps = [];
+    let stepBudget = 3000;
+    let failReason = null;
+
+    const ensureRecipeRuns = (r, timesToRun, visiting) => {
+      if (stepBudget <= 0) {
+        failReason = failReason || "A cadeia necessária para automatizar essa receita é grande demais para planejar de uma vez.";
+        return false;
+      }
+      if (r.station !== "hand" && !this.state.isStationBuilt(r.station)) {
+        const stationItem = this.data.getStationBuildItem(r.station);
+        if (!stationItem || !ensureQty(stationItem, 1, visiting)) {
+          failReason = failReason || `Falta construir a estação necessária para "${r.name}".`;
+          return false;
+        }
+      }
+      for (const toolId of r.tools) {
+        if (!this.state.hasUsableTool(toolId) && getVQty(toolId) < 1) {
+          if (!ensureQty(toolId, 1, visiting)) {
+            const toolItem = this.data.getItem(toolId);
+            failReason = failReason || `Falta a ferramenta "${toolItem ? toolItem.name : toolId}".`;
+            return false;
+          }
+        }
+      }
+      for (const inp of r.inputs) {
+        if (!ensureQty(inp.item, getVQty(inp.item) + inp.qty * timesToRun, visiting)) return false;
+      }
+      for (const f of r.fuel) {
+        if (!ensureQty(f.item, getVQty(f.item) + f.qty * timesToRun, visiting)) return false;
+      }
+      for (const inp of r.inputs) virtualQty.set(inp.item, getVQty(inp.item) - inp.qty * timesToRun);
+      for (const f of r.fuel) virtualQty.set(f.item, getVQty(f.item) - f.qty * timesToRun);
+      for (const out of r.outputs) virtualQty.set(out.item, getVQty(out.item) + out.qty * timesToRun);
+      steps.push({ recipeId: r.id, count: timesToRun });
+      stepBudget -= timesToRun;
+      return true;
+    };
+
+    const ensureQty = (itemId, qty, visiting) => {
+      if (getVQty(itemId) >= qty) return true;
+      if (visiting.has(itemId)) return false;
+      const r = this._pickBestRecipeForItem(itemId);
+      if (!r) {
+        const item = this.data.getItem(itemId);
+        failReason = failReason || `Não existe nenhuma receita conhecida para produzir "${item ? item.name : itemId}".`;
+        return false;
+      }
+      const nextVisiting = new Set(visiting);
+      nextVisiting.add(itemId);
+      const missing = qty - getVQty(itemId);
+      const outQty = r.outputs.find((o) => o.item === itemId)?.qty || 1;
+      const runs = Math.ceil(missing / outQty);
+      return ensureRecipeRuns(r, runs, nextVisiting);
+    };
+
+    const ok = ensureRecipeRuns(recipe, times, new Set());
+    return { ok, steps, reasons: ok ? [] : [failReason || "Não foi possível montar um plano de produção."] };
+  }
+
+  /**
    * Consome 1 unidade de um Módulo de Automação (item consumível com
-   * `consumable.effect === "batch_craft"`) para enfileirar de uma vez o
-   * tamanho de lote configurado (`batchSize`, ex: 10x) de uma receita à
-   * escolha — em vez de clicar em "Produzir" repetidamente. Respeita o
-   * limite de fila normalmente: se não couber tudo, enfileira o que der e
-   * avisa quantas entraram.
+   * `consumable.effect === "batch_craft"`) para produzir `batchSize` (ex:
+   * 10x) de uma receita, resolvendo automaticamente qualquer dependência em
+   * falta: se faltar B pra fazer A mas existir C e D que juntos fazem B, o
+   * módulo programa "fazer B com C e D" antes de "fazer A com B". O plano
+   * inteiro roda em segundo plano conforme os recursos ficam prontos (cada
+   * passo ainda respeita o tempo real de produção). É o único item do jogo
+   * cujos jobs ignoram o limite de 6 na fila.
    */
   useAutomationModule(itemId, recipeId) {
     const item = this.data.getItem(itemId);
@@ -184,21 +293,54 @@ export class CraftingEngine {
     const recipe = this.data.getRecipe(recipeId);
     if (!recipe) return { ok: false, reasons: ["Receita desconhecida"] };
 
-    const { ok, reasons } = this.checkRequirements(recipeId);
-    if (!ok) return { ok: false, reasons };
-
     const batchSize = item.consumable.batchSize || 1;
+    const plan = this.planProduction(recipeId, batchSize);
+    if (!plan.ok) return { ok: false, reasons: plan.reasons };
+
     this.state.useConsumableCharge(itemId);
 
-    let queued = 0;
-    for (let i = 0; i < batchSize; i++) {
-      const res = this.startCraft(recipeId);
-      if (!res.ok) break;
-      queued++;
+    for (const step of plan.steps) {
+      const existing = this.pendingAutomationSteps.find((s) => s.recipeId === step.recipeId);
+      if (existing) existing.remainingCount += step.count;
+      else this.pendingAutomationSteps.push({ recipeId: step.recipeId, remainingCount: step.count });
     }
-    this.state.addLog(`Usado: ${item.name} — ${queued}x ${recipe.name} adicionado(s) à fila automaticamente.`);
+
+    const totalPlanned = plan.steps.reduce((sum, s) => sum + s.count, 0);
+    const distinctRecipes = new Set(plan.steps.map((s) => s.recipeId)).size;
+    this.state.addLog(
+      `Usado: ${item.name} — plano montado com ${distinctRecipes} receita(s) e ${totalPlanned} tarefa(s) no total para produzir ${batchSize}x ${recipe.name}.`
+    );
+
+    this._advanceAutomationPlan();
     this._emit();
-    return { ok: true, queued, requested: batchSize };
+    return { ok: true, distinctRecipes, totalPlanned };
+  }
+
+  /**
+   * Tenta iniciar quantos passos do plano de automação já tiverem os
+   * recursos prontos (ignora o limite de fila). Chamado sempre que algo
+   * pode ter mudado: logo depois de montar um plano, e sempre que um job
+   * termina — assim, assim que um insumo intermediário fica pronto, o
+   * próximo passo que dependia dele é iniciado sozinho, sem o jogador
+   * precisar clicar em nada.
+   */
+  _advanceAutomationPlan() {
+    if (!this.pendingAutomationSteps.length) return;
+    let progressed = true;
+    while (progressed) {
+      progressed = false;
+      for (const step of this.pendingAutomationSteps) {
+        if (step.remainingCount <= 0) continue;
+        const { ok } = this.checkRequirements(step.recipeId, { ignoreQueueCap: true });
+        if (!ok) continue;
+        const res = this.startCraft(step.recipeId, { exemptFromQueueCap: true });
+        if (res.ok) {
+          step.remainingCount -= 1;
+          progressed = true;
+        }
+      }
+      this.pendingAutomationSteps = this.pendingAutomationSteps.filter((s) => s.remainingCount > 0);
+    }
   }
 
   /** Promove a tarefa mais antiga da fila de uma estação para "active", se houver slot livre. */
@@ -242,6 +384,7 @@ export class CraftingEngine {
     if (changed) {
       this.jobs = this.jobs.filter((j) => !j.done);
       for (const stationId of stationsToPromote) this._promoteNextInQueue(stationId);
+      this._advanceAutomationPlan();
       this._emit();
     }
   }
@@ -289,6 +432,7 @@ export class CraftingEngine {
 
     this.jobs = this.jobs.filter((j) => !j.done);
     for (const stationId of stationIds) this._promoteNextInQueue(stationId);
+    this._advanceAutomationPlan();
     this._emit();
     return { completedCount: completedRecipeNames.length, completedRecipeNames, producedItems };
   }

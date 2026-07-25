@@ -90,18 +90,18 @@ export function renderRecipeCard(recipe, ctx) {
   });
   card.append(btn);
 
-  if (ok && ctx.state.hasConsumableCharge("automation_module")) {
+  if (ctx.state.hasConsumableCharge("automation_module")) {
     const autoBtn = document.createElement("button");
     autoBtn.className = "action-btn secondary";
     autoBtn.style.marginLeft = "0.5rem";
     autoBtn.textContent = "Automatizar x10";
-    autoBtn.title = "Usa 1 Módulo de Automação para enfileirar até 10x esta receita de uma vez.";
+    autoBtn.title = "Usa 1 Módulo de Automação para produzir 10x esta receita, resolvendo sozinho qualquer insumo em falta a partir do que você já tem.";
     autoBtn.addEventListener("click", () => {
       const result = ctx.engine.useAutomationModule("automation_module", recipe.id);
       if (!result.ok) {
         alert("Não foi possível automatizar:\n" + result.reasons.join("\n"));
-      } else if (result.queued < result.requested) {
-        alert(`Só coube ${result.queued} de ${result.requested} na fila (limite da estação atingido). Considere usar um Catalisador de Produção para aumentar a fila.`);
+      } else {
+        alert(`Plano montado: ${result.distinctRecipes} receita(s) e ${result.totalPlanned} tarefa(s) programadas — vão sendo iniciadas sozinhas conforme os recursos ficam prontos.`);
       }
       ctx.refreshAll();
     });
