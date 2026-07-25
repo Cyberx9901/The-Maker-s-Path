@@ -181,18 +181,6 @@ export class CraftingEngine {
     }
   }
 
-  _canAffordRecipe(recipe) {
-    for (const toolId of recipe.tools) if (!this.state.hasUsableTool(toolId)) return false;
-    for (const input of recipe.inputs) if (!this.state.hasQty(input.item, input.qty)) return false;
-    for (const fuel of recipe.fuel) if (!this.state.hasQty(fuel.item, fuel.qty)) return false;
-    return true;
-  }
-
-  _consumeRecipeResources(recipe) {
-    for (const input of recipe.inputs) this.state.removeItem(input.item, input.qty);
-    for (const fuel of recipe.fuel) this.state.removeItem(fuel.item, fuel.qty);
-  }
-
   /**
    * Credita produção que teria acontecido enquanto o jogador estava fora
    * (chamado uma vez, logo depois de carregar um save). `offlineRealMs` é o
@@ -200,15 +188,9 @@ export class CraftingEngine {
    * `timeScale` salva, igual ao tick() normal. Para cada estação, consome
    * esse tempo pela fila em ordem: completa quantas tarefas couberem
    * (encadeando pra próxima da fila) e deixa a tarefa em andamento com o
-   * progresso parcial correto quando o tempo acaba no meio dela.
-   *
-   * O limite de 6 tarefas por fila (checkRequirements/MAX_QUEUE_PER_STATION)
-   * só vale pra quando o jogador está jogando ativamente. Aqui, offline, se a
-   * fila acabar antes do tempo, o motor continua repetindo automaticamente a
-   * última receita daquela estação — sem limite de quantas vezes — enquanto
-   * houver insumos, combustível e ferramentas suficientes. Ou seja, o tempo
-   * offline nunca fica "desperdiçado" só porque a fila manual era pequena; o
-   * único limite real é ficar sem matéria-prima.
+   * progresso parcial correto quando o tempo acaba no meio dela. Só processa
+   * o que já estava de fato na fila (no máximo 6 por estação) — tempo
+   * offline que sobra além disso não gera produção extra.
    */
   fastForwardOffline(offlineRealMs) {
     const gameMs = offlineRealMs * this.timeScale;
@@ -220,12 +202,9 @@ export class CraftingEngine {
     for (const stationId of stationIds) {
       let remaining = gameMs;
       const stationJobs = this.jobs.filter((j) => j.station === stationId);
-      let lastRecipe = null;
-
       for (const job of stationJobs) {
         if (remaining <= 0) break;
         const recipe = this.data.getRecipe(job.recipeId);
-        lastRecipe = recipe;
         const needed = job.totalTimeMs - job.elapsedMs;
         if (remaining >= needed) {
           remaining -= needed;
@@ -239,40 +218,6 @@ export class CraftingEngine {
           job.status = "active";
           job.elapsedMs += remaining;
           remaining = 0;
-        }
-      }
-
-      // fila esvaziou (ou nunca teve 6 tarefas) mas ainda sobra tempo offline:
-      // repete a última receita indefinidamente enquanto os recursos aguentarem.
-      if (remaining > 0 && lastRecipe) {
-        const recipeTimeMs = lastRecipe.time * 1000;
-        let safety = 0;
-        while (remaining > 0 && this._canAffordRecipe(lastRecipe) && safety < 1_000_000) {
-          safety++;
-          if (remaining >= recipeTimeMs) {
-            this._consumeRecipeResources(lastRecipe);
-            const tempJob = { recipeId: lastRecipe.id, station: stationId, totalTimeMs: recipeTimeMs, elapsedMs: recipeTimeMs, done: false };
-            this._completeJob(tempJob);
-            completedRecipeNames.push(lastRecipe.name);
-            for (const output of lastRecipe.outputs) {
-              producedItems.set(output.item, (producedItems.get(output.item) || 0) + output.qty);
-            }
-            remaining -= recipeTimeMs;
-          } else {
-            // sobrou tempo insuficiente pra outra rodada inteira: começa uma
-            // tarefa parcial que continua normalmente quando o jogador voltar.
-            this._consumeRecipeResources(lastRecipe);
-            this.jobs.push({
-              id: this.generateJobId(),
-              recipeId: lastRecipe.id,
-              station: stationId,
-              totalTimeMs: recipeTimeMs,
-              elapsedMs: remaining,
-              status: "active",
-              done: false,
-            });
-            remaining = 0;
-          }
         }
       }
     }
