@@ -14,7 +14,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -39,7 +39,7 @@
         "qty": 4
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -64,7 +64,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -89,7 +89,7 @@
         "qty": 3
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -114,7 +114,7 @@
         "qty": 2
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -134,7 +134,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -159,7 +159,7 @@
         "qty": 4
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -184,7 +184,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -209,7 +209,7 @@
         "qty": 3
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -234,7 +234,7 @@
         "qty": 2
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -254,7 +254,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -279,7 +279,7 @@
         "qty": 4
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -304,7 +304,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -329,7 +329,7 @@
         "qty": 3
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -354,7 +354,7 @@
         "qty": 2
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -374,7 +374,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -399,7 +399,7 @@
         "qty": 4
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -424,7 +424,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -449,7 +449,7 @@
         "qty": 3
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -474,7 +474,7 @@
         "qty": 2
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -494,7 +494,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -519,7 +519,7 @@
         "qty": 4
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -544,7 +544,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -569,7 +569,7 @@
         "qty": 3
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -594,7 +594,7 @@
         "qty": 2
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -619,7 +619,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -644,7 +644,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -669,7 +669,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -694,7 +694,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -719,7 +719,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -748,7 +748,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -773,7 +773,7 @@
         "qty": 3
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -798,7 +798,7 @@
         "qty": 2
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -829,7 +829,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -860,7 +860,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -891,7 +891,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -922,7 +922,7 @@
         "qty": 1
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -953,7 +953,7 @@
         "qty": 1
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -984,7 +984,7 @@
         "qty": 1
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -1015,7 +1015,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -1050,7 +1050,7 @@
         "qty": 1
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -1070,7 +1070,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1095,7 +1095,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -1124,7 +1124,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -1149,7 +1149,7 @@
         "qty": 1
       }
     ],
-    "time": 1,
+    "time": 5,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1174,7 +1174,7 @@
         "qty": 1
       }
     ],
-    "time": 1,
+    "time": 5,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1199,7 +1199,7 @@
         "qty": 1
       }
     ],
-    "time": 1,
+    "time": 5,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1224,7 +1224,7 @@
         "qty": 1
       }
     ],
-    "time": 1,
+    "time": 5,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1249,7 +1249,7 @@
         "qty": 1
       }
     ],
-    "time": 1,
+    "time": 5,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1269,7 +1269,7 @@
         "qty": 1
       }
     ],
-    "time": 3,
+    "time": 15,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1296,7 +1296,7 @@
         "qty": 2
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1321,7 +1321,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1346,7 +1346,7 @@
         "qty": 3
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1366,7 +1366,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1386,7 +1386,7 @@
         "qty": 1
       }
     ],
-    "time": 3,
+    "time": 15,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1411,7 +1411,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [
       {
         "item": "charcoal",
@@ -1441,7 +1441,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [
       {
         "item": "charcoal",
@@ -1466,7 +1466,7 @@
         "qty": 1
       }
     ],
-    "time": 3,
+    "time": 15,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1491,7 +1491,7 @@
         "qty": 1
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [
       {
         "item": "coal",
@@ -1516,7 +1516,7 @@
         "qty": 1
       }
     ],
-    "time": 3,
+    "time": 15,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1536,7 +1536,7 @@
         "qty": 1
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1556,7 +1556,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1576,7 +1576,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1596,7 +1596,7 @@
         "qty": 1
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1616,7 +1616,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1641,7 +1641,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "coal",
@@ -1671,7 +1671,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -1700,7 +1700,7 @@
         "qty": 2
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -1729,7 +1729,7 @@
         "qty": 2
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -1762,7 +1762,7 @@
         "qty": 2
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -1782,7 +1782,7 @@
         "qty": 5
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1802,7 +1802,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1827,7 +1827,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -1852,7 +1852,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -1882,7 +1882,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -1902,7 +1902,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -1927,7 +1927,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -1952,7 +1952,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -1982,7 +1982,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2002,7 +2002,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2027,7 +2027,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2052,7 +2052,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2082,7 +2082,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2102,7 +2102,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2127,7 +2127,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2152,7 +2152,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2182,7 +2182,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2202,7 +2202,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2227,7 +2227,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2252,7 +2252,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2282,7 +2282,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2302,7 +2302,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2327,7 +2327,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2352,7 +2352,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2382,7 +2382,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2402,7 +2402,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2427,7 +2427,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2452,7 +2452,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2482,7 +2482,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2502,7 +2502,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2527,7 +2527,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2552,7 +2552,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2582,7 +2582,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2602,7 +2602,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2627,7 +2627,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2652,7 +2652,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2682,7 +2682,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2702,7 +2702,7 @@
         "qty": 1
       }
     ],
-    "time": 7,
+    "time": 35,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -2727,7 +2727,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -2752,7 +2752,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -2782,7 +2782,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2811,7 +2811,7 @@
         "qty": 2
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [
       {
         "item": "charcoal",
@@ -2845,7 +2845,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [
       {
         "item": "coal",
@@ -2877,7 +2877,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2904,7 +2904,7 @@
         "qty": 2
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -2929,7 +2929,7 @@
         "qty": 20
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2954,7 +2954,7 @@
         "qty": 6
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -2983,7 +2983,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3014,7 +3014,7 @@
         "qty": 1
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3045,7 +3045,7 @@
         "qty": 1
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3076,7 +3076,7 @@
         "qty": 1
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3107,7 +3107,7 @@
         "qty": 1
       }
     ],
-    "time": 22,
+    "time": 110,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -3138,7 +3138,7 @@
         "qty": 1
       }
     ],
-    "time": 22,
+    "time": 110,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -3169,7 +3169,7 @@
         "qty": 1
       }
     ],
-    "time": 22,
+    "time": 110,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -3200,7 +3200,7 @@
         "qty": 1
       }
     ],
-    "time": 22,
+    "time": 110,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -3231,7 +3231,7 @@
         "qty": 1
       }
     ],
-    "time": 26,
+    "time": 130,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -3262,7 +3262,7 @@
         "qty": 1
       }
     ],
-    "time": 26,
+    "time": 130,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -3293,7 +3293,7 @@
         "qty": 1
       }
     ],
-    "time": 26,
+    "time": 130,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -3324,7 +3324,7 @@
         "qty": 1
       }
     ],
-    "time": 26,
+    "time": 130,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -3355,7 +3355,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -3375,7 +3375,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3404,7 +3404,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3433,7 +3433,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3453,7 +3453,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3482,7 +3482,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3511,7 +3511,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3531,7 +3531,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3560,7 +3560,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3589,7 +3589,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3609,7 +3609,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3638,7 +3638,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3667,7 +3667,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3687,7 +3687,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3716,7 +3716,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3745,7 +3745,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3765,7 +3765,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3794,7 +3794,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3823,7 +3823,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3843,7 +3843,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3872,7 +3872,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3901,7 +3901,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3921,7 +3921,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3950,7 +3950,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3979,7 +3979,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -3999,7 +3999,7 @@
         "qty": 1
       }
     ],
-    "time": 2,
+    "time": 10,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4028,7 +4028,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4057,7 +4057,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4082,7 +4082,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -4115,7 +4115,7 @@
         "qty": 2
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -4140,7 +4140,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [
       {
         "item": "charcoal",
@@ -4170,7 +4170,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [
       {
         "item": "charcoal",
@@ -4204,7 +4204,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -4241,7 +4241,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -4278,7 +4278,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -4303,7 +4303,7 @@
         "qty": 2
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -4323,7 +4323,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4352,7 +4352,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [
       {
         "item": "charcoal",
@@ -4382,7 +4382,7 @@
         "qty": 2
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -4407,7 +4407,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [
       {
         "item": "charcoal",
@@ -4441,7 +4441,7 @@
         "qty": 2
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [
       {
         "item": "charcoal",
@@ -4479,7 +4479,7 @@
         "qty": 2
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [
       {
         "item": "charcoal",
@@ -4513,7 +4513,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [
       {
         "item": "charcoal",
@@ -4538,7 +4538,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4571,7 +4571,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [
       {
         "item": "charcoal",
@@ -4605,7 +4605,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4634,7 +4634,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4663,7 +4663,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4692,7 +4692,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4721,7 +4721,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4750,7 +4750,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4779,7 +4779,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4804,7 +4804,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [
       {
         "item": "charcoal",
@@ -4829,7 +4829,7 @@
         "qty": 1
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4854,7 +4854,7 @@
         "qty": 1
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [
       {
         "item": "charcoal",
@@ -4888,7 +4888,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4917,7 +4917,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -4942,7 +4942,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -4971,7 +4971,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5000,7 +5000,7 @@
         "qty": 1
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5029,7 +5029,7 @@
         "qty": 1
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5058,7 +5058,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5087,7 +5087,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5116,7 +5116,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5145,7 +5145,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5174,7 +5174,7 @@
         "qty": 1
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5207,7 +5207,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5232,7 +5232,7 @@
         "qty": 4
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5261,7 +5261,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5290,7 +5290,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -5315,7 +5315,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5340,7 +5340,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5365,7 +5365,7 @@
         "qty": 3
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5390,7 +5390,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5419,7 +5419,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -5444,7 +5444,7 @@
         "qty": 2
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5469,7 +5469,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -5494,7 +5494,7 @@
         "qty": 1
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5527,7 +5527,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -5556,7 +5556,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -5591,7 +5591,7 @@
         "qty": 1
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -5624,7 +5624,7 @@
         "qty": 1
       }
     ],
-    "time": 45,
+    "time": 225,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -5657,7 +5657,7 @@
         "qty": 1
       }
     ],
-    "time": 50,
+    "time": 250,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -5690,7 +5690,7 @@
         "qty": 1
       }
     ],
-    "time": 45,
+    "time": 225,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -5723,7 +5723,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -5768,7 +5768,7 @@
         "qty": 1
       }
     ],
-    "time": 90,
+    "time": 450,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -5797,7 +5797,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5822,7 +5822,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5847,7 +5847,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5872,7 +5872,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5897,7 +5897,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -5922,7 +5922,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -5951,7 +5951,7 @@
         "qty": 1
       }
     ],
-    "time": 60,
+    "time": 300,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -5980,7 +5980,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -6005,7 +6005,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -6034,7 +6034,7 @@
         "qty": 1
       }
     ],
-    "time": 35,
+    "time": 175,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6059,7 +6059,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6084,7 +6084,7 @@
         "qty": 1
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -6109,7 +6109,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6138,7 +6138,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6167,7 +6167,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6196,7 +6196,7 @@
         "qty": 1
       }
     ],
-    "time": 50,
+    "time": 250,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -6225,7 +6225,7 @@
         "qty": 1
       }
     ],
-    "time": 60,
+    "time": 300,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -6258,7 +6258,7 @@
         "qty": 1
       }
     ],
-    "time": 70,
+    "time": 350,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -6291,7 +6291,7 @@
         "qty": 1
       }
     ],
-    "time": 120,
+    "time": 600,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -6316,7 +6316,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -6341,7 +6341,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -6366,7 +6366,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -6393,7 +6393,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -6420,7 +6420,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -6451,7 +6451,7 @@
         "qty": 1
       }
     ],
-    "time": 35,
+    "time": 175,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -6486,7 +6486,7 @@
         "qty": 1
       }
     ],
-    "time": 60,
+    "time": 300,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -6521,7 +6521,7 @@
         "qty": 1
       }
     ],
-    "time": 50,
+    "time": 250,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -6546,7 +6546,7 @@
         "qty": 1
       }
     ],
-    "time": 120,
+    "time": 600,
     "fuel": [
       {
         "item": "coal",
@@ -6584,7 +6584,7 @@
         "qty": 1
       }
     ],
-    "time": 180,
+    "time": 900,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -6613,7 +6613,7 @@
         "qty": 1
       }
     ],
-    "time": 60,
+    "time": 300,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -6633,7 +6633,7 @@
         "qty": 1
       }
     ],
-    "time": 5,
+    "time": 25,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -6662,7 +6662,7 @@
         "qty": 2
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6691,7 +6691,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -6724,7 +6724,7 @@
         "qty": 2
       }
     ],
-    "time": 4,
+    "time": 20,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6759,7 +6759,7 @@
         "qty": 1
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -6790,7 +6790,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6823,7 +6823,7 @@
         "qty": 5
       }
     ],
-    "time": 6,
+    "time": 30,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6856,7 +6856,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6881,7 +6881,7 @@
         "qty": 1
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6906,7 +6906,7 @@
         "qty": 1
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6935,7 +6935,7 @@
         "qty": 1
       }
     ],
-    "time": 10,
+    "time": 50,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6962,7 +6962,7 @@
         "qty": 1
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -6989,7 +6989,7 @@
         "qty": 1
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -7016,7 +7016,7 @@
         "qty": 1
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -7051,7 +7051,7 @@
         "qty": 1
       }
     ],
-    "time": 60,
+    "time": 300,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -7084,7 +7084,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [
       {
         "item": "charcoal",
@@ -7126,7 +7126,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [
       {
         "item": "charcoal",
@@ -7164,7 +7164,7 @@
         "qty": 1
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [
       {
         "item": "charcoal",
@@ -7198,7 +7198,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -7225,7 +7225,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -7258,7 +7258,7 @@
         "qty": 1
       }
     ],
-    "time": 35,
+    "time": 175,
     "fuel": [],
     "energy": 0,
     "tier": 5
@@ -7283,7 +7283,7 @@
         "qty": 1
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [
       {
         "item": "charcoal",
@@ -7313,7 +7313,7 @@
         "qty": 1
       }
     ],
-    "time": 25,
+    "time": 125,
     "fuel": [],
     "energy": 1200,
     "tier": 7
@@ -7340,7 +7340,7 @@
         "qty": 2
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -7373,7 +7373,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -7402,7 +7402,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -7431,7 +7431,7 @@
         "qty": 1
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -7468,7 +7468,7 @@
         "qty": 1
       }
     ],
-    "time": 45,
+    "time": 225,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -7488,7 +7488,7 @@
         "qty": 1
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 1
@@ -7513,7 +7513,7 @@
         "qty": 1
       }
     ],
-    "time": 60,
+    "time": 300,
     "fuel": [],
     "energy": 5000,
     "tier": 9
@@ -7542,7 +7542,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 9
@@ -7573,7 +7573,7 @@
         "qty": 2
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7600,7 +7600,7 @@
         "qty": 2
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7629,7 +7629,7 @@
         "qty": 3
       }
     ],
-    "time": 8,
+    "time": 40,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7658,7 +7658,7 @@
         "qty": 1
       }
     ],
-    "time": 16,
+    "time": 80,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7689,7 +7689,7 @@
         "qty": 1
       }
     ],
-    "time": 16,
+    "time": 80,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7736,7 +7736,7 @@
         "qty": 1
       }
     ],
-    "time": 35,
+    "time": 175,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7763,7 +7763,7 @@
         "qty": 2
       }
     ],
-    "time": 14,
+    "time": 70,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7792,7 +7792,7 @@
         "qty": 1
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7819,7 +7819,7 @@
         "qty": 2
       }
     ],
-    "time": 15,
+    "time": 75,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7848,7 +7848,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -7873,7 +7873,7 @@
         "qty": 4
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7902,7 +7902,7 @@
         "qty": 2
       }
     ],
-    "time": 12,
+    "time": 60,
     "fuel": [],
     "energy": 0,
     "tier": 6
@@ -7953,7 +7953,7 @@
         "qty": 2
       }
     ],
-    "time": 60,
+    "time": 300,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -7990,7 +7990,7 @@
         "qty": 1
       }
     ],
-    "time": 22,
+    "time": 110,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8025,7 +8025,7 @@
         "qty": 1
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8054,7 +8054,7 @@
         "qty": 1
       }
     ],
-    "time": 18,
+    "time": 90,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8091,7 +8091,7 @@
         "qty": 1
       }
     ],
-    "time": 50,
+    "time": 250,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8124,7 +8124,7 @@
         "qty": 1
       }
     ],
-    "time": 22,
+    "time": 110,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8157,7 +8157,7 @@
         "qty": 1
       }
     ],
-    "time": 35,
+    "time": 175,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8190,7 +8190,7 @@
         "qty": 1
       }
     ],
-    "time": 45,
+    "time": 225,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8227,7 +8227,7 @@
         "qty": 1
       }
     ],
-    "time": 50,
+    "time": 250,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8260,7 +8260,7 @@
         "qty": 1
       }
     ],
-    "time": 30,
+    "time": 150,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8293,7 +8293,7 @@
         "qty": 1
       }
     ],
-    "time": 35,
+    "time": 175,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8330,7 +8330,7 @@
         "qty": 1
       }
     ],
-    "time": 100,
+    "time": 500,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8359,7 +8359,7 @@
         "qty": 2
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -8392,7 +8392,7 @@
         "qty": 1
       }
     ],
-    "time": 70,
+    "time": 350,
     "fuel": [],
     "energy": 0,
     "tier": 9
@@ -8429,7 +8429,7 @@
         "qty": 1
       }
     ],
-    "time": 90,
+    "time": 450,
     "fuel": [],
     "energy": 0,
     "tier": 9
@@ -8470,7 +8470,7 @@
         "qty": 1
       }
     ],
-    "time": 180,
+    "time": 900,
     "fuel": [],
     "energy": 0,
     "tier": 9
@@ -8503,7 +8503,7 @@
         "qty": 1
       }
     ],
-    "time": 300,
+    "time": 1500,
     "fuel": [],
     "energy": 0,
     "tier": 10
@@ -8532,7 +8532,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -8561,7 +8561,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -8590,7 +8590,7 @@
         "qty": 1
       }
     ],
-    "time": 20,
+    "time": 100,
     "fuel": [],
     "energy": 0,
     "tier": 2
@@ -8621,7 +8621,7 @@
         "qty": 1
       }
     ],
-    "time": 24,
+    "time": 120,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -8652,7 +8652,7 @@
         "qty": 1
       }
     ],
-    "time": 24,
+    "time": 120,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -8683,7 +8683,7 @@
         "qty": 1
       }
     ],
-    "time": 24,
+    "time": 120,
     "fuel": [],
     "energy": 0,
     "tier": 3
@@ -8714,7 +8714,7 @@
         "qty": 1
       }
     ],
-    "time": 28,
+    "time": 140,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -8745,7 +8745,7 @@
         "qty": 1
       }
     ],
-    "time": 28,
+    "time": 140,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -8776,7 +8776,7 @@
         "qty": 1
       }
     ],
-    "time": 28,
+    "time": 140,
     "fuel": [],
     "energy": 0,
     "tier": 4
@@ -8807,7 +8807,7 @@
         "qty": 1
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8838,7 +8838,7 @@
         "qty": 1
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8869,7 +8869,7 @@
         "qty": 1
       }
     ],
-    "time": 40,
+    "time": 200,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8902,7 +8902,7 @@
         "qty": 1
       }
     ],
-    "time": 90,
+    "time": 450,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8939,7 +8939,7 @@
         "qty": 1
       }
     ],
-    "time": 80,
+    "time": 400,
     "fuel": [],
     "energy": 0,
     "tier": 7
@@ -8972,7 +8972,7 @@
         "qty": 1
       }
     ],
-    "time": 100,
+    "time": 500,
     "fuel": [],
     "energy": 0,
     "tier": 8
@@ -9005,7 +9005,7 @@
         "qty": 1
       }
     ],
-    "time": 150,
+    "time": 750,
     "fuel": [],
     "energy": 0,
     "tier": 9
@@ -9042,7 +9042,7 @@
         "qty": 1
       }
     ],
-    "time": 200,
+    "time": 1000,
     "fuel": [],
     "energy": 0,
     "tier": 9

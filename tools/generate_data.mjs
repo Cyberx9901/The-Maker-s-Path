@@ -49,6 +49,8 @@ function addItem(item) {
   return item.id;
 }
 
+const TIME_SCALE = 5; // multiplicador global de tempo de produção
+
 function addRecipe(r) {
   const id = r.id || nextRecipeId(r.category || "recipe");
   recipes.push({
@@ -61,7 +63,7 @@ function addRecipe(r) {
     toolDurabilityCost: r.toolDurabilityCost ?? 1,
     inputs: r.inputs || [], // [{item, qty}]
     outputs: r.outputs || [], // [{item, qty}]
-    time: r.time ?? 5, // seconds
+    time: (r.time ?? 5) * TIME_SCALE, // seconds
     fuel: r.fuel || [], // [{item, qty}]
     energy: r.energy ?? 0,
     tier: r.tier ?? 1,
