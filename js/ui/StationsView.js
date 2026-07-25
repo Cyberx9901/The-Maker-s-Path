@@ -34,7 +34,8 @@ export function renderStationsView(container, ctx) {
     const meta = document.createElement("div");
     meta.className = "req-line";
     const pending = ctx.engine.pendingJobsForStation(st.id);
-    meta.textContent = `Slots paralelos: ${st.parallelSlots} · Em uso: ${ctx.engine.activeJobsForStation(st.id)}${pending ? ` · Na fila: ${pending}` : ""}`;
+    const busy = ctx.engine.activeJobsForStation(st.id) > 0;
+    meta.textContent = `Processa 1 tarefa por vez · ${busy ? "Em uso" : "Livre"}${pending ? ` · Na fila: ${pending}` : ""}`;
     card.append(meta);
 
     grid.append(card);

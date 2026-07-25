@@ -39,10 +39,14 @@ export class CraftingEngine {
     return this.jobs.filter((j) => j.station === stationId && j.status === "pending").length;
   }
 
+  /**
+   * Cada estação processa exatamente 1 tarefa por vez, sempre — mesmo que
+   * `parallelSlots` nos dados declare mais de um slot. Isso garante que uma
+   * tarefa nova nunca rode ao mesmo tempo que a atual: ela sempre entra na
+   * fila e só começa quando a tarefa em andamento naquela estação terminar.
+   */
   stationHasFreeSlot(stationId) {
-    const st = this.data.getStation(stationId);
-    const slots = st ? st.parallelSlots : 1;
-    return this.activeJobsForStation(stationId) < slots;
+    return this.activeJobsForStation(stationId) < 1;
   }
 
   /**
