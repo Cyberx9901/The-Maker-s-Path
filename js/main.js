@@ -23,16 +23,19 @@ async function bootstrap() {
   const engine = new CraftingEngine(data, state);
   const tree = new ProductionTree(data);
 
+  let offlineSummary = null;
+  let offlineMs = 0;
   const existingSave = SaveManager.loadFromLocalStorage();
   if (existingSave) {
     SaveManager.applyState(existingSave, data, state, engine);
-    const offlineMs = Date.now() - new Date(existingSave.savedAt).getTime();
+    offlineMs = Date.now() - new Date(existingSave.savedAt).getTime();
     if (offlineMs > 1000) {
-      const { completedCount } = engine.fastForwardOffline(offlineMs);
-      if (completedCount > 0) {
+      const summary = engine.fastForwardOffline(offlineMs);
+      if (summary.completedCount > 0) {
         state.addLog(
-          `Bem-vindo de volta! Você ficou offline por ${formatDuration(offlineMs)} — ${completedCount} tarefa(s) da fila de produção foram concluídas automaticamente nesse tempo.`
+          `Bem-vindo de volta! Você ficou offline por ${formatDuration(offlineMs)} — ${summary.completedCount} tarefa(s) da fila de produção foram concluídas automaticamente nesse tempo.`
         );
+        offlineSummary = summary;
       }
     }
   }
@@ -110,6 +113,13 @@ async function bootstrap() {
   document.getElementById("item-modal-close").addEventListener("click", () => modal.classList.add("hidden"));
   modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.add("hidden"); });
 
+  // --- resumo de produção offline (se houver, mostra assim que o jogo carrega) ---
+  if (offlineSummary) {
+    modalBody.innerHTML = "";
+    modalBody.append(buildOfflineSummaryNode(offlineSummary, offlineMs, data));
+    modal.classList.remove("hidden");
+  }
+
   // --- controle de velocidade ---
   for (const btn of document.querySelectorAll(".speed-btn")) {
     btn.addEventListener("click", () => {
@@ -157,6 +167,31 @@ async function bootstrap() {
   }, 250);
 
   renderActiveTab();
+}
+
+function buildOfflineSummaryNode(summary, offlineMs, data) {
+  const wrap = document.createElement("div");
+
+  const title = document.createElement("h2");
+  title.style.margin = "0 0 0.5rem";
+  title.textContent = "Bem-vindo de volta!";
+  wrap.append(title);
+
+  const p = document.createElement("p");
+  p.textContent = `Você ficou offline por ${formatDuration(offlineMs)}. Nesse tempo, ${summary.completedCount} tarefa(s) da fila de produção foram concluídas automaticamente:`;
+  wrap.append(p);
+
+  const ul = document.createElement("ul");
+  ul.className = "used-in-list";
+  for (const [itemId, qty] of summary.producedItems.entries()) {
+    const item = data.getItem(itemId);
+    const li = document.createElement("li");
+    li.textContent = `+${qty}x ${item ? item.name : itemId}`;
+    ul.append(li);
+  }
+  wrap.append(ul);
+
+  return wrap;
 }
 
 bootstrap().catch((err) => {
