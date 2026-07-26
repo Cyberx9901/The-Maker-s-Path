@@ -111,6 +111,16 @@ export function loadFromLocalStorage() {
   }
 }
 
+/** Tamanho em bytes do save autosalvo atualmente no localStorage (0 se não houver nenhum). */
+export function getSavedSizeBytes() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? new TextEncoder().encode(raw).length : 0;
+  } catch {
+    return 0;
+  }
+}
+
 function utf8ToBase64(str) {
   const bytes = new TextEncoder().encode(str);
   let binary = "";

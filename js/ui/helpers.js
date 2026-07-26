@@ -22,6 +22,13 @@ export function formatDuration(ms) {
   return parts.join(" ");
 }
 
+/** Formata um tamanho em bytes como B/KB/MB, com 1 casa decimal a partir de KB. */
+export function formatBytes(bytes) {
+  if (bytes < 1024) return `${bytes} B`;
+  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
+
 export function tierClass(tier) {
   const t = Math.min(10, Math.max(1, tier || 1));
   return `tier-${t}`;

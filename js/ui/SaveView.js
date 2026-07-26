@@ -1,4 +1,5 @@
 import * as SaveManager from "../core/SaveManager.js";
+import { formatBytes } from "./helpers.js";
 
 // `ctx.refreshAll()` re-renderiza esta própria aba do zero, então qualquer
 // mensagem de status guardada só numa variável local do render anterior se
@@ -21,6 +22,13 @@ export function renderSaveView(container, ctx) {
     ? `Último save automático: ${new Date(saved.savedAt).toLocaleString("pt-BR")}`
     : "Nenhum save automático encontrado ainda neste navegador.";
   container.append(statusLine);
+
+  if (saved) {
+    const sizeLine = document.createElement("p");
+    sizeLine.className = "req-line";
+    sizeLine.textContent = `Espaço ocupado no navegador: ${formatBytes(SaveManager.getSavedSizeBytes())}`;
+    container.append(sizeLine);
+  }
 
   const exportHeading = document.createElement("div");
   exportHeading.className = "section-heading";
