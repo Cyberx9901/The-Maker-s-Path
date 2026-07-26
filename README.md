@@ -31,8 +31,8 @@ Qualquer servidor estático funciona (`npx serve`, `php -S`, etc).
 index.html            shell da página, monta as abas
 css/style.css         toda a interface (sem CSS framework)
 data/
-  items.json          todos os itens do jogo (342 no momento)
-  recipes.json         todas as receitas (368 no momento)
+  items.json          todos os itens do jogo (349 no momento)
+  recipes.json         todas as receitas (375 no momento)
   stations.json        todas as estações (28 no momento)
 js/
   core/
@@ -112,7 +112,7 @@ Itens que são ferramentas (categoria `tool`) têm `tool: { "maxDurability": 120
 
 ## Conteúdo atual
 
-- **342 itens**, **368 receitas**, **28 estações**
+- **349 itens**, **375 receitas**, **28 estações**
 - Cadeias completas de: madeira (5 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, **10 metais** + 2 ligas (bronze, aço) + urânio (cadeia própria de enriquecimento), agricultura (9 culturas com plantio→colheita→processamento, incluindo café/cacau/arroz), pecuária (6 animais → carne/leite/lã/couro/ovos/penas/crina/mohair), têxteis (incluindo cashmere de luxo), química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, conjuntos completos de armadura (capacete/peitoral/perneira/botas em couro/ferro/aço/titânio), máquinas com peças reais (motor elétrico, braço robótico industrial, bomba de engrenagens, motor de combustão) e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu) — e três tiers de tecnologia de ponta além disso:
   - **Tier 7 — Eletrônica**: silício → wafer → placa de circuito → microchip → processador → computador.
   - **Tier 8 — Energia e Automação**: bateria, painel solar, braço robótico, drone, mega-fábrica.
@@ -160,6 +160,8 @@ Para gerar centenas/milhares de itens de forma consistente (em vez de escrever c
 - Qualquer um dos dois caminhos termina sempre do mesmo jeito: escrever novos objetos em `items.json` / `recipes.json` seguindo o schema. O motor do jogo não precisa saber que eles existem — ele só itera sobre os arrays que carregou.
 
 Esse desenho é o que torna o projeto **escalável para expansão infinita**: adicionar o item de número 5.000 exige exatamente o mesmo tipo de edição que adicionar o item de número 10.
+
+**IDs de receita são estáveis, derivados do nome** (`slugify(categoria + nome)`), não de um contador sequencial de inserção. Isso importa porque o save do jogador guarda `recipeId` direto (jobs na fila, plano do Módulo de Automação): com um contador global, inserir conteúdo no meio do arquivo reatribuiria o ID de toda receita seguinte, corrompendo silenciosamente saves antigos (o job passaria a apontar pra outra receita, ou sumiria ao carregar). Com o slug do nome, o ID de uma receita só muda se o nome dela mudar — regenerar os dados depois de adicionar conteúdo em qualquer ponto do arquivo é seguro.
 
 ## Save, fila de produção e tempo offline
 

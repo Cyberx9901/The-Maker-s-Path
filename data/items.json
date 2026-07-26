@@ -371,6 +371,22 @@
     "consumable": null
   },
   {
+    "id": "book",
+    "name": "Livro",
+    "description": "Folhas de papel encadernadas em couro e coladas, registro duradouro de conhecimento.",
+    "category": "material",
+    "subcategory": "paper",
+    "weight": 0.5,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "paper",
+      "rare"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
     "id": "tool_handle",
     "name": "Cabo de Ferramenta",
     "description": "Cabo de madeira talhado, base para montar ferramentas manuais.",
@@ -3386,6 +3402,39 @@
     "consumable": null
   },
   {
+    "id": "dyed_shirt",
+    "name": "Camisa Tingida",
+    "description": "Camisa costurada em tecido tingido, com cor vibrante e uniforme.",
+    "category": "equipment",
+    "subcategory": "clothing",
+    "weight": 1,
+    "value": 32,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "clothing"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "cashmere_sweater",
+    "name": "Suéter de Cashmere",
+    "description": "Suéter de luxo tecido em cashmere, extremamente macio e quente.",
+    "category": "equipment",
+    "subcategory": "clothing",
+    "weight": 1,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "equipment",
+      "clothing",
+      "luxury"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
     "id": "backpack",
     "name": "Mochila",
     "description": "Mochila de tecido reforçado com couro, aumenta a capacidade de carga.",
@@ -3889,6 +3938,38 @@
     "consumable": null
   },
   {
+    "id": "platinum_bracelet",
+    "name": "Bracelete de Platina",
+    "description": "Bracelete de platina pura, metal precioso raro e resistente à corrosão — o mais nobre dos metais para joalheria.",
+    "category": "equipment",
+    "subcategory": "jewelry",
+    "weight": 0.2,
+    "value": 320,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "jewelry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "nickel_coin",
+    "name": "Moeda de Cuproníquel",
+    "description": "Moeda cunhada em liga de cobre e níquel, resistente à corrosão — a mesma composição usada em moedas reais.",
+    "category": "material",
+    "subcategory": "coin",
+    "weight": 0.1,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "trade"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
     "id": "enchanted_blade",
     "name": "Lâmina Encantada",
     "description": "Espada de aço retrabalhada com ouro e uma gema, lendária entre os artesãos.",
@@ -4080,6 +4161,38 @@
     "subcategory": "ammo",
     "weight": 0.1,
     "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "weapon",
+      "ammo"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "musket",
+    "name": "Mosquete",
+    "description": "Arma de fogo de cano longo carregada pela boca — progressão real de armas além do arco e flecha.",
+    "category": "equipment",
+    "subcategory": "weapon",
+    "weight": 5,
+    "value": 220,
+    "stackSize": 99,
+    "tags": [
+      "weapon",
+      "rare"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "musket_ball",
+    "name": "Bala de Mosquete",
+    "description": "Esfera de metal fundida com pólvora negra, munição consumível de mosquetes.",
+    "category": "equipment",
+    "subcategory": "ammo",
+    "weight": 0.1,
+    "value": 4,
     "stackSize": 99,
     "tags": [
       "weapon",

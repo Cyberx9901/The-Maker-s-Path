@@ -23,10 +23,34 @@ const items = [];
 const recipes = [];
 const stations = [];
 
-let recipeCounter = 0;
-function nextRecipeId(prefix) {
-  recipeCounter += 1;
-  return `${prefix}_${recipeCounter}`;
+/**
+ * IDs de receita estáveis: derivados do nome (não da ordem de inserção no
+ * arquivo). Isso é importante porque o save do jogador guarda `recipeId`
+ * direto (jobs na fila, plano do Módulo de Automação) — com um contador
+ * global sequencial, inserir conteúdo novo no meio do arquivo reatribuía o
+ * ID de TODAS as receitas seguintes, corrompendo silenciosamente saves
+ * antigos (a receita do job passava a apontar pra outra coisa, ou sumia).
+ * Com o slug do nome, o ID de uma receita só muda se o nome dela mudar.
+ */
+const usedRecipeIds = new Set();
+function slugify(str) {
+  return str
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "") // remove acentos (á -> a, ç -> c, etc)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "_")
+    .replace(/^_+|_+$/g, "");
+}
+function nextRecipeId(prefix, name) {
+  const base = `${prefix}_${slugify(name)}`;
+  let id = base;
+  let n = 2;
+  while (usedRecipeIds.has(id)) {
+    id = `${base}_${n}`;
+    n += 1;
+  }
+  usedRecipeIds.add(id);
+  return id;
 }
 
 function addItem(item) {
@@ -52,7 +76,8 @@ function addItem(item) {
 const TIME_SCALE = 5; // multiplicador global de tempo de produção
 
 function addRecipe(r) {
-  const id = r.id || nextRecipeId(r.category || "recipe");
+  const id = r.id || nextRecipeId(r.category || "recipe", r.name);
+  if (r.id) usedRecipeIds.add(r.id);
   recipes.push({
     id,
     name: r.name,
@@ -268,6 +293,8 @@ addRecipe({
   time: 8,
   tier: 2,
 });
+const book = addItem({ id: "book", name: "Livro", description: "Folhas de papel encadernadas em couro e coladas, registro duradouro de conhecimento.", category: "material", subcategory: "paper", weight: 0.5, value: 25, tags: ["paper", "rare"] });
+addRecipe({ name: "Encadernar Livro", category: "madeira", station: "workbench", inputs: [{ item: paper, qty: 5 }, { item: "leather", qty: 1 }, { item: "animal_glue", qty: 1 }], outputs: [{ item: book, qty: 1 }], time: 15, tier: 3 });
 
 const toolHandle = addItem({ id: "tool_handle", name: "Cabo de Ferramenta", description: "Cabo de madeira talhado, base para montar ferramentas manuais.", category: "component", subcategory: "wood", weight: 1, value: 3, tags: ["wood", "component"] });
 addRecipe({
@@ -870,6 +897,10 @@ addRecipe({ name: "Tecer Cashmere", category: "textil", station: "loom", inputs:
 
 const clothShirt = addItem({ id: "cloth_shirt", name: "Camisa de Tecido", description: "Camisa simples costurada em tecido.", category: "equipment", subcategory: "clothing", weight: 1, value: 20, tags: ["equipment", "clothing"] });
 addRecipe({ name: "Costurar Camisa", category: "textil", station: "workbench", inputs: [{ item: cloth, qty: 3 }], outputs: [{ item: clothShirt, qty: 1 }], time: 12, tier: 2 });
+const dyedShirt = addItem({ id: "dyed_shirt", name: "Camisa Tingida", description: "Camisa costurada em tecido tingido, com cor vibrante e uniforme.", category: "equipment", subcategory: "clothing", weight: 1, value: 32, tags: ["equipment", "clothing"] });
+addRecipe({ name: "Costurar Camisa Tingida", category: "textil", station: "workbench", inputs: [{ item: dyedCloth, qty: 3 }], outputs: [{ item: dyedShirt, qty: 1 }], time: 12, tier: 3 });
+const cashmereSweater = addItem({ id: "cashmere_sweater", name: "Suéter de Cashmere", description: "Suéter de luxo tecido em cashmere, extremamente macio e quente.", category: "equipment", subcategory: "clothing", weight: 1, value: 60, tags: ["equipment", "clothing", "luxury"] });
+addRecipe({ name: "Costurar Suéter de Cashmere", category: "textil", station: "workbench", inputs: [{ item: cashmereCloth, qty: 3 }], outputs: [{ item: cashmereSweater, qty: 1 }], time: 18, tier: 3 });
 const backpack = addItem({ id: "backpack", name: "Mochila", description: "Mochila de tecido reforçado com couro, aumenta a capacidade de carga.", category: "equipment", subcategory: "gear", weight: 2, value: 40, tags: ["equipment"] });
 addRecipe({ name: "Costurar Mochila", category: "textil", station: "workbench", inputs: [{ item: cloth, qty: 4 }, { item: leather, qty: 2 }, { item: leatherStrap, qty: 2 }], outputs: [{ item: backpack, qty: 1 }], time: 20, tier: 3 });
 const toolBelt = addItem({ id: "tool_belt", name: "Cinto de Ferramentas", description: "Cinto de couro com compartimentos para ferramentas.", category: "equipment", subcategory: "gear", weight: 1, value: 35, tags: ["equipment"] });
@@ -978,6 +1009,12 @@ addRecipe({ name: "Forjar Anel de Ouro", category: "raros", station: "anvil_stat
 const silverAmulet = addItem({ id: "silver_amulet", name: "Amuleto de Prata", description: "Amuleto de prata cravejado com uma gema lapidada.", category: "equipment", subcategory: "jewelry", weight: 0.2, value: 220, tags: ["rare", "jewelry"] });
 addRecipe({ name: "Forjar Amuleto de Prata", category: "raros", station: "anvil_station", tools: ["hammer"], inputs: [{ item: "silver_ingot", qty: 2 }, { item: cutGem, qty: 1 }], outputs: [{ item: silverAmulet, qty: 1 }], time: 35, tier: 4 });
 
+const platinumBracelet = addItem({ id: "platinum_bracelet", name: "Bracelete de Platina", description: "Bracelete de platina pura, metal precioso raro e resistente à corrosão — o mais nobre dos metais para joalheria.", category: "equipment", subcategory: "jewelry", weight: 0.2, value: 320, tags: ["rare", "jewelry"] });
+addRecipe({ name: "Forjar Bracelete de Platina", category: "raros", station: "anvil_station", tools: ["hammer"], inputs: [{ item: "platinum_ingot", qty: 2 }, { item: cutGem, qty: 1 }], outputs: [{ item: platinumBracelet, qty: 1 }], time: 35, tier: 5 });
+
+const nickelCoin = addItem({ id: "nickel_coin", name: "Moeda de Cuproníquel", description: "Moeda cunhada em liga de cobre e níquel, resistente à corrosão — a mesma composição usada em moedas reais.", category: "material", subcategory: "coin", weight: 0.1, value: 10, tags: ["rare", "trade"] });
+addRecipe({ name: "Cunhar Moeda de Cuproníquel", category: "raros", station: "anvil_station", tools: ["hammer"], inputs: [{ item: "nickel_ingot", qty: 1 }, { item: "copper_ingot", qty: 1 }], outputs: [{ item: nickelCoin, qty: 4 }], time: 20, tier: 4 });
+
 const enchantedBlade = addItem({ id: "enchanted_blade", name: "Lâmina Encantada", description: "Espada de aço retrabalhada com ouro e uma gema, lendária entre os artesãos.", category: "equipment", subcategory: "weapon", weight: 4, value: 500, tags: ["rare", "weapon", "legendary"] });
 addRecipe({ name: "Forjar Lâmina Encantada", category: "raros", station: "anvil_station", tools: ["hammer"], inputs: [{ item: "steel_sword", qty: 1 }, { item: "gold_ingot", qty: 2 }, { item: cutGem, qty: 1 } ], outputs: [{ item: enchantedBlade, qty: 1 }], time: 60, tier: 5 });
 
@@ -1012,6 +1049,11 @@ const bowWood = addItem({ id: "wooden_bow", name: "Arco de Madeira", description
 addRecipe({ name: "Talhar Arco de Madeira", category: "armas", station: "workbench", tools: ["stone_hammer"], inputs: [{ item: genericPlank, qty: 3 }, { item: thread, qty: 2 } ], outputs: [{ item: bowWood, qty: 1 }], time: 20, tier: 2 });
 const arrow = addItem({ id: "arrow", name: "Flecha", description: "Flecha com ponta de pedra ou metal e penas para estabilizar o voo.", category: "equipment", subcategory: "ammo", weight: 0.1, value: 2, tags: ["weapon", "ammo"] });
 addRecipe({ name: "Fabricar Flechas", category: "armas", station: "workbench", inputs: [{ item: genericPlank, qty: 1 }, { item: flint, qty: 1 }, { item: feather, qty: 1 }, { item: "animal_glue", qty: 1 } ], outputs: [{ item: arrow, qty: 5 }], time: 6, tier: 2 });
+
+const musket = addItem({ id: "musket", name: "Mosquete", description: "Arma de fogo de cano longo carregada pela boca — progressão real de armas além do arco e flecha.", category: "equipment", subcategory: "weapon", weight: 5, value: 220, tags: ["weapon", "rare"] });
+addRecipe({ name: "Montar Mosquete", category: "armas", station: "forge", tools: ["hammer"], inputs: [{ item: "iron_ingot", qty: 4 }, { item: genericPlank, qty: 2 }, { item: toolHandle, qty: 1 }], outputs: [{ item: musket, qty: 1 }], time: 35, tier: 4 });
+const musketBall = addItem({ id: "musket_ball", name: "Bala de Mosquete", description: "Esfera de metal fundida com pólvora negra, munição consumível de mosquetes.", category: "equipment", subcategory: "ammo", weight: 0.1, value: 4, tags: ["weapon", "ammo"] });
+addRecipe({ name: "Fundir Bala de Mosquete", category: "armas", station: "forge", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: "iron_ingot", qty: 1 }, { item: gunpowder, qty: 1 }], outputs: [{ item: musketBall, qty: 5 }], time: 12, tier: 4 });
 
 const fishingRod = addItem({ id: "fishing_rod", name: "Vara de Pesca", description: "Vara flexível com linha e anzol, melhora a coleta de peixes.", category: "tool", subcategory: "hand_tool", weight: 1, value: 20, tags: ["tool"], tool: { maxDurability: 80, tier: 1 } });
 addRecipe({ name: "Montar Vara de Pesca", category: "ferramentas", station: "workbench", inputs: [{ item: genericPlank, qty: 2 }, { item: thread, qty: 2 }, { item: nail, qty: 1 }], outputs: [{ item: fishingRod, qty: 1 }], time: 10, tier: 2 });
@@ -1220,13 +1262,13 @@ addRecipe({ name: "Construir Mega-Fábrica", category: "automacao", station: "fa
 // 14. AEROESPACIAL (tier 9) — o ápice da engenharia do artesão
 // ---------------------------------------------------------------------------
 const rocketFuel = addItem({ id: "rocket_fuel", name: "Combustível de Foguete", description: "Mistura líquida de alta energia, refinada para propulsão aeroespacial.", category: "fuel", subcategory: "rocket_fuel", weight: 2, value: 150, tags: ["fuel", "rare"] });
-addRecipe({ name: "Refinar Combustível de Foguete", category: "aeroespacial", station: "chemistry_lab", inputs: [{ item: refinedOil, qty: 3 }, { item: saltpeter, qty: 2 }], outputs: [{ item: rocketFuel, qty: 2 }], time: 40, tier: 8 });
+addRecipe({ name: "Refinar Combustível de Foguete", category: "aeroespacial", station: "chemistry_lab", inputs: [{ item: refinedOil, qty: 3 }, { item: saltpeter, qty: 2 }, { item: "ammonium_nitrate", qty: 1 }], outputs: [{ item: rocketFuel, qty: 2 }], time: 40, tier: 8 });
 
 const rocketEngine = addItem({ id: "rocket_engine", name: "Motor de Foguete", description: "Motor de altíssima performance, resistente a temperaturas extremas.", category: "machine_part", subcategory: "aerospace", weight: 40, value: 900, tags: ["aerospace", "rare", "component"] });
 addRecipe({ name: "Montar Motor de Foguete", category: "aeroespacial", station: "launch_pad", inputs: [{ item: titaniumPlate, qty: 4 }, { item: steelIngot, qty: 4 }, { item: engine, qty: 1 }], outputs: [{ item: rocketEngine, qty: 1 }], time: 70, tier: 9 });
 
 const satellite = addItem({ id: "satellite", name: "Satélite", description: "Satélite artificial completo, pronto para ser lançado em órbita.", category: "machine", subcategory: "aerospace", weight: 60, value: 2500, tags: ["aerospace", "rare", "endgame"] });
-addRecipe({ name: "Montar Satélite", category: "aeroespacial", station: "launch_pad", inputs: [{ item: computer, qty: 2 }, { item: solarPanel, qty: 4 }, { item: "aluminum_ingot", qty: 6 }, { item: rocketEngine, qty: 1 }], outputs: [{ item: satellite, qty: 1 }], time: 90, tier: 9 });
+addRecipe({ name: "Montar Satélite", category: "aeroespacial", station: "launch_pad", fuel: [{ item: rocketFuel, qty: 2 }], inputs: [{ item: computer, qty: 2 }, { item: solarPanel, qty: 4 }, { item: "aluminum_ingot", qty: 6 }, { item: rocketEngine, qty: 1 }], outputs: [{ item: satellite, qty: 1 }], time: 90, tier: 9 });
 
 const spaceStation = addItem({ id: "space_station", name: "Estação Espacial", description: "A obra-prima definitiva: uma estação orbital completa, feita à mão, peça por peça.", category: "trophy", subcategory: "endgame", weight: 500, value: 10000, tags: ["aerospace", "endgame", "rare", "trophy"] });
 addRecipe({ name: "Montar Estação Espacial", category: "aeroespacial", station: "launch_pad", inputs: [{ item: satellite, qty: 2 }, { item: megaFactory, qty: 1 }, { item: roboticArm, qty: 6 }, { item: drone, qty: 4 }, { item: uraniumFuelRod, qty: 2 }], outputs: [{ item: spaceStation, qty: 1 }], time: 180, tier: 9 });
@@ -1319,7 +1361,7 @@ const cement = addItem({ id: "cement", name: "Cimento", description: "Clínquer 
 addRecipe({ name: "Moer Cimento", category: "quimica", station: "stonecutter", inputs: [{ item: clinker, qty: 1 }], outputs: [{ item: cement, qty: 2 }], time: 15, tier: 3 });
 
 const concrete = addItem({ id: "concrete", name: "Concreto", description: "Mistura de cimento, areia e água — material de construção resistente e barato.", category: "material", subcategory: "chemical", weight: 4, value: 14, tags: ["chemistry", "building"] });
-addRecipe({ name: "Misturar Concreto", category: "quimica", station: "workbench", inputs: [{ item: cement, qty: 1 }, { item: sand, qty: 1 }, { item: water, qty: 1 }], outputs: [{ item: concrete, qty: 2 }], time: 10, tier: 3 });
+addRecipe({ name: "Misturar Concreto", category: "quimica", station: "workbench", inputs: [{ item: cement, qty: 1 }, { item: sand, qty: 1 }, { item: gravel, qty: 1 }, { item: water, qty: 1 }], outputs: [{ item: concrete, qty: 2 }], time: 10, tier: 3 });
 const concreteWall = addItem({ id: "concrete_wall", name: "Parede de Concreto", description: "Parede moderna de concreto armado, mais resistente que pedra ou tijolo.", category: "building_part", subcategory: "chemical", weight: 32, value: 30, tags: ["building"] });
 addRecipe({ name: "Construir Parede de Concreto", category: "construcao", station: "workbench", tools: ["hammer"], inputs: [{ item: concrete, qty: 6 }], outputs: [{ item: concreteWall, qty: 1 }], time: 18, tier: 3 });
 

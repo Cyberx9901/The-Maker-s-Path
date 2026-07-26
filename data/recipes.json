@@ -1,6 +1,6 @@
 [
   {
-    "id": "coleta_1",
+    "id": "coleta_coletar_tora_de_carvalho",
     "name": "Coletar Tora de Carvalho",
     "description": "Coleta manual de Tora de Carvalho.",
     "category": "coleta",
@@ -20,7 +20,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_2",
+    "id": "madeira_serrar_tabua_de_carvalho",
     "name": "Serrar Tábua de Carvalho",
     "description": "Corta uma tora de Carvalho em tábuas na serraria.",
     "category": "madeira",
@@ -45,7 +45,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_3",
+    "id": "madeira_talhar_tabua_de_carvalho_a_mao",
     "name": "Talhar Tábua de Carvalho à Mão",
     "description": "Talha uma tora de Carvalho manualmente, sem precisar de estação.",
     "category": "madeira",
@@ -70,7 +70,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_4",
+    "id": "madeira_rachar_lenha_de_carvalho",
     "name": "Rachar Lenha de Carvalho",
     "description": "Racha uma tora de Carvalho em lenha.",
     "category": "madeira",
@@ -95,7 +95,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_5",
+    "id": "madeira_carbonizar_carvalho",
     "name": "Carbonizar Carvalho",
     "description": "Queima lentamente lenha de Carvalho sem oxigênio suficiente para virar carvão vegetal.",
     "category": "madeira",
@@ -120,7 +120,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_6",
+    "id": "coleta_coletar_tora_de_pinho",
     "name": "Coletar Tora de Pinho",
     "description": "Coleta manual de Tora de Pinho.",
     "category": "coleta",
@@ -140,7 +140,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_7",
+    "id": "madeira_serrar_tabua_de_pinho",
     "name": "Serrar Tábua de Pinho",
     "description": "Corta uma tora de Pinho em tábuas na serraria.",
     "category": "madeira",
@@ -165,7 +165,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_8",
+    "id": "madeira_talhar_tabua_de_pinho_a_mao",
     "name": "Talhar Tábua de Pinho à Mão",
     "description": "Talha uma tora de Pinho manualmente, sem precisar de estação.",
     "category": "madeira",
@@ -190,7 +190,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_9",
+    "id": "madeira_rachar_lenha_de_pinho",
     "name": "Rachar Lenha de Pinho",
     "description": "Racha uma tora de Pinho em lenha.",
     "category": "madeira",
@@ -215,7 +215,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_10",
+    "id": "madeira_carbonizar_pinho",
     "name": "Carbonizar Pinho",
     "description": "Queima lentamente lenha de Pinho sem oxigênio suficiente para virar carvão vegetal.",
     "category": "madeira",
@@ -240,7 +240,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_11",
+    "id": "coleta_coletar_tora_de_betula",
     "name": "Coletar Tora de Bétula",
     "description": "Coleta manual de Tora de Bétula.",
     "category": "coleta",
@@ -260,7 +260,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_12",
+    "id": "madeira_serrar_tabua_de_betula",
     "name": "Serrar Tábua de Bétula",
     "description": "Corta uma tora de Bétula em tábuas na serraria.",
     "category": "madeira",
@@ -285,7 +285,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_13",
+    "id": "madeira_talhar_tabua_de_betula_a_mao",
     "name": "Talhar Tábua de Bétula à Mão",
     "description": "Talha uma tora de Bétula manualmente, sem precisar de estação.",
     "category": "madeira",
@@ -310,7 +310,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_14",
+    "id": "madeira_rachar_lenha_de_betula",
     "name": "Rachar Lenha de Bétula",
     "description": "Racha uma tora de Bétula em lenha.",
     "category": "madeira",
@@ -335,7 +335,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_15",
+    "id": "madeira_carbonizar_betula",
     "name": "Carbonizar Bétula",
     "description": "Queima lentamente lenha de Bétula sem oxigênio suficiente para virar carvão vegetal.",
     "category": "madeira",
@@ -360,7 +360,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_16",
+    "id": "coleta_coletar_tora_de_mogno",
     "name": "Coletar Tora de Mogno",
     "description": "Coleta manual de Tora de Mogno.",
     "category": "coleta",
@@ -380,7 +380,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_17",
+    "id": "madeira_serrar_tabua_de_mogno",
     "name": "Serrar Tábua de Mogno",
     "description": "Corta uma tora de Mogno em tábuas na serraria.",
     "category": "madeira",
@@ -405,7 +405,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_18",
+    "id": "madeira_talhar_tabua_de_mogno_a_mao",
     "name": "Talhar Tábua de Mogno à Mão",
     "description": "Talha uma tora de Mogno manualmente, sem precisar de estação.",
     "category": "madeira",
@@ -430,7 +430,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_19",
+    "id": "madeira_rachar_lenha_de_mogno",
     "name": "Rachar Lenha de Mogno",
     "description": "Racha uma tora de Mogno em lenha.",
     "category": "madeira",
@@ -455,7 +455,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_20",
+    "id": "madeira_carbonizar_mogno",
     "name": "Carbonizar Mogno",
     "description": "Queima lentamente lenha de Mogno sem oxigênio suficiente para virar carvão vegetal.",
     "category": "madeira",
@@ -480,7 +480,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_21",
+    "id": "coleta_coletar_tora_de_ebano",
     "name": "Coletar Tora de Ébano",
     "description": "Coleta manual de Tora de Ébano.",
     "category": "coleta",
@@ -500,7 +500,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_22",
+    "id": "madeira_serrar_tabua_de_ebano",
     "name": "Serrar Tábua de Ébano",
     "description": "Corta uma tora de Ébano em tábuas na serraria.",
     "category": "madeira",
@@ -525,7 +525,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_23",
+    "id": "madeira_talhar_tabua_de_ebano_a_mao",
     "name": "Talhar Tábua de Ébano à Mão",
     "description": "Talha uma tora de Ébano manualmente, sem precisar de estação.",
     "category": "madeira",
@@ -550,7 +550,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_24",
+    "id": "madeira_rachar_lenha_de_ebano",
     "name": "Rachar Lenha de Ébano",
     "description": "Racha uma tora de Ébano em lenha.",
     "category": "madeira",
@@ -575,7 +575,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_25",
+    "id": "madeira_carbonizar_ebano",
     "name": "Carbonizar Ébano",
     "description": "Queima lentamente lenha de Ébano sem oxigênio suficiente para virar carvão vegetal.",
     "category": "madeira",
@@ -600,7 +600,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_26",
+    "id": "madeira_padronizar_tabua_de_carvalho",
     "name": "Padronizar Tábua de Carvalho",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -625,7 +625,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_27",
+    "id": "madeira_padronizar_tabua_de_pinho",
     "name": "Padronizar Tábua de Pinho",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -650,7 +650,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_28",
+    "id": "madeira_padronizar_tabua_de_betula",
     "name": "Padronizar Tábua de Bétula",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -675,7 +675,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_29",
+    "id": "madeira_padronizar_tabua_de_mogno",
     "name": "Padronizar Tábua de Mogno",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -700,7 +700,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_30",
+    "id": "madeira_padronizar_tabua_de_ebano",
     "name": "Padronizar Tábua de Ébano",
     "description": "Converte tábuas de um tipo específico de madeira em tábua genérica para uso em receitas gerais.",
     "category": "madeira",
@@ -725,7 +725,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_31",
+    "id": "madeira_triturar_polpa_de_madeira",
     "name": "Triturar Polpa de Madeira",
     "description": "Tritura tábuas com água para formar polpa de madeira.",
     "category": "madeira",
@@ -754,7 +754,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_32",
+    "id": "madeira_prensar_papel",
     "name": "Prensar Papel",
     "description": "Prensa e seca a polpa de madeira formando folhas de papel.",
     "category": "madeira",
@@ -779,7 +779,40 @@
     "tier": 2
   },
   {
-    "id": "madeira_33",
+    "id": "madeira_encadernar_livro",
+    "name": "Encadernar Livro",
+    "description": "",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "paper",
+        "qty": 5
+      },
+      {
+        "item": "leather",
+        "qty": 1
+      },
+      {
+        "item": "animal_glue",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "book",
+        "qty": 1
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "madeira_talhar_cabo_de_ferramenta",
     "name": "Talhar Cabo de Ferramenta",
     "description": "Talha uma tábua em formato de cabo para ferramentas.",
     "category": "madeira",
@@ -804,7 +837,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_34",
+    "id": "madeira_montar_mesa_de_madeira",
     "name": "Montar Mesa de Madeira",
     "description": "",
     "category": "madeira",
@@ -835,7 +868,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_35",
+    "id": "madeira_montar_cadeira_de_madeira",
     "name": "Montar Cadeira de Madeira",
     "description": "",
     "category": "madeira",
@@ -866,7 +899,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_36",
+    "id": "madeira_montar_armario_de_madeira",
     "name": "Montar Armário de Madeira",
     "description": "",
     "category": "madeira",
@@ -897,7 +930,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_37",
+    "id": "madeira_montar_bau_de_armazenamento",
     "name": "Montar Baú de Armazenamento",
     "description": "",
     "category": "madeira",
@@ -928,7 +961,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_38",
+    "id": "construcao_construir_parede_de_madeira",
     "name": "Construir Parede de Madeira",
     "description": "",
     "category": "construcao",
@@ -959,7 +992,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_39",
+    "id": "construcao_construir_piso_de_madeira",
     "name": "Construir Piso de Madeira",
     "description": "",
     "category": "construcao",
@@ -990,7 +1023,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_40",
+    "id": "construcao_construir_telhado_de_madeira",
     "name": "Construir Telhado de Madeira",
     "description": "",
     "category": "construcao",
@@ -1021,7 +1054,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_41",
+    "id": "construcao_construir_casa_pequena",
     "name": "Construir Casa Pequena",
     "description": "",
     "category": "construcao",
@@ -1056,7 +1089,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_42",
+    "id": "coleta_coletar_seiva_de_arvore",
     "name": "Coletar Seiva de Árvore",
     "description": "Coleta manual de Seiva de Árvore.",
     "category": "coleta",
@@ -1076,7 +1109,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_43",
+    "id": "madeira_purificar_resina",
     "name": "Purificar Resina",
     "description": "",
     "category": "madeira",
@@ -1101,7 +1134,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_44",
+    "id": "madeira_destilar_alcatrao",
     "name": "Destilar Alcatrão",
     "description": "",
     "category": "madeira",
@@ -1130,7 +1163,7 @@
     "tier": 2
   },
   {
-    "id": "madeira_45",
+    "id": "madeira_padronizar_carvao_de_carvalho",
     "name": "Padronizar Carvão de Carvalho",
     "description": "",
     "category": "madeira",
@@ -1155,7 +1188,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_46",
+    "id": "madeira_padronizar_carvao_de_pinho",
     "name": "Padronizar Carvão de Pinho",
     "description": "",
     "category": "madeira",
@@ -1180,7 +1213,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_47",
+    "id": "madeira_padronizar_carvao_de_betula",
     "name": "Padronizar Carvão de Bétula",
     "description": "",
     "category": "madeira",
@@ -1205,7 +1238,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_48",
+    "id": "madeira_padronizar_carvao_de_mogno",
     "name": "Padronizar Carvão de Mogno",
     "description": "",
     "category": "madeira",
@@ -1230,7 +1263,7 @@
     "tier": 1
   },
   {
-    "id": "madeira_49",
+    "id": "madeira_padronizar_carvao_de_ebano",
     "name": "Padronizar Carvão de Ébano",
     "description": "",
     "category": "madeira",
@@ -1255,7 +1288,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_50",
+    "id": "coleta_coletar_pedra_bruta",
     "name": "Coletar Pedra Bruta",
     "description": "Coleta manual de Pedra Bruta.",
     "category": "coleta",
@@ -1275,7 +1308,7 @@
     "tier": 1
   },
   {
-    "id": "pedra_51",
+    "id": "pedra_quebrar_pedregulho",
     "name": "Quebrar Pedregulho",
     "description": "",
     "category": "pedra",
@@ -1302,7 +1335,7 @@
     "tier": 1
   },
   {
-    "id": "pedra_52",
+    "id": "pedra_talhar_tijolo_de_pedra",
     "name": "Talhar Tijolo de Pedra",
     "description": "",
     "category": "pedra",
@@ -1327,7 +1360,7 @@
     "tier": 1
   },
   {
-    "id": "pedra_53",
+    "id": "pedra_triturar_cascalho",
     "name": "Triturar Cascalho",
     "description": "",
     "category": "pedra",
@@ -1352,7 +1385,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_54",
+    "id": "coleta_coletar_silex",
     "name": "Coletar Sílex",
     "description": "Coleta manual de Sílex.",
     "category": "coleta",
@@ -1372,7 +1405,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_55",
+    "id": "coleta_coletar_argila",
     "name": "Coletar Argila",
     "description": "Coleta manual de Argila.",
     "category": "coleta",
@@ -1392,7 +1425,7 @@
     "tier": 1
   },
   {
-    "id": "ceramica_56",
+    "id": "ceramica_assar_tijolo",
     "name": "Assar Tijolo",
     "description": "",
     "category": "ceramica",
@@ -1422,7 +1455,7 @@
     "tier": 2
   },
   {
-    "id": "ceramica_57",
+    "id": "ceramica_moldar_pote_de_ceramica",
     "name": "Moldar Pote de Cerâmica",
     "description": "",
     "category": "ceramica",
@@ -1452,7 +1485,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_58",
+    "id": "coleta_coletar_areia",
     "name": "Coletar Areia",
     "description": "Coleta manual de Areia.",
     "category": "coleta",
@@ -1472,7 +1505,7 @@
     "tier": 1
   },
   {
-    "id": "vidro_59",
+    "id": "vidro_fundir_vidro",
     "name": "Fundir Vidro",
     "description": "",
     "category": "vidro",
@@ -1502,7 +1535,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_60",
+    "id": "coleta_coletar_sal",
     "name": "Coletar Sal",
     "description": "Coleta manual de Sal.",
     "category": "coleta",
@@ -1522,7 +1555,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_61",
+    "id": "coleta_coletar_quartzo",
     "name": "Coletar Quartzo",
     "description": "Coleta manual de Quartzo.",
     "category": "coleta",
@@ -1542,7 +1575,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_62",
+    "id": "coleta_coletar_enxofre",
     "name": "Coletar Enxofre",
     "description": "Coleta manual de Enxofre.",
     "category": "coleta",
@@ -1562,7 +1595,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_63",
+    "id": "coleta_coletar_salitre",
     "name": "Coletar Salitre",
     "description": "Coleta manual de Salitre.",
     "category": "coleta",
@@ -1582,7 +1615,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_64",
+    "id": "coleta_coletar_carvao_mineral",
     "name": "Coletar Carvão Mineral",
     "description": "Coleta manual de Carvão Mineral.",
     "category": "coleta",
@@ -1602,7 +1635,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_65",
+    "id": "coleta_coletar_petroleo_bruto",
     "name": "Coletar Petróleo Bruto",
     "description": "Coleta manual de Petróleo Bruto.",
     "category": "coleta",
@@ -1622,7 +1655,7 @@
     "tier": 1
   },
   {
-    "id": "quimica_66",
+    "id": "quimica_refinar_oleo",
     "name": "Refinar Óleo",
     "description": "",
     "category": "quimica",
@@ -1652,7 +1685,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_67",
+    "id": "quimica_destilar_oleo_de_lamparina",
     "name": "Destilar Óleo de Lamparina",
     "description": "",
     "category": "quimica",
@@ -1677,7 +1710,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_68",
+    "id": "quimica_produzir_lubrificante",
     "name": "Produzir Lubrificante",
     "description": "",
     "category": "quimica",
@@ -1706,7 +1739,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_69",
+    "id": "quimica_polimerizar_plastico",
     "name": "Polimerizar Plástico",
     "description": "",
     "category": "quimica",
@@ -1735,7 +1768,7 @@
     "tier": 5
   },
   {
-    "id": "quimica_70",
+    "id": "quimica_misturar_polvora",
     "name": "Misturar Pólvora",
     "description": "",
     "category": "quimica",
@@ -1768,7 +1801,7 @@
     "tier": 4
   },
   {
-    "id": "coleta_71",
+    "id": "coleta_coletar_agua_do_poco",
     "name": "Coletar Água do Poço",
     "description": "",
     "category": "coleta",
@@ -1788,7 +1821,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_72",
+    "id": "coleta_coletar_minerio_de_ferro",
     "name": "Coletar Minério de Ferro",
     "description": "Coleta manual de Minério de Ferro.",
     "category": "coleta",
@@ -1808,7 +1841,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_73",
+    "id": "metalurgia_britar_minerio_de_ferro",
     "name": "Britar Minério de Ferro",
     "description": "",
     "category": "metalurgia",
@@ -1833,7 +1866,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_74",
+    "id": "metalurgia_fundir_ferro",
     "name": "Fundir Ferro",
     "description": "Funde minério de Ferro triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -1863,7 +1896,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_75",
+    "id": "metalurgia_moldar_lingote_de_ferro",
     "name": "Moldar Lingote de Ferro",
     "description": "",
     "category": "metalurgia",
@@ -1888,7 +1921,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_76",
+    "id": "coleta_coletar_minerio_de_cobre",
     "name": "Coletar Minério de Cobre",
     "description": "Coleta manual de Minério de Cobre.",
     "category": "coleta",
@@ -1908,7 +1941,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_77",
+    "id": "metalurgia_britar_minerio_de_cobre",
     "name": "Britar Minério de Cobre",
     "description": "",
     "category": "metalurgia",
@@ -1933,7 +1966,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_78",
+    "id": "metalurgia_fundir_cobre",
     "name": "Fundir Cobre",
     "description": "Funde minério de Cobre triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -1963,7 +1996,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_79",
+    "id": "metalurgia_moldar_lingote_de_cobre",
     "name": "Moldar Lingote de Cobre",
     "description": "",
     "category": "metalurgia",
@@ -1988,7 +2021,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_80",
+    "id": "coleta_coletar_minerio_de_estanho",
     "name": "Coletar Minério de Estanho",
     "description": "Coleta manual de Minério de Estanho.",
     "category": "coleta",
@@ -2008,7 +2041,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_81",
+    "id": "metalurgia_britar_minerio_de_estanho",
     "name": "Britar Minério de Estanho",
     "description": "",
     "category": "metalurgia",
@@ -2033,7 +2066,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_82",
+    "id": "metalurgia_fundir_estanho",
     "name": "Fundir Estanho",
     "description": "Funde minério de Estanho triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2063,7 +2096,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_83",
+    "id": "metalurgia_moldar_lingote_de_estanho",
     "name": "Moldar Lingote de Estanho",
     "description": "",
     "category": "metalurgia",
@@ -2088,7 +2121,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_84",
+    "id": "coleta_coletar_minerio_de_ouro",
     "name": "Coletar Minério de Ouro",
     "description": "Coleta manual de Minério de Ouro.",
     "category": "coleta",
@@ -2108,7 +2141,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_85",
+    "id": "metalurgia_britar_minerio_de_ouro",
     "name": "Britar Minério de Ouro",
     "description": "",
     "category": "metalurgia",
@@ -2133,7 +2166,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_86",
+    "id": "metalurgia_fundir_ouro",
     "name": "Fundir Ouro",
     "description": "Funde minério de Ouro triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2163,7 +2196,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_87",
+    "id": "metalurgia_moldar_lingote_de_ouro",
     "name": "Moldar Lingote de Ouro",
     "description": "",
     "category": "metalurgia",
@@ -2188,7 +2221,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_88",
+    "id": "coleta_coletar_minerio_de_prata",
     "name": "Coletar Minério de Prata",
     "description": "Coleta manual de Minério de Prata.",
     "category": "coleta",
@@ -2208,7 +2241,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_89",
+    "id": "metalurgia_britar_minerio_de_prata",
     "name": "Britar Minério de Prata",
     "description": "",
     "category": "metalurgia",
@@ -2233,7 +2266,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_90",
+    "id": "metalurgia_fundir_prata",
     "name": "Fundir Prata",
     "description": "Funde minério de Prata triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2263,7 +2296,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_91",
+    "id": "metalurgia_moldar_lingote_de_prata",
     "name": "Moldar Lingote de Prata",
     "description": "",
     "category": "metalurgia",
@@ -2288,7 +2321,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_92",
+    "id": "coleta_coletar_minerio_de_aluminio",
     "name": "Coletar Minério de Alumínio",
     "description": "Coleta manual de Minério de Alumínio.",
     "category": "coleta",
@@ -2308,7 +2341,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_93",
+    "id": "metalurgia_britar_minerio_de_aluminio",
     "name": "Britar Minério de Alumínio",
     "description": "",
     "category": "metalurgia",
@@ -2333,7 +2366,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_94",
+    "id": "metalurgia_fundir_aluminio",
     "name": "Fundir Alumínio",
     "description": "Funde minério de Alumínio triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2363,7 +2396,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_95",
+    "id": "metalurgia_moldar_lingote_de_aluminio",
     "name": "Moldar Lingote de Alumínio",
     "description": "",
     "category": "metalurgia",
@@ -2388,7 +2421,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_96",
+    "id": "coleta_coletar_minerio_de_titanio",
     "name": "Coletar Minério de Titânio",
     "description": "Coleta manual de Minério de Titânio.",
     "category": "coleta",
@@ -2408,7 +2441,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_97",
+    "id": "metalurgia_britar_minerio_de_titanio",
     "name": "Britar Minério de Titânio",
     "description": "",
     "category": "metalurgia",
@@ -2433,7 +2466,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_98",
+    "id": "metalurgia_fundir_titanio",
     "name": "Fundir Titânio",
     "description": "Funde minério de Titânio triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2463,7 +2496,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_99",
+    "id": "metalurgia_moldar_lingote_de_titanio",
     "name": "Moldar Lingote de Titânio",
     "description": "",
     "category": "metalurgia",
@@ -2488,7 +2521,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_100",
+    "id": "coleta_coletar_minerio_de_niquel",
     "name": "Coletar Minério de Níquel",
     "description": "Coleta manual de Minério de Níquel.",
     "category": "coleta",
@@ -2508,7 +2541,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_101",
+    "id": "metalurgia_britar_minerio_de_niquel",
     "name": "Britar Minério de Níquel",
     "description": "",
     "category": "metalurgia",
@@ -2533,7 +2566,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_102",
+    "id": "metalurgia_fundir_niquel",
     "name": "Fundir Níquel",
     "description": "Funde minério de Níquel triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2563,7 +2596,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_103",
+    "id": "metalurgia_moldar_lingote_de_niquel",
     "name": "Moldar Lingote de Níquel",
     "description": "",
     "category": "metalurgia",
@@ -2588,7 +2621,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_104",
+    "id": "coleta_coletar_minerio_de_platina",
     "name": "Coletar Minério de Platina",
     "description": "Coleta manual de Minério de Platina.",
     "category": "coleta",
@@ -2608,7 +2641,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_105",
+    "id": "metalurgia_britar_minerio_de_platina",
     "name": "Britar Minério de Platina",
     "description": "",
     "category": "metalurgia",
@@ -2633,7 +2666,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_106",
+    "id": "metalurgia_fundir_platina",
     "name": "Fundir Platina",
     "description": "Funde minério de Platina triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2663,7 +2696,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_107",
+    "id": "metalurgia_moldar_lingote_de_platina",
     "name": "Moldar Lingote de Platina",
     "description": "",
     "category": "metalurgia",
@@ -2688,7 +2721,7 @@
     "tier": 3
   },
   {
-    "id": "coleta_108",
+    "id": "coleta_coletar_minerio_de_litio",
     "name": "Coletar Minério de Lítio",
     "description": "Coleta manual de Minério de Lítio.",
     "category": "coleta",
@@ -2708,7 +2741,7 @@
     "tier": 1
   },
   {
-    "id": "metalurgia_109",
+    "id": "metalurgia_britar_minerio_de_litio",
     "name": "Britar Minério de Lítio",
     "description": "",
     "category": "metalurgia",
@@ -2733,7 +2766,7 @@
     "tier": 2
   },
   {
-    "id": "metalurgia_110",
+    "id": "metalurgia_fundir_litio",
     "name": "Fundir Lítio",
     "description": "Funde minério de Lítio triturado no forno com carvão em alta temperatura.",
     "category": "metalurgia",
@@ -2763,7 +2796,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_111",
+    "id": "metalurgia_moldar_lingote_de_litio",
     "name": "Moldar Lingote de Lítio",
     "description": "",
     "category": "metalurgia",
@@ -2788,7 +2821,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_112",
+    "id": "metalurgia_ligar_bronze",
     "name": "Ligar Bronze",
     "description": "",
     "category": "metalurgia",
@@ -2822,7 +2855,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_113",
+    "id": "metalurgia_fundir_aco",
     "name": "Fundir Aço",
     "description": "",
     "category": "metalurgia",
@@ -2856,7 +2889,7 @@
     "tier": 4
   },
   {
-    "id": "metalurgia_114",
+    "id": "metalurgia_martelar_chapa_de_ferro",
     "name": "Martelar Chapa de Ferro",
     "description": "",
     "category": "metalurgia",
@@ -2883,7 +2916,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_115",
+    "id": "metalurgia_usinar_engrenagem",
     "name": "Usinar Engrenagem",
     "description": "",
     "category": "metalurgia",
@@ -2910,7 +2943,7 @@
     "tier": 4
   },
   {
-    "id": "metalurgia_116",
+    "id": "metalurgia_forjar_pregos",
     "name": "Forjar Pregos",
     "description": "",
     "category": "metalurgia",
@@ -2935,7 +2968,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_117",
+    "id": "metalurgia_estirar_fio_de_cobre",
     "name": "Estirar Fio de Cobre",
     "description": "",
     "category": "metalurgia",
@@ -2960,7 +2993,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_118",
+    "id": "ferramentas_amarrar_martelo_de_pedra",
     "name": "Amarrar Martelo de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -2989,7 +3022,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_119",
+    "id": "ferramentas_fabricar_machado_de_pedra",
     "name": "Fabricar Machado de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -3020,7 +3053,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_120",
+    "id": "ferramentas_fabricar_picareta_de_pedra",
     "name": "Fabricar Picareta de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -3051,7 +3084,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_121",
+    "id": "ferramentas_fabricar_enxada_de_pedra",
     "name": "Fabricar Enxada de Pedra",
     "description": "",
     "category": "ferramentas",
@@ -3082,7 +3115,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_122",
+    "id": "ferramentas_fabricar_machado_de_ferro",
     "name": "Fabricar Machado de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -3113,7 +3146,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_123",
+    "id": "ferramentas_fabricar_picareta_de_ferro",
     "name": "Fabricar Picareta de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -3144,7 +3177,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_124",
+    "id": "ferramentas_fabricar_enxada_de_ferro",
     "name": "Fabricar Enxada de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -3175,7 +3208,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_125",
+    "id": "ferramentas_fabricar_espada_de_ferro",
     "name": "Fabricar Espada de Ferro",
     "description": "",
     "category": "ferramentas",
@@ -3206,7 +3239,7 @@
     "tier": 3
   },
   {
-    "id": "ferramentas_126",
+    "id": "ferramentas_fabricar_machado_de_aco",
     "name": "Fabricar Machado de Aço",
     "description": "",
     "category": "ferramentas",
@@ -3237,7 +3270,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_127",
+    "id": "ferramentas_fabricar_picareta_de_aco",
     "name": "Fabricar Picareta de Aço",
     "description": "",
     "category": "ferramentas",
@@ -3268,7 +3301,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_128",
+    "id": "ferramentas_fabricar_enxada_de_aco",
     "name": "Fabricar Enxada de Aço",
     "description": "",
     "category": "ferramentas",
@@ -3299,7 +3332,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_129",
+    "id": "ferramentas_fabricar_espada_de_aco",
     "name": "Fabricar Espada de Aço",
     "description": "",
     "category": "ferramentas",
@@ -3330,7 +3363,7 @@
     "tier": 4
   },
   {
-    "id": "ferramentas_130",
+    "id": "ferramentas_forjar_martelo",
     "name": "Forjar Martelo",
     "description": "",
     "category": "ferramentas",
@@ -3361,7 +3394,7 @@
     "tier": 2
   },
   {
-    "id": "automacao_131",
+    "id": "automacao_amarrar_kit_de_automacao_improvisado",
     "name": "Amarrar Kit de Automação Improvisado",
     "description": "Monta um automatizador rudimentar com materiais básicos, sem precisar de nenhuma estação.",
     "category": "automacao",
@@ -3394,7 +3427,7 @@
     "tier": 1
   },
   {
-    "id": "automacao_132",
+    "id": "automacao_montar_coletor_automatico_simples",
     "name": "Montar Coletor Automático Simples",
     "description": "Monta uma armadilha de coleta simples com tábua e pedra, sem precisar de nenhuma estação.",
     "category": "automacao",
@@ -3423,7 +3456,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_133",
+    "id": "coleta_coletar_semente_de_trigo",
     "name": "Coletar Semente de Trigo",
     "description": "Coleta manual de Semente de Trigo.",
     "category": "coleta",
@@ -3443,7 +3476,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_134",
+    "id": "agricultura_plantar_trigo",
     "name": "Plantar Trigo",
     "description": "Planta sementes de Trigo no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -3472,7 +3505,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_135",
+    "id": "agricultura_colher_trigo",
     "name": "Colher Trigo",
     "description": "",
     "category": "agricultura",
@@ -3501,7 +3534,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_136",
+    "id": "coleta_coletar_semente_de_milho",
     "name": "Coletar Semente de Milho",
     "description": "Coleta manual de Semente de Milho.",
     "category": "coleta",
@@ -3521,7 +3554,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_137",
+    "id": "agricultura_plantar_milho",
     "name": "Plantar Milho",
     "description": "Planta sementes de Milho no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -3550,7 +3583,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_138",
+    "id": "agricultura_colher_milho",
     "name": "Colher Milho",
     "description": "",
     "category": "agricultura",
@@ -3579,7 +3612,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_139",
+    "id": "coleta_coletar_semente_de_algodao",
     "name": "Coletar Semente de Algodão",
     "description": "Coleta manual de Semente de Algodão.",
     "category": "coleta",
@@ -3599,7 +3632,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_140",
+    "id": "agricultura_plantar_algodao",
     "name": "Plantar Algodão",
     "description": "Planta sementes de Algodão no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -3628,7 +3661,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_141",
+    "id": "agricultura_colher_algodao",
     "name": "Colher Algodão",
     "description": "",
     "category": "agricultura",
@@ -3657,7 +3690,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_142",
+    "id": "coleta_coletar_semente_de_linho",
     "name": "Coletar Semente de Linho",
     "description": "Coleta manual de Semente de Linho.",
     "category": "coleta",
@@ -3677,7 +3710,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_143",
+    "id": "agricultura_plantar_linho",
     "name": "Plantar Linho",
     "description": "Planta sementes de Linho no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -3706,7 +3739,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_144",
+    "id": "agricultura_colher_linho",
     "name": "Colher Linho",
     "description": "",
     "category": "agricultura",
@@ -3735,7 +3768,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_145",
+    "id": "coleta_coletar_semente_de_cana_de_acucar",
     "name": "Coletar Semente de Cana-de-Açúcar",
     "description": "Coleta manual de Semente de Cana-de-Açúcar.",
     "category": "coleta",
@@ -3755,7 +3788,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_146",
+    "id": "agricultura_plantar_cana_de_acucar",
     "name": "Plantar Cana-de-Açúcar",
     "description": "Planta sementes de Cana-de-Açúcar no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -3784,7 +3817,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_147",
+    "id": "agricultura_colher_cana_de_acucar",
     "name": "Colher Cana-de-Açúcar",
     "description": "",
     "category": "agricultura",
@@ -3813,7 +3846,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_148",
+    "id": "coleta_coletar_semente_de_uva",
     "name": "Coletar Semente de Uva",
     "description": "Coleta manual de Semente de Uva.",
     "category": "coleta",
@@ -3833,7 +3866,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_149",
+    "id": "agricultura_plantar_uva",
     "name": "Plantar Uva",
     "description": "Planta sementes de Uva no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -3862,7 +3895,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_150",
+    "id": "agricultura_colher_uva",
     "name": "Colher Uva",
     "description": "",
     "category": "agricultura",
@@ -3891,7 +3924,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_151",
+    "id": "coleta_coletar_semente_de_cafe",
     "name": "Coletar Semente de Café",
     "description": "Coleta manual de Semente de Café.",
     "category": "coleta",
@@ -3911,7 +3944,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_152",
+    "id": "agricultura_plantar_cafe",
     "name": "Plantar Café",
     "description": "Planta sementes de Café no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -3940,7 +3973,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_153",
+    "id": "agricultura_colher_cafe",
     "name": "Colher Café",
     "description": "",
     "category": "agricultura",
@@ -3969,7 +4002,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_154",
+    "id": "coleta_coletar_semente_de_cacau",
     "name": "Coletar Semente de Cacau",
     "description": "Coleta manual de Semente de Cacau.",
     "category": "coleta",
@@ -3989,7 +4022,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_155",
+    "id": "agricultura_plantar_cacau",
     "name": "Plantar Cacau",
     "description": "Planta sementes de Cacau no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -4018,7 +4051,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_156",
+    "id": "agricultura_colher_cacau",
     "name": "Colher Cacau",
     "description": "",
     "category": "agricultura",
@@ -4047,7 +4080,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_157",
+    "id": "coleta_coletar_semente_de_arroz",
     "name": "Coletar Semente de Arroz",
     "description": "Coleta manual de Semente de Arroz.",
     "category": "coleta",
@@ -4067,7 +4100,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_158",
+    "id": "agricultura_plantar_arroz",
     "name": "Plantar Arroz",
     "description": "Planta sementes de Arroz no canteiro e espera o crescimento.",
     "category": "agricultura",
@@ -4096,7 +4129,7 @@
     "tier": 1
   },
   {
-    "id": "agricultura_159",
+    "id": "agricultura_colher_arroz",
     "name": "Colher Arroz",
     "description": "",
     "category": "agricultura",
@@ -4125,7 +4158,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_160",
+    "id": "alimentos_moer_farinha",
     "name": "Moer Farinha",
     "description": "Mói grãos de trigo no moinho de vento até virarem farinha fina.",
     "category": "alimentos",
@@ -4150,7 +4183,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_161",
+    "id": "alimentos_preparar_massa",
     "name": "Preparar Massa",
     "description": "",
     "category": "alimentos",
@@ -4183,7 +4216,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_162",
+    "id": "alimentos_assar_pao",
     "name": "Assar Pão",
     "description": "",
     "category": "alimentos",
@@ -4213,7 +4246,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_163",
+    "id": "alimentos_torrar_pao",
     "name": "Torrar Pão",
     "description": "",
     "category": "alimentos",
@@ -4243,7 +4276,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_164",
+    "id": "alimentos_montar_sanduiche_simples",
     "name": "Montar Sanduíche Simples",
     "description": "",
     "category": "alimentos",
@@ -4272,7 +4305,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_165",
+    "id": "alimentos_montar_sanduiche_completo",
     "name": "Montar Sanduíche Completo",
     "description": "",
     "category": "alimentos",
@@ -4309,7 +4342,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_166",
+    "id": "alimentos_preparar_banquete_festivo",
     "name": "Preparar Banquete Festivo",
     "description": "",
     "category": "alimentos",
@@ -4346,7 +4379,7 @@
     "tier": 5
   },
   {
-    "id": "alimentos_167",
+    "id": "alimentos_extrair_acucar",
     "name": "Extrair Açúcar",
     "description": "",
     "category": "alimentos",
@@ -4371,7 +4404,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_168",
+    "id": "coleta_coletar_frutas_silvestres",
     "name": "Coletar Frutas Silvestres",
     "description": "Coleta manual de Frutas Silvestres.",
     "category": "coleta",
@@ -4391,7 +4424,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_169",
+    "id": "alimentos_cozinhar_geleia",
     "name": "Cozinhar Geleia",
     "description": "",
     "category": "alimentos",
@@ -4425,7 +4458,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_170",
+    "id": "alimentos_fermentar_vinho",
     "name": "Fermentar Vinho",
     "description": "",
     "category": "alimentos",
@@ -4450,7 +4483,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_171",
+    "id": "alimentos_torrar_cafe",
     "name": "Torrar Café",
     "description": "",
     "category": "alimentos",
@@ -4480,7 +4513,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_172",
+    "id": "alimentos_coar_cafe",
     "name": "Coar Café",
     "description": "",
     "category": "alimentos",
@@ -4514,7 +4547,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_173",
+    "id": "alimentos_produzir_chocolate",
     "name": "Produzir Chocolate",
     "description": "",
     "category": "alimentos",
@@ -4552,7 +4585,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_174",
+    "id": "alimentos_cozinhar_arroz",
     "name": "Cozinhar Arroz",
     "description": "",
     "category": "alimentos",
@@ -4586,7 +4619,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_175",
+    "id": "coleta_coletar_vegetais_variados",
     "name": "Coletar Vegetais Variados",
     "description": "Coleta manual de Vegetais Variados.",
     "category": "coleta",
@@ -4606,7 +4639,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_176",
+    "id": "alimentos_cozinhar_ensopado",
     "name": "Cozinhar Ensopado",
     "description": "",
     "category": "alimentos",
@@ -4644,7 +4677,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_177",
+    "id": "pecuaria_criar_vaca",
     "name": "Criar Vaca",
     "description": "",
     "category": "pecuaria",
@@ -4673,7 +4706,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_178",
+    "id": "pecuaria_criar_galinha",
     "name": "Criar Galinha",
     "description": "",
     "category": "pecuaria",
@@ -4702,7 +4735,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_179",
+    "id": "pecuaria_criar_porco",
     "name": "Criar Porco",
     "description": "",
     "category": "pecuaria",
@@ -4731,7 +4764,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_180",
+    "id": "pecuaria_criar_ovelha",
     "name": "Criar Ovelha",
     "description": "",
     "category": "pecuaria",
@@ -4760,7 +4793,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_181",
+    "id": "pecuaria_criar_cavalo",
     "name": "Criar Cavalo",
     "description": "",
     "category": "pecuaria",
@@ -4789,7 +4822,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_182",
+    "id": "pecuaria_criar_cabra",
     "name": "Criar Cabra",
     "description": "",
     "category": "pecuaria",
@@ -4818,7 +4851,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_183",
+    "id": "pecuaria_abater_animal_para_carne",
     "name": "Abater Animal para Carne",
     "description": "",
     "category": "pecuaria",
@@ -4847,7 +4880,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_184",
+    "id": "alimentos_cozinhar_carne",
     "name": "Cozinhar Carne",
     "description": "",
     "category": "alimentos",
@@ -4877,7 +4910,7 @@
     "tier": 1
   },
   {
-    "id": "coleta_185",
+    "id": "coleta_coletar_peixe_cru",
     "name": "Coletar Peixe Cru",
     "description": "Coleta manual de Peixe Cru.",
     "category": "coleta",
@@ -4897,7 +4930,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_186",
+    "id": "alimentos_grelhar_peixe",
     "name": "Grelhar Peixe",
     "description": "",
     "category": "alimentos",
@@ -4927,7 +4960,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_187",
+    "id": "pecuaria_coletar_ovos",
     "name": "Coletar Ovos",
     "description": "",
     "category": "pecuaria",
@@ -4956,7 +4989,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_188",
+    "id": "pecuaria_ordenhar_vaca",
     "name": "Ordenhar Vaca",
     "description": "",
     "category": "pecuaria",
@@ -4985,7 +5018,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_189",
+    "id": "alimentos_bater_manteiga",
     "name": "Bater Manteiga",
     "description": "",
     "category": "alimentos",
@@ -5010,7 +5043,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_190",
+    "id": "alimentos_curar_queijo",
     "name": "Curar Queijo",
     "description": "",
     "category": "alimentos",
@@ -5039,7 +5072,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_191",
+    "id": "pecuaria_tosquiar_ovelha",
     "name": "Tosquiar Ovelha",
     "description": "",
     "category": "pecuaria",
@@ -5068,7 +5101,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_192",
+    "id": "pecuaria_coletar_penas",
     "name": "Coletar Penas",
     "description": "",
     "category": "pecuaria",
@@ -5097,7 +5130,7 @@
     "tier": 1
   },
   {
-    "id": "pecuaria_193",
+    "id": "pecuaria_colher_crina_de_cavalo",
     "name": "Colher Crina de Cavalo",
     "description": "",
     "category": "pecuaria",
@@ -5126,7 +5159,7 @@
     "tier": 1
   },
   {
-    "id": "ferramentas_194",
+    "id": "ferramentas_montar_pincel_fino",
     "name": "Montar Pincel Fino",
     "description": "",
     "category": "ferramentas",
@@ -5155,7 +5188,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_195",
+    "id": "pecuaria_ordenhar_cabra",
     "name": "Ordenhar Cabra",
     "description": "",
     "category": "pecuaria",
@@ -5184,7 +5217,7 @@
     "tier": 1
   },
   {
-    "id": "alimentos_196",
+    "id": "alimentos_curar_queijo_de_cabra",
     "name": "Curar Queijo de Cabra",
     "description": "",
     "category": "alimentos",
@@ -5213,7 +5246,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_197",
+    "id": "pecuaria_tosquiar_cabra",
     "name": "Tosquiar Cabra",
     "description": "",
     "category": "pecuaria",
@@ -5242,7 +5275,7 @@
     "tier": 1
   },
   {
-    "id": "couro_198",
+    "id": "couro_curtir_couro",
     "name": "Curtir Couro",
     "description": "",
     "category": "couro",
@@ -5275,7 +5308,7 @@
     "tier": 2
   },
   {
-    "id": "couro_199",
+    "id": "couro_cortar_tiras_de_couro",
     "name": "Cortar Tiras de Couro",
     "description": "",
     "category": "couro",
@@ -5300,7 +5333,7 @@
     "tier": 2
   },
   {
-    "id": "couro_200",
+    "id": "couro_costurar_botas_de_couro",
     "name": "Costurar Botas de Couro",
     "description": "",
     "category": "couro",
@@ -5329,7 +5362,7 @@
     "tier": 2
   },
   {
-    "id": "couro_201",
+    "id": "couro_costurar_armadura_de_couro",
     "name": "Costurar Armadura de Couro",
     "description": "",
     "category": "couro",
@@ -5358,7 +5391,7 @@
     "tier": 3
   },
   {
-    "id": "pecuaria_202",
+    "id": "pecuaria_selecionar_vaca_leiteira_holstein",
     "name": "Selecionar Vaca Leiteira (Holstein)",
     "description": "",
     "category": "pecuaria",
@@ -5391,7 +5424,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_203",
+    "id": "pecuaria_ordenhar_vaca_holstein",
     "name": "Ordenhar Vaca Holstein",
     "description": "",
     "category": "pecuaria",
@@ -5420,7 +5453,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_204",
+    "id": "pecuaria_selecionar_vaca_de_corte_angus",
     "name": "Selecionar Vaca de Corte (Angus)",
     "description": "",
     "category": "pecuaria",
@@ -5453,7 +5486,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_205",
+    "id": "pecuaria_abater_vaca_angus",
     "name": "Abater Vaca Angus",
     "description": "",
     "category": "pecuaria",
@@ -5482,7 +5515,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_206",
+    "id": "alimentos_grelhar_carne_marmorizada",
     "name": "Grelhar Carne Marmorizada",
     "description": "",
     "category": "alimentos",
@@ -5512,7 +5545,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_207",
+    "id": "pecuaria_selecionar_ovelha_merino",
     "name": "Selecionar Ovelha Merino",
     "description": "",
     "category": "pecuaria",
@@ -5545,7 +5578,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_208",
+    "id": "pecuaria_tosquiar_ovelha_merino",
     "name": "Tosquiar Ovelha Merino",
     "description": "",
     "category": "pecuaria",
@@ -5574,7 +5607,7 @@
     "tier": 2
   },
   {
-    "id": "textil_209",
+    "id": "textil_fiar_la_fina",
     "name": "Fiar Lã Fina",
     "description": "",
     "category": "textil",
@@ -5599,7 +5632,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_210",
+    "id": "pecuaria_selecionar_ovelha_suffolk",
     "name": "Selecionar Ovelha Suffolk",
     "description": "",
     "category": "pecuaria",
@@ -5632,7 +5665,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_211",
+    "id": "pecuaria_abater_ovelha_suffolk",
     "name": "Abater Ovelha Suffolk",
     "description": "",
     "category": "pecuaria",
@@ -5661,7 +5694,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_212",
+    "id": "pecuaria_selecionar_galinha_poedeira_leghorn",
     "name": "Selecionar Galinha Poedeira (Leghorn)",
     "description": "",
     "category": "pecuaria",
@@ -5694,7 +5727,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_213",
+    "id": "pecuaria_coletar_ovos_de_galinha_leghorn",
     "name": "Coletar Ovos de Galinha Leghorn",
     "description": "",
     "category": "pecuaria",
@@ -5723,7 +5756,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_214",
+    "id": "pecuaria_selecionar_galinha_de_corte_cornish_cross",
     "name": "Selecionar Galinha de Corte (Cornish Cross)",
     "description": "",
     "category": "pecuaria",
@@ -5756,7 +5789,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_215",
+    "id": "pecuaria_abater_galinha_cornish_cross",
     "name": "Abater Galinha Cornish Cross",
     "description": "",
     "category": "pecuaria",
@@ -5781,7 +5814,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_216",
+    "id": "pecuaria_selecionar_cabra_leiteira_saanen",
     "name": "Selecionar Cabra Leiteira (Saanen)",
     "description": "",
     "category": "pecuaria",
@@ -5814,7 +5847,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_217",
+    "id": "pecuaria_ordenhar_cabra_saanen",
     "name": "Ordenhar Cabra Saanen",
     "description": "",
     "category": "pecuaria",
@@ -5843,7 +5876,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_218",
+    "id": "pecuaria_selecionar_cabra_de_fibra_angora",
     "name": "Selecionar Cabra de Fibra (Angorá)",
     "description": "",
     "category": "pecuaria",
@@ -5876,7 +5909,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_219",
+    "id": "pecuaria_tosquiar_cabra_angora",
     "name": "Tosquiar Cabra Angorá",
     "description": "",
     "category": "pecuaria",
@@ -5905,7 +5938,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_220",
+    "id": "pecuaria_selecionar_porco_magro_yorkshire",
     "name": "Selecionar Porco Magro (Yorkshire)",
     "description": "",
     "category": "pecuaria",
@@ -5938,7 +5971,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_221",
+    "id": "pecuaria_abater_porco_yorkshire",
     "name": "Abater Porco Yorkshire",
     "description": "",
     "category": "pecuaria",
@@ -5967,7 +6000,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_222",
+    "id": "pecuaria_selecionar_porco_gorduroso_mangalitsa",
     "name": "Selecionar Porco Gorduroso (Mangalitsa)",
     "description": "",
     "category": "pecuaria",
@@ -6000,7 +6033,7 @@
     "tier": 2
   },
   {
-    "id": "pecuaria_223",
+    "id": "pecuaria_abater_porco_mangalitsa",
     "name": "Abater Porco Mangalitsa",
     "description": "",
     "category": "pecuaria",
@@ -6029,7 +6062,7 @@
     "tier": 2
   },
   {
-    "id": "textil_224",
+    "id": "textil_fiar_algodao",
     "name": "Fiar Algodão",
     "description": "",
     "category": "textil",
@@ -6054,7 +6087,7 @@
     "tier": 2
   },
   {
-    "id": "textil_225",
+    "id": "textil_fiar_linho",
     "name": "Fiar Linho",
     "description": "",
     "category": "textil",
@@ -6079,7 +6112,7 @@
     "tier": 2
   },
   {
-    "id": "textil_226",
+    "id": "textil_fiar_la",
     "name": "Fiar Lã",
     "description": "",
     "category": "textil",
@@ -6104,7 +6137,7 @@
     "tier": 2
   },
   {
-    "id": "textil_227",
+    "id": "textil_tecer_tecido",
     "name": "Tecer Tecido",
     "description": "",
     "category": "textil",
@@ -6129,7 +6162,7 @@
     "tier": 2
   },
   {
-    "id": "textil_228",
+    "id": "textil_tingir_tecido",
     "name": "Tingir Tecido",
     "description": "",
     "category": "textil",
@@ -6158,7 +6191,7 @@
     "tier": 3
   },
   {
-    "id": "textil_229",
+    "id": "textil_fiar_mohair",
     "name": "Fiar Mohair",
     "description": "",
     "category": "textil",
@@ -6183,7 +6216,7 @@
     "tier": 2
   },
   {
-    "id": "textil_230",
+    "id": "textil_tecer_cashmere",
     "name": "Tecer Cashmere",
     "description": "",
     "category": "textil",
@@ -6208,7 +6241,7 @@
     "tier": 3
   },
   {
-    "id": "textil_231",
+    "id": "textil_costurar_camisa",
     "name": "Costurar Camisa",
     "description": "",
     "category": "textil",
@@ -6233,7 +6266,57 @@
     "tier": 2
   },
   {
-    "id": "textil_232",
+    "id": "textil_costurar_camisa_tingida",
+    "name": "Costurar Camisa Tingida",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "dyed_cloth",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "dyed_shirt",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "textil_costurar_sueter_de_cashmere",
+    "name": "Costurar Suéter de Cashmere",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cashmere_cloth",
+        "qty": 3
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cashmere_sweater",
+        "qty": 1
+      }
+    ],
+    "time": 90,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "textil_costurar_mochila",
     "name": "Costurar Mochila",
     "description": "",
     "category": "textil",
@@ -6266,7 +6349,7 @@
     "tier": 3
   },
   {
-    "id": "couro_233",
+    "id": "couro_costurar_cinto_de_ferramentas",
     "name": "Costurar Cinto de Ferramentas",
     "description": "",
     "category": "couro",
@@ -6295,7 +6378,7 @@
     "tier": 3
   },
   {
-    "id": "maquinas_234",
+    "id": "maquinas_montar_motor",
     "name": "Montar Motor",
     "description": "",
     "category": "maquinas",
@@ -6330,7 +6413,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_235",
+    "id": "maquinas_montar_gerador",
     "name": "Montar Gerador",
     "description": "",
     "category": "maquinas",
@@ -6363,7 +6446,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_236",
+    "id": "maquinas_montar_trituradora",
     "name": "Montar Trituradora",
     "description": "",
     "category": "maquinas",
@@ -6396,7 +6479,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_237",
+    "id": "maquinas_montar_misturadora",
     "name": "Montar Misturadora",
     "description": "",
     "category": "maquinas",
@@ -6429,7 +6512,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_238",
+    "id": "maquinas_montar_esteira_transportadora",
     "name": "Montar Esteira Transportadora",
     "description": "",
     "category": "maquinas",
@@ -6462,7 +6545,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_239",
+    "id": "maquinas_construir_nucleo_de_fabrica",
     "name": "Construir Núcleo de Fábrica",
     "description": "",
     "category": "maquinas",
@@ -6507,7 +6590,7 @@
     "tier": 6
   },
   {
-    "id": "estacoes_240",
+    "id": "estacoes_construir_fogueira",
     "name": "Construir Fogueira",
     "description": "Constrói a estação \"Fogueira\".",
     "category": "estacoes",
@@ -6536,7 +6619,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_241",
+    "id": "estacoes_construir_bancada_de_trabalho",
     "name": "Construir Bancada de Trabalho",
     "description": "Constrói a estação \"Bancada de Trabalho\".",
     "category": "estacoes",
@@ -6561,7 +6644,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_242",
+    "id": "estacoes_construir_serraria",
     "name": "Construir Serraria",
     "description": "Constrói a estação \"Serraria\".",
     "category": "estacoes",
@@ -6586,7 +6669,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_243",
+    "id": "estacoes_construir_forno_de_carvao",
     "name": "Construir Forno de Carvão",
     "description": "Constrói a estação \"Forno de Carvão\".",
     "category": "estacoes",
@@ -6611,7 +6694,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_244",
+    "id": "estacoes_construir_cortador_de_pedra",
     "name": "Construir Cortador de Pedra",
     "description": "Constrói a estação \"Cortador de Pedra\".",
     "category": "estacoes",
@@ -6636,7 +6719,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_245",
+    "id": "estacoes_construir_forno_de_fundicao",
     "name": "Construir Forno de Fundição",
     "description": "Constrói a estação \"Forno de Fundição\".",
     "category": "estacoes",
@@ -6661,7 +6744,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_246",
+    "id": "estacoes_construir_alto_forno",
     "name": "Construir Alto-Forno",
     "description": "Constrói a estação \"Alto-Forno\".",
     "category": "estacoes",
@@ -6690,7 +6773,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_247",
+    "id": "estacoes_construir_forja",
     "name": "Construir Forja",
     "description": "Constrói a estação \"Forja\".",
     "category": "estacoes",
@@ -6719,7 +6802,7 @@
     "tier": 3
   },
   {
-    "id": "estacoes_248",
+    "id": "estacoes_construir_bigorna",
     "name": "Construir Bigorna",
     "description": "Constrói a estação \"Bigorna\".",
     "category": "estacoes",
@@ -6744,7 +6827,7 @@
     "tier": 3
   },
   {
-    "id": "estacoes_249",
+    "id": "estacoes_construir_moinho_de_vento",
     "name": "Construir Moinho de Vento",
     "description": "Constrói a estação \"Moinho de Vento\".",
     "category": "estacoes",
@@ -6773,7 +6856,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_250",
+    "id": "estacoes_construir_forno_de_padaria",
     "name": "Construir Forno de Padaria",
     "description": "Constrói a estação \"Forno de Padaria\".",
     "category": "estacoes",
@@ -6798,7 +6881,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_251",
+    "id": "estacoes_construir_bancada_de_cozinha",
     "name": "Construir Bancada de Cozinha",
     "description": "Constrói a estação \"Bancada de Cozinha\".",
     "category": "estacoes",
@@ -6823,7 +6906,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_252",
+    "id": "estacoes_construir_tear",
     "name": "Construir Tear",
     "description": "Constrói a estação \"Tear\".",
     "category": "estacoes",
@@ -6848,7 +6931,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_253",
+    "id": "estacoes_construir_curtume",
     "name": "Construir Curtume",
     "description": "Constrói a estação \"Curtume\".",
     "category": "estacoes",
@@ -6877,7 +6960,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_254",
+    "id": "estacoes_construir_prensa",
     "name": "Construir Prensa",
     "description": "Constrói a estação \"Prensa\".",
     "category": "estacoes",
@@ -6906,7 +6989,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_255",
+    "id": "estacoes_construir_laboratorio_quimico",
     "name": "Construir Laboratório Químico",
     "description": "Constrói a estação \"Laboratório Químico\".",
     "category": "estacoes",
@@ -6935,7 +7018,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_256",
+    "id": "estacoes_construir_refinaria",
     "name": "Construir Refinaria",
     "description": "Constrói a estação \"Refinaria\".",
     "category": "estacoes",
@@ -6964,7 +7047,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_257",
+    "id": "estacoes_construir_montadora",
     "name": "Construir Montadora",
     "description": "Constrói a estação \"Montadora\".",
     "category": "estacoes",
@@ -6997,7 +7080,7 @@
     "tier": 5
   },
   {
-    "id": "estacoes_258",
+    "id": "estacoes_construir_fabrica",
     "name": "Construir Fábrica",
     "description": "Constrói a estação \"Fábrica\".",
     "category": "estacoes",
@@ -7030,7 +7113,7 @@
     "tier": 6
   },
   {
-    "id": "estacoes_259",
+    "id": "estacoes_construir_canteiro_de_cultivo",
     "name": "Construir Canteiro de Cultivo",
     "description": "Constrói a estação \"Canteiro de Cultivo\".",
     "category": "estacoes",
@@ -7055,7 +7138,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_260",
+    "id": "estacoes_construir_pasto",
     "name": "Construir Pasto",
     "description": "Constrói a estação \"Pasto\".",
     "category": "estacoes",
@@ -7080,7 +7163,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_261",
+    "id": "estacoes_construir_poco",
     "name": "Construir Poço",
     "description": "Constrói a estação \"Poço\".",
     "category": "estacoes",
@@ -7105,7 +7188,7 @@
     "tier": 1
   },
   {
-    "id": "raros_262",
+    "id": "raros_lapidar_gema",
     "name": "Lapidar Gema",
     "description": "",
     "category": "raros",
@@ -7132,7 +7215,7 @@
     "tier": 4
   },
   {
-    "id": "raros_263",
+    "id": "raros_forjar_anel_de_ouro",
     "name": "Forjar Anel de Ouro",
     "description": "",
     "category": "raros",
@@ -7159,7 +7242,7 @@
     "tier": 4
   },
   {
-    "id": "raros_264",
+    "id": "raros_forjar_amuleto_de_prata",
     "name": "Forjar Amuleto de Prata",
     "description": "",
     "category": "raros",
@@ -7190,7 +7273,69 @@
     "tier": 4
   },
   {
-    "id": "raros_265",
+    "id": "raros_forjar_bracelete_de_platina",
+    "name": "Forjar Bracelete de Platina",
+    "description": "",
+    "category": "raros",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "platinum_ingot",
+        "qty": 2
+      },
+      {
+        "item": "cut_gem",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "platinum_bracelet",
+        "qty": 1
+      }
+    ],
+    "time": 175,
+    "fuel": [],
+    "energy": 0,
+    "tier": 5
+  },
+  {
+    "id": "raros_cunhar_moeda_de_cuproniquel",
+    "name": "Cunhar Moeda de Cuproníquel",
+    "description": "",
+    "category": "raros",
+    "station": "anvil_station",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "nickel_ingot",
+        "qty": 1
+      },
+      {
+        "item": "copper_ingot",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "nickel_coin",
+        "qty": 4
+      }
+    ],
+    "time": 100,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "raros_forjar_lamina_encantada",
     "name": "Forjar Lâmina Encantada",
     "description": "",
     "category": "raros",
@@ -7225,7 +7370,7 @@
     "tier": 5
   },
   {
-    "id": "raros_266",
+    "id": "raros_forjar_martelo_primoroso",
     "name": "Forjar Martelo Primoroso",
     "description": "",
     "category": "raros",
@@ -7260,7 +7405,7 @@
     "tier": 5
   },
   {
-    "id": "raros_267",
+    "id": "raros_sintetizar_diamante",
     "name": "Sintetizar Diamante",
     "description": "Submete carvão puro a calor e pressão extremos no laboratório químico até formar um diamante.",
     "category": "raros",
@@ -7290,7 +7435,7 @@
     "tier": 6
   },
   {
-    "id": "raros_268",
+    "id": "raros_montar_reliquia_ancestral",
     "name": "Montar Relíquia Ancestral",
     "description": "",
     "category": "raros",
@@ -7323,7 +7468,7 @@
     "tier": 6
   },
   {
-    "id": "raros_269",
+    "id": "raros_erguer_trofeu_do_artesao",
     "name": "Erguer Troféu do Artesão",
     "description": "",
     "category": "raros",
@@ -7352,7 +7497,7 @@
     "tier": 6
   },
   {
-    "id": "coleta_270",
+    "id": "coleta_coletar_erva_medicinal",
     "name": "Coletar Erva Medicinal",
     "description": "Coleta manual de Erva Medicinal.",
     "category": "coleta",
@@ -7372,7 +7517,7 @@
     "tier": 1
   },
   {
-    "id": "medicina_271",
+    "id": "medicina_preparar_bandagem",
     "name": "Preparar Bandagem",
     "description": "",
     "category": "medicina",
@@ -7401,7 +7546,7 @@
     "tier": 2
   },
   {
-    "id": "medicina_272",
+    "id": "medicina_preparar_pomada_curativa",
     "name": "Preparar Pomada Curativa",
     "description": "",
     "category": "medicina",
@@ -7430,7 +7575,7 @@
     "tier": 3
   },
   {
-    "id": "iluminacao_273",
+    "id": "iluminacao_fazer_tocha",
     "name": "Fazer Tocha",
     "description": "",
     "category": "iluminacao",
@@ -7463,7 +7608,7 @@
     "tier": 2
   },
   {
-    "id": "iluminacao_274",
+    "id": "iluminacao_montar_lanterna_a_oleo",
     "name": "Montar Lanterna a Óleo",
     "description": "",
     "category": "iluminacao",
@@ -7498,7 +7643,7 @@
     "tier": 3
   },
   {
-    "id": "armas_275",
+    "id": "armas_talhar_arco_de_madeira",
     "name": "Talhar Arco de Madeira",
     "description": "",
     "category": "armas",
@@ -7529,7 +7674,7 @@
     "tier": 2
   },
   {
-    "id": "armas_276",
+    "id": "armas_fabricar_flechas",
     "name": "Fabricar Flechas",
     "description": "",
     "category": "armas",
@@ -7566,7 +7711,76 @@
     "tier": 2
   },
   {
-    "id": "ferramentas_277",
+    "id": "armas_montar_mosquete",
+    "name": "Montar Mosquete",
+    "description": "",
+    "category": "armas",
+    "station": "forge",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 4
+      },
+      {
+        "item": "plank",
+        "qty": 2
+      },
+      {
+        "item": "tool_handle",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "musket",
+        "qty": 1
+      }
+    ],
+    "time": 175,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "armas_fundir_bala_de_mosquete",
+    "name": "Fundir Bala de Mosquete",
+    "description": "",
+    "category": "armas",
+    "station": "forge",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "iron_ingot",
+        "qty": 1
+      },
+      {
+        "item": "gunpowder",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "musket_ball",
+        "qty": 5
+      }
+    ],
+    "time": 60,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "ferramentas_montar_vara_de_pesca",
     "name": "Montar Vara de Pesca",
     "description": "",
     "category": "ferramentas",
@@ -7599,7 +7813,7 @@
     "tier": 2
   },
   {
-    "id": "textil_278",
+    "id": "textil_costurar_calca",
     "name": "Costurar Calça",
     "description": "",
     "category": "textil",
@@ -7624,7 +7838,7 @@
     "tier": 2
   },
   {
-    "id": "textil_279",
+    "id": "textil_costurar_chapeu",
     "name": "Costurar Chapéu",
     "description": "",
     "category": "textil",
@@ -7649,7 +7863,7 @@
     "tier": 2
   },
   {
-    "id": "couro_280",
+    "id": "couro_costurar_luvas_de_couro",
     "name": "Costurar Luvas de Couro",
     "description": "",
     "category": "couro",
@@ -7678,7 +7892,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_281",
+    "id": "construcao_construir_parede_de_pedra",
     "name": "Construir Parede de Pedra",
     "description": "",
     "category": "construcao",
@@ -7705,7 +7919,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_282",
+    "id": "construcao_construir_piso_de_pedra",
     "name": "Construir Piso de Pedra",
     "description": "",
     "category": "construcao",
@@ -7732,7 +7946,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_283",
+    "id": "construcao_construir_parede_de_tijolo",
     "name": "Construir Parede de Tijolo",
     "description": "",
     "category": "construcao",
@@ -7759,7 +7973,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_284",
+    "id": "construcao_construir_casa_de_pedra",
     "name": "Construir Casa de Pedra",
     "description": "",
     "category": "construcao",
@@ -7794,7 +8008,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_285",
+    "id": "alimentos_cozinhar_sopa",
     "name": "Cozinhar Sopa",
     "description": "",
     "category": "alimentos",
@@ -7832,7 +8046,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_286",
+    "id": "alimentos_assar_bolo",
     "name": "Assar Bolo",
     "description": "",
     "category": "alimentos",
@@ -7874,7 +8088,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_287",
+    "id": "alimentos_assar_pao_de_milho",
     "name": "Assar Pão de Milho",
     "description": "",
     "category": "alimentos",
@@ -7912,7 +8126,7 @@
     "tier": 2
   },
   {
-    "id": "textil_288",
+    "id": "textil_costurar_casaco_de_la",
     "name": "Costurar Casaco de Lã",
     "description": "",
     "category": "textil",
@@ -7941,7 +8155,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_289",
+    "id": "metalurgia_usinar_componente_de_precisao",
     "name": "Usinar Componente de Precisão",
     "description": "",
     "category": "metalurgia",
@@ -7968,7 +8182,7 @@
     "tier": 3
   },
   {
-    "id": "maquinas_290",
+    "id": "maquinas_montar_mecanismo_de_relojoaria",
     "name": "Montar Mecanismo de Relojoaria",
     "description": "",
     "category": "maquinas",
@@ -8001,7 +8215,7 @@
     "tier": 5
   },
   {
-    "id": "eletronica_291",
+    "id": "eletronica_purificar_silicio",
     "name": "Purificar Silício",
     "description": "",
     "category": "eletronica",
@@ -8031,7 +8245,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_292",
+    "id": "eletronica_fabricar_wafer_de_silicio",
     "name": "Fabricar Wafer de Silício",
     "description": "",
     "category": "eletronica",
@@ -8056,7 +8270,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_293",
+    "id": "eletronica_martelar_chapa_de_titanio",
     "name": "Martelar Chapa de Titânio",
     "description": "",
     "category": "eletronica",
@@ -8083,7 +8297,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_294",
+    "id": "eletronica_montar_placa_de_circuito",
     "name": "Montar Placa de Circuito",
     "description": "",
     "category": "eletronica",
@@ -8116,7 +8330,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_295",
+    "id": "eletronica_gravar_microchip",
     "name": "Gravar Microchip",
     "description": "",
     "category": "eletronica",
@@ -8145,7 +8359,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_296",
+    "id": "eletronica_montar_unidade_de_processamento",
     "name": "Montar Unidade de Processamento",
     "description": "",
     "category": "eletronica",
@@ -8174,7 +8388,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_297",
+    "id": "eletronica_montar_computador",
     "name": "Montar Computador",
     "description": "",
     "category": "eletronica",
@@ -8211,7 +8425,7 @@
     "tier": 7
   },
   {
-    "id": "coleta_298",
+    "id": "coleta_coletar_minerio_de_uranio",
     "name": "Coletar Minério de Urânio",
     "description": "Coleta manual de Minério de Urânio.",
     "category": "coleta",
@@ -8231,7 +8445,7 @@
     "tier": 1
   },
   {
-    "id": "eletronica_299",
+    "id": "eletronica_enriquecer_uranio",
     "name": "Enriquecer Urânio",
     "description": "",
     "category": "eletronica",
@@ -8256,7 +8470,7 @@
     "tier": 9
   },
   {
-    "id": "eletronica_300",
+    "id": "eletronica_encapsular_vareta_de_combustivel",
     "name": "Encapsular Vareta de Combustível",
     "description": "",
     "category": "eletronica",
@@ -8285,7 +8499,7 @@
     "tier": 9
   },
   {
-    "id": "mecanica_301",
+    "id": "mecanica_usinar_rolamento",
     "name": "Usinar Rolamento",
     "description": "",
     "category": "mecanica",
@@ -8316,7 +8530,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_302",
+    "id": "mecanica_tornear_eixo_metalico",
     "name": "Tornear Eixo Metálico",
     "description": "",
     "category": "mecanica",
@@ -8343,7 +8557,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_303",
+    "id": "mecanica_cortar_retentor_de_eixo",
     "name": "Cortar Retentor de Eixo",
     "description": "",
     "category": "mecanica",
@@ -8372,7 +8586,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_304",
+    "id": "mecanica_enrolar_bobina_do_estator",
     "name": "Enrolar Bobina do Estator",
     "description": "",
     "category": "mecanica",
@@ -8401,7 +8615,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_305",
+    "id": "mecanica_montar_rotor",
     "name": "Montar Rotor",
     "description": "",
     "category": "mecanica",
@@ -8432,7 +8646,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_306",
+    "id": "mecanica_montar_motor_eletrico",
     "name": "Montar Motor Elétrico",
     "description": "Monta um motor a partir de rotor, estator, rolamentos e eixo — a anatomia real de um motor elétrico.",
     "category": "mecanica",
@@ -8479,7 +8693,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_307",
+    "id": "mecanica_usinar_pistao",
     "name": "Usinar Pistão",
     "description": "",
     "category": "mecanica",
@@ -8506,7 +8720,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_308",
+    "id": "mecanica_usinar_cilindro_do_motor",
     "name": "Usinar Cilindro do Motor",
     "description": "",
     "category": "mecanica",
@@ -8535,7 +8749,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_309",
+    "id": "mecanica_forjar_biela",
     "name": "Forjar Biela",
     "description": "",
     "category": "mecanica",
@@ -8562,7 +8776,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_310",
+    "id": "mecanica_usinar_virabrequim",
     "name": "Usinar Virabrequim",
     "description": "",
     "category": "mecanica",
@@ -8591,7 +8805,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_311",
+    "id": "mecanica_forjar_valvula_do_motor",
     "name": "Forjar Válvula do Motor",
     "description": "",
     "category": "mecanica",
@@ -8616,7 +8830,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_312",
+    "id": "mecanica_montar_vela_de_ignicao",
     "name": "Montar Vela de Ignição",
     "description": "",
     "category": "mecanica",
@@ -8645,7 +8859,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_313",
+    "id": "mecanica_montar_motor_de_combustao",
     "name": "Montar Motor de Combustão",
     "description": "Monta um motor a partir de pistões, cilindros, bielas, virabrequim, válvulas e velas — a anatomia real de um motor a combustão interna.",
     "category": "mecanica",
@@ -8696,7 +8910,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_314",
+    "id": "mecanica_montar_atuador",
     "name": "Montar Atuador",
     "description": "",
     "category": "mecanica",
@@ -8733,7 +8947,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_315",
+    "id": "mecanica_montar_garra",
     "name": "Montar Garra",
     "description": "",
     "category": "mecanica",
@@ -8768,7 +8982,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_316",
+    "id": "mecanica_montar_sensor_de_movimento",
     "name": "Montar Sensor de Movimento",
     "description": "",
     "category": "mecanica",
@@ -8797,7 +9011,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_317",
+    "id": "mecanica_montar_braco_robotico_industrial",
     "name": "Montar Braço Robótico (Industrial)",
     "description": "Monta o braço a partir das 5 partes reais de um robô industrial: controlador, atuadores (juntas), efetuador final e sensor.",
     "category": "mecanica",
@@ -8834,7 +9048,7 @@
     "tier": 8
   },
   {
-    "id": "energia_318",
+    "id": "energia_montar_bateria",
     "name": "Montar Bateria",
     "description": "",
     "category": "energia",
@@ -8867,7 +9081,7 @@
     "tier": 7
   },
   {
-    "id": "energia_319",
+    "id": "energia_montar_painel_solar",
     "name": "Montar Painel Solar",
     "description": "",
     "category": "energia",
@@ -8900,7 +9114,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_320",
+    "id": "automacao_montar_braco_robotico",
     "name": "Montar Braço Robótico",
     "description": "",
     "category": "automacao",
@@ -8933,7 +9147,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_321",
+    "id": "automacao_montar_drone",
     "name": "Montar Drone",
     "description": "",
     "category": "automacao",
@@ -8970,7 +9184,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_322",
+    "id": "automacao_preparar_catalisador_de_producao",
     "name": "Preparar Catalisador de Produção",
     "description": "",
     "category": "automacao",
@@ -9003,7 +9217,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_323",
+    "id": "automacao_programar_modulo_de_automacao",
     "name": "Programar Módulo de Automação",
     "description": "",
     "category": "automacao",
@@ -9036,7 +9250,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_324",
+    "id": "automacao_construir_mega_fabrica",
     "name": "Construir Mega-Fábrica",
     "description": "",
     "category": "automacao",
@@ -9073,7 +9287,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_325",
+    "id": "aeroespacial_refinar_combustivel_de_foguete",
     "name": "Refinar Combustível de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -9088,6 +9302,10 @@
       {
         "item": "saltpeter",
         "qty": 2
+      },
+      {
+        "item": "ammonium_nitrate",
+        "qty": 1
       }
     ],
     "outputs": [
@@ -9102,7 +9320,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_326",
+    "id": "aeroespacial_montar_motor_de_foguete",
     "name": "Montar Motor de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -9135,7 +9353,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_327",
+    "id": "aeroespacial_montar_satelite",
     "name": "Montar Satélite",
     "description": "",
     "category": "aeroespacial",
@@ -9167,12 +9385,17 @@
       }
     ],
     "time": 450,
-    "fuel": [],
+    "fuel": [
+      {
+        "item": "rocket_fuel",
+        "qty": 2
+      }
+    ],
     "energy": 0,
     "tier": 9
   },
   {
-    "id": "aeroespacial_328",
+    "id": "aeroespacial_montar_estacao_espacial",
     "name": "Montar Estação Espacial",
     "description": "",
     "category": "aeroespacial",
@@ -9213,7 +9436,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_329",
+    "id": "aeroespacial_consagrar_o_legado_do_artesao",
     "name": "Consagrar o Legado do Artesão",
     "description": "",
     "category": "aeroespacial",
@@ -9246,7 +9469,7 @@
     "tier": 10
   },
   {
-    "id": "armaduras_330",
+    "id": "armaduras_fabricar_capacete_de_couro",
     "name": "Fabricar Capacete de Couro",
     "description": "",
     "category": "armaduras",
@@ -9275,7 +9498,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_331",
+    "id": "armaduras_fabricar_peitoral_de_couro",
     "name": "Fabricar Peitoral de Couro",
     "description": "",
     "category": "armaduras",
@@ -9304,7 +9527,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_332",
+    "id": "armaduras_fabricar_perneira_de_couro",
     "name": "Fabricar Perneira de Couro",
     "description": "",
     "category": "armaduras",
@@ -9333,7 +9556,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_333",
+    "id": "armaduras_fabricar_capacete_de_ferro",
     "name": "Fabricar Capacete de Ferro",
     "description": "",
     "category": "armaduras",
@@ -9364,7 +9587,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_334",
+    "id": "armaduras_fabricar_peitoral_de_ferro",
     "name": "Fabricar Peitoral de Ferro",
     "description": "",
     "category": "armaduras",
@@ -9395,7 +9618,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_335",
+    "id": "armaduras_fabricar_perneira_de_ferro",
     "name": "Fabricar Perneira de Ferro",
     "description": "",
     "category": "armaduras",
@@ -9426,7 +9649,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_336",
+    "id": "armaduras_fabricar_capacete_de_aco",
     "name": "Fabricar Capacete de Aço",
     "description": "",
     "category": "armaduras",
@@ -9457,7 +9680,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_337",
+    "id": "armaduras_fabricar_peitoral_de_aco",
     "name": "Fabricar Peitoral de Aço",
     "description": "",
     "category": "armaduras",
@@ -9488,7 +9711,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_338",
+    "id": "armaduras_fabricar_perneira_de_aco",
     "name": "Fabricar Perneira de Aço",
     "description": "",
     "category": "armaduras",
@@ -9519,7 +9742,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_339",
+    "id": "armaduras_fabricar_capacete_de_titanio",
     "name": "Fabricar Capacete de Titânio",
     "description": "",
     "category": "armaduras",
@@ -9550,7 +9773,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_340",
+    "id": "armaduras_fabricar_peitoral_de_titanio",
     "name": "Fabricar Peitoral de Titânio",
     "description": "",
     "category": "armaduras",
@@ -9581,7 +9804,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_341",
+    "id": "armaduras_fabricar_perneira_de_titanio",
     "name": "Fabricar Perneira de Titânio",
     "description": "",
     "category": "armaduras",
@@ -9612,7 +9835,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_342",
+    "id": "estacoes_construir_fundicao_avancada",
     "name": "Construir Fundição Avançada",
     "description": "Constrói a estação \"Fundição Avançada\".",
     "category": "estacoes",
@@ -9645,7 +9868,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_343",
+    "id": "estacoes_construir_oficina_de_eletronica",
     "name": "Construir Oficina de Eletrônica",
     "description": "Constrói a estação \"Oficina de Eletrônica\".",
     "category": "estacoes",
@@ -9682,7 +9905,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_344",
+    "id": "estacoes_construir_laboratorio_de_automacao",
     "name": "Construir Laboratório de Automação",
     "description": "Constrói a estação \"Laboratório de Automação\".",
     "category": "estacoes",
@@ -9715,7 +9938,7 @@
     "tier": 8
   },
   {
-    "id": "estacoes_345",
+    "id": "estacoes_construir_reator",
     "name": "Construir Reator",
     "description": "Constrói a estação \"Reator\".",
     "category": "estacoes",
@@ -9748,7 +9971,7 @@
     "tier": 9
   },
   {
-    "id": "estacoes_346",
+    "id": "estacoes_construir_plataforma_de_lancamento",
     "name": "Construir Plataforma de Lançamento",
     "description": "Constrói a estação \"Plataforma de Lançamento\".",
     "category": "estacoes",
@@ -9785,7 +10008,7 @@
     "tier": 9
   },
   {
-    "id": "coleta_347",
+    "id": "coleta_coletar_calcario",
     "name": "Coletar Calcário",
     "description": "Coleta manual de Calcário.",
     "category": "coleta",
@@ -9805,7 +10028,7 @@
     "tier": 1
   },
   {
-    "id": "quimica_348",
+    "id": "quimica_recolher_cinzas_da_fogueira",
     "name": "Recolher Cinzas da Fogueira",
     "description": "",
     "category": "quimica",
@@ -9830,7 +10053,7 @@
     "tier": 1
   },
   {
-    "id": "quimica_349",
+    "id": "quimica_extrair_lixivia",
     "name": "Extrair Lixívia",
     "description": "",
     "category": "quimica",
@@ -9859,7 +10082,7 @@
     "tier": 2
   },
   {
-    "id": "quimica_350",
+    "id": "quimica_derreter_gordura_animal",
     "name": "Derreter Gordura Animal",
     "description": "",
     "category": "quimica",
@@ -9889,7 +10112,7 @@
     "tier": 2
   },
   {
-    "id": "quimica_351",
+    "id": "quimica_saponificar_sabao",
     "name": "Saponificar Sabão",
     "description": "",
     "category": "quimica",
@@ -9918,7 +10141,7 @@
     "tier": 2
   },
   {
-    "id": "quimica_352",
+    "id": "quimica_torrar_enxofre",
     "name": "Torrar Enxofre",
     "description": "",
     "category": "quimica",
@@ -9948,7 +10171,7 @@
     "tier": 3
   },
   {
-    "id": "quimica_353",
+    "id": "quimica_sintetizar_acido_sulfurico",
     "name": "Sintetizar Ácido Sulfúrico",
     "description": "",
     "category": "quimica",
@@ -9977,7 +10200,7 @@
     "tier": 3
   },
   {
-    "id": "quimica_354",
+    "id": "quimica_calcinar_clinquer",
     "name": "Calcinar Clínquer",
     "description": "",
     "category": "quimica",
@@ -10011,7 +10234,7 @@
     "tier": 3
   },
   {
-    "id": "quimica_355",
+    "id": "quimica_moer_cimento",
     "name": "Moer Cimento",
     "description": "",
     "category": "quimica",
@@ -10036,7 +10259,7 @@
     "tier": 3
   },
   {
-    "id": "quimica_356",
+    "id": "quimica_misturar_concreto",
     "name": "Misturar Concreto",
     "description": "",
     "category": "quimica",
@@ -10050,6 +10273,10 @@
       },
       {
         "item": "sand",
+        "qty": 1
+      },
+      {
+        "item": "gravel",
         "qty": 1
       },
       {
@@ -10069,7 +10296,7 @@
     "tier": 3
   },
   {
-    "id": "construcao_357",
+    "id": "construcao_construir_parede_de_concreto",
     "name": "Construir Parede de Concreto",
     "description": "",
     "category": "construcao",
@@ -10096,7 +10323,7 @@
     "tier": 3
   },
   {
-    "id": "quimica_358",
+    "id": "quimica_vulcanizar_borracha",
     "name": "Vulcanizar Borracha",
     "description": "",
     "category": "quimica",
@@ -10130,7 +10357,7 @@
     "tier": 3
   },
   {
-    "id": "quimica_359",
+    "id": "quimica_destilar_alcatrao_de_carvao",
     "name": "Destilar Alcatrão de Carvão",
     "description": "",
     "category": "quimica",
@@ -10160,7 +10387,7 @@
     "tier": 3
   },
   {
-    "id": "quimica_360",
+    "id": "quimica_refinar_anilina",
     "name": "Refinar Anilina",
     "description": "",
     "category": "quimica",
@@ -10185,7 +10412,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_361",
+    "id": "quimica_sintetizar_corante",
     "name": "Sintetizar Corante",
     "description": "",
     "category": "quimica",
@@ -10214,7 +10441,7 @@
     "tier": 4
   },
   {
-    "id": "textil_362",
+    "id": "textil_tingir_tecido_com_corante_sintetico",
     "name": "Tingir Tecido com Corante Sintético",
     "description": "",
     "category": "textil",
@@ -10243,7 +10470,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_363",
+    "id": "quimica_ferver_colageno_de_pele",
     "name": "Ferver Colágeno de Pele",
     "description": "",
     "category": "quimica",
@@ -10277,7 +10504,7 @@
     "tier": 2
   },
   {
-    "id": "coleta_364",
+    "id": "coleta_coletar_casca_de_salgueiro",
     "name": "Coletar Casca de Salgueiro",
     "description": "Coleta manual de Casca de Salgueiro.",
     "category": "coleta",
@@ -10297,7 +10524,7 @@
     "tier": 1
   },
   {
-    "id": "quimica_365",
+    "id": "quimica_extrair_salicina",
     "name": "Extrair Salicina",
     "description": "",
     "category": "quimica",
@@ -10326,7 +10553,7 @@
     "tier": 2
   },
   {
-    "id": "quimica_366",
+    "id": "quimica_oxidar_acido_salicilico",
     "name": "Oxidar Ácido Salicílico",
     "description": "",
     "category": "quimica",
@@ -10351,7 +10578,7 @@
     "tier": 3
   },
   {
-    "id": "medicina_367",
+    "id": "medicina_sintetizar_aspirina",
     "name": "Sintetizar Aspirina",
     "description": "",
     "category": "medicina",
@@ -10380,7 +10607,7 @@
     "tier": 4
   },
   {
-    "id": "quimica_368",
+    "id": "quimica_sintetizar_nitrato_de_amonio",
     "name": "Sintetizar Nitrato de Amônio",
     "description": "",
     "category": "quimica",

@@ -13,7 +13,7 @@
     "description": "Fogo simples para cozinhar e queimar madeira.",
     "tier": 1,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_240"
+    "buildRecipe": "estacoes_construir_fogueira"
   },
   {
     "id": "workbench",
@@ -21,7 +21,7 @@
     "description": "Estação básica para talhar madeira e montar ferramentas simples.",
     "tier": 1,
     "parallelSlots": 2,
-    "buildRecipe": "estacoes_241"
+    "buildRecipe": "estacoes_construir_bancada_de_trabalho"
   },
   {
     "id": "sawmill",
@@ -29,7 +29,7 @@
     "description": "Corta troncos em tábuas de forma eficiente.",
     "tier": 2,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_242"
+    "buildRecipe": "estacoes_construir_serraria"
   },
   {
     "id": "charcoal_kiln",
@@ -37,7 +37,7 @@
     "description": "Carboniza madeira lentamente para produzir carvão vegetal.",
     "tier": 2,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_243"
+    "buildRecipe": "estacoes_construir_forno_de_carvao"
   },
   {
     "id": "stonecutter",
@@ -45,7 +45,7 @@
     "description": "Talha pedra bruta em blocos e tijolos.",
     "tier": 1,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_244"
+    "buildRecipe": "estacoes_construir_cortador_de_pedra"
   },
   {
     "id": "furnace",
@@ -53,7 +53,7 @@
     "description": "Funde minérios em metal líquido.",
     "tier": 2,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_245"
+    "buildRecipe": "estacoes_construir_forno_de_fundicao"
   },
   {
     "id": "blast_furnace",
@@ -61,7 +61,7 @@
     "description": "Forno de alta temperatura para ligas avançadas como o aço.",
     "tier": 4,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_246"
+    "buildRecipe": "estacoes_construir_alto_forno"
   },
   {
     "id": "forge",
@@ -69,7 +69,7 @@
     "description": "Trabalha metal quente em peças e ferramentas.",
     "tier": 3,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_247"
+    "buildRecipe": "estacoes_construir_forja"
   },
   {
     "id": "anvil_station",
@@ -77,7 +77,7 @@
     "description": "Martela e molda metal resfriado em componentes precisos.",
     "tier": 3,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_248"
+    "buildRecipe": "estacoes_construir_bigorna"
   },
   {
     "id": "windmill",
@@ -85,7 +85,7 @@
     "description": "Mói grãos em farinha.",
     "tier": 2,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_249"
+    "buildRecipe": "estacoes_construir_moinho_de_vento"
   },
   {
     "id": "oven",
@@ -93,7 +93,7 @@
     "description": "Assa massas e pães.",
     "tier": 2,
     "parallelSlots": 2,
-    "buildRecipe": "estacoes_250"
+    "buildRecipe": "estacoes_construir_forno_de_padaria"
   },
   {
     "id": "kitchen_counter",
@@ -101,7 +101,7 @@
     "description": "Prepara e combina ingredientes.",
     "tier": 1,
     "parallelSlots": 2,
-    "buildRecipe": "estacoes_251"
+    "buildRecipe": "estacoes_construir_bancada_de_cozinha"
   },
   {
     "id": "loom",
@@ -109,7 +109,7 @@
     "description": "Tece fibras em tecido.",
     "tier": 2,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_252"
+    "buildRecipe": "estacoes_construir_tear"
   },
   {
     "id": "tannery",
@@ -117,7 +117,7 @@
     "description": "Transforma peles em couro curtido.",
     "tier": 2,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_253"
+    "buildRecipe": "estacoes_construir_curtume"
   },
   {
     "id": "press",
@@ -125,7 +125,7 @@
     "description": "Prensa sementes, cana e uvas para extrair óleo, açúcar e suco.",
     "tier": 2,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_254"
+    "buildRecipe": "estacoes_construir_prensa"
   },
   {
     "id": "chemistry_lab",
@@ -133,7 +133,7 @@
     "description": "Reações químicas controladas para materiais avançados.",
     "tier": 4,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_255"
+    "buildRecipe": "estacoes_construir_laboratorio_quimico"
   },
   {
     "id": "refinery",
@@ -141,7 +141,7 @@
     "description": "Refina óleo cru em produtos derivados.",
     "tier": 4,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_256"
+    "buildRecipe": "estacoes_construir_refinaria"
   },
   {
     "id": "assembler",
@@ -149,7 +149,7 @@
     "description": "Monta componentes em máquinas complexas.",
     "tier": 5,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_257"
+    "buildRecipe": "estacoes_construir_montadora"
   },
   {
     "id": "factory",
@@ -157,7 +157,7 @@
     "description": "Produção industrial em larga escala, o topo da cadeia produtiva.",
     "tier": 6,
     "parallelSlots": 3,
-    "buildRecipe": "estacoes_258"
+    "buildRecipe": "estacoes_construir_fabrica"
   },
   {
     "id": "farm_plot",
@@ -165,7 +165,7 @@
     "description": "Terra preparada para plantio de culturas.",
     "tier": 1,
     "parallelSlots": 4,
-    "buildRecipe": "estacoes_259"
+    "buildRecipe": "estacoes_construir_canteiro_de_cultivo"
   },
   {
     "id": "pasture",
@@ -173,7 +173,7 @@
     "description": "Área para criação de animais.",
     "tier": 1,
     "parallelSlots": 4,
-    "buildRecipe": "estacoes_260"
+    "buildRecipe": "estacoes_construir_pasto"
   },
   {
     "id": "well",
@@ -181,7 +181,7 @@
     "description": "Fonte de água limpa.",
     "tier": 1,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_261"
+    "buildRecipe": "estacoes_construir_poco"
   },
   {
     "id": "advanced_foundry",
@@ -189,7 +189,7 @@
     "description": "Forno de altíssima temperatura para metais leves e refratários como titânio e alumínio.",
     "tier": 7,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_342"
+    "buildRecipe": "estacoes_construir_fundicao_avancada"
   },
   {
     "id": "electronics_workshop",
@@ -197,7 +197,7 @@
     "description": "Bancada limpa e precisa para montar componentes eletrônicos.",
     "tier": 7,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_343"
+    "buildRecipe": "estacoes_construir_oficina_de_eletronica"
   },
   {
     "id": "reactor",
@@ -205,7 +205,7 @@
     "description": "Instalação para enriquecer urânio e gerar energia em escala industrial.",
     "tier": 9,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_345"
+    "buildRecipe": "estacoes_construir_reator"
   },
   {
     "id": "automation_lab",
@@ -213,7 +213,7 @@
     "description": "Monta e programa braços robóticos e drones.",
     "tier": 8,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_344"
+    "buildRecipe": "estacoes_construir_laboratorio_de_automacao"
   },
   {
     "id": "launch_pad",
@@ -221,6 +221,6 @@
     "description": "Estrutura para montar e lançar foguetes e satélites — o ápice da engenharia do artesão.",
     "tier": 9,
     "parallelSlots": 1,
-    "buildRecipe": "estacoes_346"
+    "buildRecipe": "estacoes_construir_plataforma_de_lancamento"
   }
 ]
