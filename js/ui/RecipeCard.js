@@ -114,6 +114,31 @@ export function renderRecipeCard(recipe, ctx) {
     card.append(autoBtn);
   }
 
+  if (recipe.category === "coleta") {
+    const gatherers = ctx.data.items.filter(
+      (it) => it.consumable && it.consumable.effect === "auto_gather" && ctx.state.hasConsumableCharge(it.id)
+    );
+    for (const gathererItem of gatherers) {
+      const batchSize = gathererItem.consumable.batchSize || 1;
+      const timeMultiplier = gathererItem.consumable.timeMultiplier || 1;
+      const gatherBtn = document.createElement("button");
+      gatherBtn.className = "action-btn secondary";
+      gatherBtn.style.marginLeft = "0.5rem";
+      gatherBtn.textContent = `Coletar Automaticamente x${batchSize} (${gathererItem.name})`;
+      gatherBtn.title = `Usa 1 ${gathererItem.name} para agendar ${batchSize}x esta coleta sozinha, sem precisar clicar — mas cada coleta demora ${timeMultiplier}x mais que fazer à mão.`;
+      gatherBtn.addEventListener("click", () => {
+        const result = ctx.engine.useAutoGatherer(gathererItem.id, recipe.id);
+        if (!result.ok) {
+          alert("Não foi possível agendar a coleta:\n" + result.reasons.join("\n"));
+        } else {
+          alert(`${result.batchSize}x coleta de "${recipe.name}" agendada — cada uma vai demorar ${result.timeMultiplier}x mais que o normal, mas rodam sozinhas.`);
+        }
+        ctx.refreshAll();
+      });
+      card.append(gatherBtn);
+    }
+  }
+
   return card;
 }
 

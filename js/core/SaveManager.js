@@ -82,7 +82,14 @@ export function applyState(save, data, state, engine) {
     }));
 
   engine.pendingAutomationSteps = Array.isArray(save.pendingAutomationSteps)
-    ? save.pendingAutomationSteps.filter((s) => s && data.getRecipe(s.recipeId) && s.remainingCount > 0)
+    ? save.pendingAutomationSteps
+        .filter((s) => s && data.getRecipe(s.recipeId) && s.remainingCount > 0)
+        .map((s) => ({
+          recipeId: s.recipeId,
+          remainingCount: s.remainingCount,
+          exempt: s.exempt ?? true,
+          timeMultiplier: s.timeMultiplier ?? 1,
+        }))
     : [];
 }
 

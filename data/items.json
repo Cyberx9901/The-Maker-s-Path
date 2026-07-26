@@ -1938,6 +1938,27 @@
     }
   },
   {
+    "id": "simple_auto_gatherer",
+    "name": "Coletor Automático Simples",
+    "description": "Armadilha simples de madeira e pedra que faz a coleta de recursos sozinha, sem precisar de atenção — mas cada coleta demora 50x mais que fazer à mão.",
+    "category": "consumable",
+    "subcategory": "automation",
+    "weight": 2,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "consumable",
+      "automation"
+    ],
+    "tool": null,
+    "consumable": {
+      "charges": 1,
+      "effect": "auto_gather",
+      "batchSize": 20,
+      "timeMultiplier": 50
+    }
+  },
+  {
     "id": "wheat_seed",
     "name": "Semente de Trigo",
     "description": "Semente usada para plantar Trigo.",

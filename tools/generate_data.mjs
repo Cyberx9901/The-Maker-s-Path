@@ -614,6 +614,31 @@ addRecipe({
   tier: 1,
 });
 
+// item simples que agenda coletas automáticas (categoria "coleta") sem
+// precisar clicar em "Coletar" toda vez. Em troca de não exigir atenção do
+// jogador, cada coleta agendada demora 50x mais que fazer à mão.
+const simpleAutoGatherer = addItem({
+  id: "simple_auto_gatherer",
+  name: "Coletor Automático Simples",
+  description: "Armadilha simples de madeira e pedra que faz a coleta de recursos sozinha, sem precisar de atenção — mas cada coleta demora 50x mais que fazer à mão.",
+  category: "consumable",
+  subcategory: "automation",
+  weight: 2,
+  value: 25,
+  tags: ["consumable", "automation"],
+  consumable: { charges: 1, effect: "auto_gather", batchSize: 20, timeMultiplier: 50 },
+});
+addRecipe({
+  name: "Montar Coletor Automático Simples",
+  description: "Monta uma armadilha de coleta simples com tábua e pedra, sem precisar de nenhuma estação.",
+  category: "automacao",
+  station: "hand",
+  inputs: [{ item: "plank", qty: 3 }, { item: stone, qty: 2 }],
+  outputs: [{ item: simpleAutoGatherer, qty: 1 }],
+  time: 15,
+  tier: 1,
+});
+
 // ---------------------------------------------------------------------------
 // 5. AGRICULTURA — colheitas com ciclo plantar -> colher -> processar
 // ---------------------------------------------------------------------------

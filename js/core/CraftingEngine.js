@@ -129,7 +129,12 @@ export class CraftingEngine {
     return { ok: reasons.length === 0, reasons };
   }
 
-  /** `opts.exemptFromQueueCap` marca o job como isento do limite de fila (usado pelo plano do Módulo de Automação). */
+  /**
+   * `opts.exemptFromQueueCap` marca o job como isento do limite de fila (usado
+   * pelo plano do Módulo de Automação). `opts.timeMultiplier` multiplica o
+   * tempo normal da receita (usado pelo Coletor Automático, cujas coletas
+   * demoram bem mais que fazer à mão).
+   */
   startCraft(recipeId, opts = {}) {
     const { ok, reasons } = this.checkRequirements(recipeId, { ignoreQueueCap: opts.exemptFromQueueCap });
     if (!ok) return { ok: false, reasons };
@@ -143,7 +148,7 @@ export class CraftingEngine {
       id: this.generateJobId(),
       recipeId,
       station: recipe.station,
-      totalTimeMs: recipe.time * 1000,
+      totalTimeMs: recipe.time * 1000 * (opts.timeMultiplier || 1),
       elapsedMs: 0,
       status: startsNow ? "active" : "pending",
       done: false,
@@ -314,9 +319,11 @@ export class CraftingEngine {
     this.state.useConsumableCharge(itemId);
 
     for (const step of plan.steps) {
-      const existing = this.pendingAutomationSteps.find((s) => s.recipeId === step.recipeId);
+      const existing = this.pendingAutomationSteps.find(
+        (s) => s.recipeId === step.recipeId && s.exempt && s.timeMultiplier === 1
+      );
       if (existing) existing.remainingCount += step.count;
-      else this.pendingAutomationSteps.push({ recipeId: step.recipeId, remainingCount: step.count });
+      else this.pendingAutomationSteps.push({ recipeId: step.recipeId, remainingCount: step.count, exempt: true, timeMultiplier: 1 });
     }
 
     const totalPlanned = plan.steps.reduce((sum, s) => sum + s.count, 0);
@@ -332,11 +339,13 @@ export class CraftingEngine {
 
   /**
    * Tenta iniciar quantos passos do plano de automação já tiverem os
-   * recursos prontos (ignora o limite de fila). Chamado sempre que algo
-   * pode ter mudado: logo depois de montar um plano, e sempre que um job
-   * termina — assim, assim que um insumo intermediário fica pronto, o
-   * próximo passo que dependia dele é iniciado sozinho, sem o jogador
-   * precisar clicar em nada.
+   * recursos prontos. Chamado sempre que algo pode ter mudado: logo depois
+   * de montar um plano, e sempre que um job termina — assim, assim que um
+   * insumo intermediário fica pronto (ou uma vaga de fila libera), o
+   * próximo passo é iniciado sozinho, sem o jogador precisar clicar em nada.
+   * Cada passo carrega sua própria flag `exempt` (só o Módulo de Automação
+   * ignora o limite de fila) e seu próprio `timeMultiplier` (o Coletor
+   * Automático agenda coletas bem mais lentas que o normal).
    */
   _advanceAutomationPlan() {
     if (!this.pendingAutomationSteps.length) return;
@@ -345,9 +354,9 @@ export class CraftingEngine {
       progressed = false;
       for (const step of this.pendingAutomationSteps) {
         if (step.remainingCount <= 0) continue;
-        const { ok } = this.checkRequirements(step.recipeId, { ignoreQueueCap: true });
+        const { ok } = this.checkRequirements(step.recipeId, { ignoreQueueCap: step.exempt });
         if (!ok) continue;
-        const res = this.startCraft(step.recipeId, { exemptFromQueueCap: true });
+        const res = this.startCraft(step.recipeId, { exemptFromQueueCap: step.exempt, timeMultiplier: step.timeMultiplier });
         if (res.ok) {
           step.remainingCount -= 1;
           progressed = true;
@@ -355,6 +364,49 @@ export class CraftingEngine {
       }
       this.pendingAutomationSteps = this.pendingAutomationSteps.filter((s) => s.remainingCount > 0);
     }
+  }
+
+  /**
+   * Consome 1 carga de um Coletor Automático (item consumível com
+   * `consumable.effect === "auto_gather"`) para agendar `batchSize` coletas
+   * automáticas de uma receita de coleta (categoria "coleta"), sem precisar
+   * clicar em "Coletar" toda vez. Em troca de não exigir atenção do
+   * jogador, cada coleta agendada demora `timeMultiplier` vezes mais que o
+   * normal. Diferente do Módulo de Automação, os jobs daqui respeitam
+   * normalmente o limite de 6 tarefas por fila.
+   */
+  useAutoGatherer(itemId, recipeId) {
+    const item = this.data.getItem(itemId);
+    if (!item || !item.consumable || item.consumable.effect !== "auto_gather") {
+      return { ok: false, reasons: ["Este item não é um coletor automático."] };
+    }
+    if (!this.state.hasConsumableCharge(itemId)) {
+      return { ok: false, reasons: ["Sem cargas restantes desse coletor."] };
+    }
+    const recipe = this.data.getRecipe(recipeId);
+    if (!recipe) return { ok: false, reasons: ["Receita desconhecida"] };
+    if (recipe.category !== "coleta") {
+      return { ok: false, reasons: ["Este coletor só funciona com receitas de coleta."] };
+    }
+
+    const batchSize = item.consumable.batchSize || 1;
+    const timeMultiplier = item.consumable.timeMultiplier || 1;
+
+    this.state.useConsumableCharge(itemId);
+
+    const existing = this.pendingAutomationSteps.find(
+      (s) => s.recipeId === recipeId && !s.exempt && s.timeMultiplier === timeMultiplier
+    );
+    if (existing) existing.remainingCount += batchSize;
+    else this.pendingAutomationSteps.push({ recipeId, remainingCount: batchSize, exempt: false, timeMultiplier });
+
+    this.state.addLog(
+      `Usado: ${item.name} — ${batchSize}x coleta de "${recipe.name}" agendada automaticamente (cada uma ${timeMultiplier}x mais lenta que fazer à mão).`
+    );
+
+    this._advanceAutomationPlan();
+    this._emit();
+    return { ok: true, batchSize, timeMultiplier };
   }
 
   /** Promove a tarefa mais antiga da fila de uma estação para "active", se houver slot livre. */
