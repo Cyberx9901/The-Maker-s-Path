@@ -328,6 +328,9 @@ for (const f of woodenFurniture) {
   });
 }
 
+const bookshelf = addItem({ id: "bookshelf", name: "Estante de Livros", description: "Estante de madeira que guarda livros encadernados, símbolo do conhecimento acumulado do artesão.", category: "furniture", subcategory: "wood", weight: 18, value: 45, tags: ["furniture", "wood"] });
+addRecipe({ name: "Montar Estante de Livros", category: "madeira", station: "workbench", tools: ["hammer"], inputs: [{ item: genericPlank, qty: 4 }, { item: book, qty: 5 }, { item: "nail", qty: 4 }], outputs: [{ item: bookshelf, qty: 1 }], time: 18, tier: 3 });
+
 const woodWallItem = addItem({ id: "wooden_wall", name: "Parede de Madeira", description: "Painel de madeira para construção de estruturas.", category: "building_part", subcategory: "wood", weight: 10, value: 10, tags: ["building", "wood"] });
 addRecipe({ name: "Construir Parede de Madeira", category: "construcao", station: "workbench", tools: ["hammer"], inputs: [{ item: genericPlank, qty: 6 }, { item: "nail", qty: 6 }], outputs: [{ item: woodWallItem, qty: 1 }], time: 12, tier: 2 });
 const woodFloorItem = addItem({ id: "wooden_floor", name: "Piso de Madeira", description: "Painel de piso de madeira.", category: "building_part", subcategory: "wood", weight: 10, value: 10, tags: ["building", "wood"] });
@@ -1015,6 +1018,9 @@ addRecipe({ name: "Forjar Bracelete de Platina", category: "raros", station: "an
 const nickelCoin = addItem({ id: "nickel_coin", name: "Moeda de Cuproníquel", description: "Moeda cunhada em liga de cobre e níquel, resistente à corrosão — a mesma composição usada em moedas reais.", category: "material", subcategory: "coin", weight: 0.1, value: 10, tags: ["rare", "trade"] });
 addRecipe({ name: "Cunhar Moeda de Cuproníquel", category: "raros", station: "anvil_station", tools: ["hammer"], inputs: [{ item: "nickel_ingot", qty: 1 }, { item: "copper_ingot", qty: 1 }], outputs: [{ item: nickelCoin, qty: 4 }], time: 20, tier: 4 });
 
+const coinNecklace = addItem({ id: "coin_necklace", name: "Colar de Moedas", description: "Colar artesanal enfiando moedas de cuproníquel numa tira de couro.", category: "equipment", subcategory: "jewelry", weight: 0.3, value: 55, tags: ["rare", "jewelry"] });
+addRecipe({ name: "Enfiar Colar de Moedas", category: "raros", station: "workbench", inputs: [{ item: nickelCoin, qty: 4 }, { item: "leather_strap", qty: 1 }], outputs: [{ item: coinNecklace, qty: 1 }], time: 12, tier: 4 });
+
 const enchantedBlade = addItem({ id: "enchanted_blade", name: "Lâmina Encantada", description: "Espada de aço retrabalhada com ouro e uma gema, lendária entre os artesãos.", category: "equipment", subcategory: "weapon", weight: 4, value: 500, tags: ["rare", "weapon", "legendary"] });
 addRecipe({ name: "Forjar Lâmina Encantada", category: "raros", station: "anvil_station", tools: ["hammer"], inputs: [{ item: "steel_sword", qty: 1 }, { item: "gold_ingot", qty: 2 }, { item: cutGem, qty: 1 } ], outputs: [{ item: enchantedBlade, qty: 1 }], time: 60, tier: 5 });
 
@@ -1387,6 +1393,9 @@ const salicylicAcid = addItem({ id: "salicylic_acid", name: "Ácido Salicílico"
 addRecipe({ name: "Oxidar Ácido Salicílico", category: "quimica", station: "chemistry_lab", inputs: [{ item: salicin, qty: 1 }], outputs: [{ item: salicylicAcid, qty: 1 }], time: 15, tier: 3 });
 const aspirin = addItem({ id: "aspirin", name: "Aspirina", description: "Ácido salicílico acetilado com auxílio de ácido, o analgésico sintético mais usado do mundo.", category: "consumable", subcategory: "medicine", weight: 0.1, value: 20, tags: ["medicine", "chemistry"] });
 addRecipe({ name: "Sintetizar Aspirina", category: "medicina", station: "chemistry_lab", inputs: [{ item: salicylicAcid, qty: 1 }, { item: sulfuricAcid, qty: 1 }], outputs: [{ item: aspirin, qty: 3 }], time: 15, tier: 4 });
+
+const medicalKit = addItem({ id: "medical_kit", name: "Kit Médico Completo", description: "Kit de primeiros socorros combinando antisséptico, bandagens, pomada e analgésico — como um kit médico de verdade.", category: "consumable", subcategory: "medicine", weight: 1, value: 60, tags: ["medicine", "rare"] });
+addRecipe({ name: "Montar Kit Médico Completo", category: "medicina", station: "kitchen_counter", inputs: [{ item: soap, qty: 1 }, { item: bandage, qty: 2 }, { item: healingSalve, qty: 1 }, { item: aspirin, qty: 2 }], outputs: [{ item: medicalKit, qty: 1 }], time: 15, tier: 4 });
 
 const ammoniumNitrate = addItem({ id: "ammonium_nitrate", name: "Nitrato de Amônio", description: "Sal nitrogenado concentrado, usado como fertilizante de alta eficiência (inspirado no processo Haber-Bosch).", category: "material", subcategory: "chemical", weight: 1, value: 16, tags: ["chemistry", "farming"] });
 addRecipe({ name: "Sintetizar Nitrato de Amônio", category: "quimica", station: "chemistry_lab", inputs: [{ item: saltpeter, qty: 2 }, { item: sulfuricAcid, qty: 1 }], outputs: [{ item: ammoniumNitrate, qty: 2 }], time: 20, tier: 4 });

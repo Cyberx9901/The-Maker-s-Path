@@ -31,8 +31,8 @@ Qualquer servidor estático funciona (`npx serve`, `php -S`, etc).
 index.html            shell da página, monta as abas
 css/style.css         toda a interface (sem CSS framework)
 data/
-  items.json          todos os itens do jogo (349 no momento)
-  recipes.json         todas as receitas (375 no momento)
+  items.json          todos os itens do jogo (352 no momento)
+  recipes.json         todas as receitas (378 no momento)
   stations.json        todas as estações (28 no momento)
 js/
   core/
@@ -112,7 +112,7 @@ Itens que são ferramentas (categoria `tool`) têm `tool: { "maxDurability": 120
 
 ## Conteúdo atual
 
-- **349 itens**, **375 receitas**, **28 estações**
+- **352 itens**, **378 receitas**, **28 estações**
 - Cadeias completas de: madeira (5 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, **10 metais** + 2 ligas (bronze, aço) + urânio (cadeia própria de enriquecimento), agricultura (9 culturas com plantio→colheita→processamento, incluindo café/cacau/arroz), pecuária (6 animais → carne/leite/lã/couro/ovos/penas/crina/mohair), têxteis (incluindo cashmere de luxo), química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, conjuntos completos de armadura (capacete/peitoral/perneira/botas em couro/ferro/aço/titânio), máquinas com peças reais (motor elétrico, braço robótico industrial, bomba de engrenagens, motor de combustão) e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu) — e três tiers de tecnologia de ponta além disso:
   - **Tier 7 — Eletrônica**: silício → wafer → placa de circuito → microchip → processador → computador.
   - **Tier 8 — Energia e Automação**: bateria, painel solar, braço robótico, drone, mega-fábrica.
@@ -121,6 +121,7 @@ Itens que são ferramentas (categoria `tool`) têm `tool: { "maxDurability": 120
 - **Química aplicada**: cadeias reais de produtos químicos multi-etapa — sabão (cinza→lixívia + gordura→sebo, saponificação), ácido sulfúrico (enxofre→SO₂→ácido, processo de contato), cimento/concreto (calcário+argila→clínquer→cimento→concreto), borracha vulcanizada (seiva+enxofre, usada agora no retentor de eixo real), corante sintético (carvão→alcatrão→anilina→corante, usado para tingir tecido), cola animal (colágeno de pele, agora usada para colar flechas), aspirina (casca de salgueiro→salicina→ácido salicílico→aspirina) e nitrato de amônio (inspirado no processo Haber-Bosch).
 - **Consumíveis especiais**: o **Catalisador de Produção** (tier 8, 3 usos) aumenta temporariamente o limite de fila de todas as estações; o **Módulo de Automação** (tier 8, 1 uso) e o **Kit de Automação Improvisado** (tier 1, craftável só à mão nos primeiros minutos, 1 uso) programam um lote inteiro de uma receita de uma vez, resolvendo recursivamente qualquer insumo faltante a partir do que já está no inventário — o Kit resolve só até 2 níveis de dependência, o Módulo completo não tem limite. Os jobs desses planos são os únicos do jogo isentos do limite de 6 tarefas por fila. Já o **Coletor Automático Simples** (tier 1, craftável só à mão, 1 uso) agenda 20 coletas manuais (categoria "Coleta") sozinho, sem precisar clicar — mas cada coleta demora 50x mais que fazer à mão, e os jobs dele respeitam o limite normal de fila (não são isentos).
 - **Todo item do jogo foi validado programaticamente**: existe pelo menos uma receita que o produz, e todos os itens são alcançáveis partindo do zero (só com a estação "mãos") sem nenhuma dependência circular — checado por um simulador de ponto fixo (rode o snippet de validação descrito abaixo se for mexer nos dados).
+- **Nenhum material fica sem uso**: uma segunda varredura (checando todo `material`/`raw_material`/`fuel` contra todos os `inputs`/`fuel`/`tools` de todas as receitas) fechou os últimos becos sem saída — mosquete + bala de mosquete (pólvora), kit médico completo (sabão + bandagem + pomada + aspirina), estante de livros (livro), colar de moedas (moeda de cuproníquel) — restando só bens finais por natureza (jóias, troféus, o próprio kit médico) sem necessidade de consumidor adicional.
 
 ### Validando os dados depois de editar
 

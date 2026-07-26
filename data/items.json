@@ -467,6 +467,22 @@
     "consumable": null
   },
   {
+    "id": "bookshelf",
+    "name": "Estante de Livros",
+    "description": "Estante de madeira que guarda livros encadernados, símbolo do conhecimento acumulado do artesão.",
+    "category": "furniture",
+    "subcategory": "wood",
+    "weight": 18,
+    "value": 45,
+    "stackSize": 99,
+    "tags": [
+      "furniture",
+      "wood"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
     "id": "wooden_wall",
     "name": "Parede de Madeira",
     "description": "Painel de madeira para construção de estruturas.",
@@ -3970,6 +3986,22 @@
     "consumable": null
   },
   {
+    "id": "coin_necklace",
+    "name": "Colar de Moedas",
+    "description": "Colar artesanal enfiando moedas de cuproníquel numa tira de couro.",
+    "category": "equipment",
+    "subcategory": "jewelry",
+    "weight": 0.3,
+    "value": 55,
+    "stackSize": 99,
+    "tags": [
+      "rare",
+      "jewelry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
     "id": "enchanted_blade",
     "name": "Lâmina Encantada",
     "description": "Espada de aço retrabalhada com ouro e uma gema, lendária entre os artesãos.",
@@ -5591,6 +5623,22 @@
     "tags": [
       "medicine",
       "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "medical_kit",
+    "name": "Kit Médico Completo",
+    "description": "Kit de primeiros socorros combinando antisséptico, bandagens, pomada e analgésico — como um kit médico de verdade.",
+    "category": "consumable",
+    "subcategory": "medicine",
+    "weight": 1,
+    "value": 60,
+    "stackSize": 99,
+    "tags": [
+      "medicine",
+      "rare"
     ],
     "tool": null,
     "consumable": null

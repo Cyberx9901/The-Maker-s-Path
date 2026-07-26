@@ -961,6 +961,41 @@
     "tier": 2
   },
   {
+    "id": "madeira_montar_estante_de_livros",
+    "name": "Montar Estante de Livros",
+    "description": "",
+    "category": "madeira",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "plank",
+        "qty": 4
+      },
+      {
+        "item": "book",
+        "qty": 5
+      },
+      {
+        "item": "nail",
+        "qty": 4
+      }
+    ],
+    "outputs": [
+      {
+        "item": "bookshelf",
+        "qty": 1
+      }
+    ],
+    "time": 90,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
     "id": "construcao_construir_parede_de_madeira",
     "name": "Construir Parede de Madeira",
     "description": "",
@@ -7335,6 +7370,35 @@
     "tier": 4
   },
   {
+    "id": "raros_enfiar_colar_de_moedas",
+    "name": "Enfiar Colar de Moedas",
+    "description": "",
+    "category": "raros",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "nickel_coin",
+        "qty": 4
+      },
+      {
+        "item": "leather_strap",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "coin_necklace",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
     "id": "raros_forjar_lamina_encantada",
     "name": "Forjar Lâmina Encantada",
     "description": "",
@@ -10599,6 +10663,43 @@
       {
         "item": "aspirin",
         "qty": 3
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "medicina_montar_kit_medico_completo",
+    "name": "Montar Kit Médico Completo",
+    "description": "",
+    "category": "medicina",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "soap",
+        "qty": 1
+      },
+      {
+        "item": "bandage",
+        "qty": 2
+      },
+      {
+        "item": "healing_salve",
+        "qty": 1
+      },
+      {
+        "item": "aspirin",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "medical_kit",
+        "qty": 1
       }
     ],
     "time": 75,
