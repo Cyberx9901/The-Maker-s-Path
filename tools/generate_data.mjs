@@ -797,6 +797,59 @@ const leatherArmor = addItem({ id: "leather_armor", name: "Armadura de Couro", d
 addRecipe({ name: "Costurar Armadura de Couro", category: "couro", station: "workbench", inputs: [{ item: leather, qty: 6 }, { item: leatherStrap, qty: 4 }], outputs: [{ item: leatherArmor, qty: 1 }], time: 30, tier: 3 });
 
 // ---------------------------------------------------------------------------
+// 6.5 SELEÇÃO ARTIFICIAL DE RAÇAS — cria uma raça especializada a partir do
+// animal genérico (seleção de gerações com traço desejado), espelhando pares
+// reais de seleção artificial: leiteira x corte, lã x carne, poedeira x
+// corte, leiteira x fibra, magra x gordurosa. A raça especializada substitui
+// o animal genérico numa versão melhorada da coleta correspondente.
+// ---------------------------------------------------------------------------
+const cowDairyBreed = addItem({ id: "cow_dairy_breed", name: "Vaca Holstein", description: "Raça bovina selecionada há gerações para altíssima produção de leite.", category: "raw_material", subcategory: "animal", weight: 32, value: 25, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Vaca Leiteira (Holstein)", category: "pecuaria", station: "pasture", inputs: [{ item: "cow_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 2 }], outputs: [{ item: cowDairyBreed, qty: 1 }], time: 40, tier: 2 });
+addRecipe({ name: "Ordenhar Vaca Holstein", category: "pecuaria", station: "pasture", inputs: [{ item: cowDairyBreed, qty: 1 }], outputs: [{ item: milk, qty: 8 }, { item: cowDairyBreed, qty: 1 }], time: 5, tier: 2 });
+
+const cowBeefBreed = addItem({ id: "cow_beef_breed", name: "Vaca Angus", description: "Raça bovina selecionada para marmoreio de gordura e qualidade de carne.", category: "raw_material", subcategory: "animal", weight: 35, value: 25, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Vaca de Corte (Angus)", category: "pecuaria", station: "pasture", inputs: [{ item: "cow_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 2 }], outputs: [{ item: cowBeefBreed, qty: 1 }], time: 40, tier: 2 });
+const premiumBeef = addItem({ id: "premium_beef", name: "Carne Marmorizada", description: "Corte nobre de carne bovina, com veios de gordura que a deixam mais macia e saborosa.", category: "raw_material", subcategory: "meat", weight: 1, value: 12, tags: ["food", "raw"] });
+addRecipe({ name: "Abater Vaca Angus", category: "pecuaria", station: "pasture", inputs: [{ item: cowBeefBreed, qty: 1 }], outputs: [{ item: premiumBeef, qty: 3 }, { item: hide, qty: 1 }], time: 10, tier: 2 });
+const premiumBeefCooked = addItem({ id: "premium_beef_cooked", name: "Carne Marmorizada Grelhada", description: "Corte nobre grelhado no ponto, muito mais nutritivo que a carne comum.", category: "food", subcategory: "cooked", weight: 1, value: 26, tags: ["food", "cooked"] });
+addRecipe({ name: "Grelhar Carne Marmorizada", category: "alimentos", station: "campfire", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: premiumBeef, qty: 1 }], outputs: [{ item: premiumBeefCooked, qty: 1 }], time: 8, tier: 2 });
+
+const sheepWoolBreed = addItem({ id: "sheep_wool_breed", name: "Ovelha Merino", description: "Raça ovina selecionada para produzir lã fina e densa.", category: "raw_material", subcategory: "animal", weight: 28, value: 22, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Ovelha Merino", category: "pecuaria", station: "pasture", inputs: [{ item: "sheep_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 2 }], outputs: [{ item: sheepWoolBreed, qty: 1 }], time: 40, tier: 2 });
+const fineWool = addItem({ id: "fine_wool", name: "Lã Fina de Merino", description: "Lã excepcionalmente fina e macia, muito valorizada na tecelagem.", category: "raw_material", subcategory: "fiber", weight: 0.5, value: 12, tags: ["fiber", "raw", "luxury"] });
+addRecipe({ name: "Tosquiar Ovelha Merino", category: "pecuaria", station: "pasture", inputs: [{ item: sheepWoolBreed, qty: 1 }], outputs: [{ item: fineWool, qty: 4 }, { item: sheepWoolBreed, qty: 1 }], time: 6, tier: 2 });
+addRecipe({ name: "Fiar Lã Fina", category: "textil", station: "workbench", inputs: [{ item: fineWool, qty: 2 }], outputs: [{ item: "thread", qty: 5 }], time: 6, tier: 2 });
+
+const sheepMeatBreed = addItem({ id: "sheep_meat_breed", name: "Ovelha Suffolk", description: "Raça ovina selecionada para crescimento rápido e produção de carne.", category: "raw_material", subcategory: "animal", weight: 30, value: 22, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Ovelha Suffolk", category: "pecuaria", station: "pasture", inputs: [{ item: "sheep_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 2 }], outputs: [{ item: sheepMeatBreed, qty: 1 }], time: 40, tier: 2 });
+addRecipe({ name: "Abater Ovelha Suffolk", category: "pecuaria", station: "pasture", inputs: [{ item: sheepMeatBreed, qty: 1 }], outputs: [{ item: rawMeat, qty: 3 }, { item: hide, qty: 1 }], time: 10, tier: 2 });
+
+const chickenLayerBreed = addItem({ id: "chicken_layer_breed", name: "Galinha Leghorn", description: "Raça de galinha selecionada para altíssima postura de ovos.", category: "raw_material", subcategory: "animal", weight: 3, value: 18, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Galinha Poedeira (Leghorn)", category: "pecuaria", station: "pasture", inputs: [{ item: "chicken_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 1 }], outputs: [{ item: chickenLayerBreed, qty: 1 }], time: 35, tier: 2 });
+addRecipe({ name: "Coletar Ovos de Galinha Leghorn", category: "pecuaria", station: "pasture", inputs: [{ item: chickenLayerBreed, qty: 1 }], outputs: [{ item: egg, qty: 6 }, { item: chickenLayerBreed, qty: 1 }], time: 4, tier: 2 });
+
+const chickenBroilerBreed = addItem({ id: "chicken_broiler_breed", name: "Galinha Cornish Cross", description: "Raça de galinha selecionada para ganho de peso rápido e peito volumoso.", category: "raw_material", subcategory: "animal", weight: 4, value: 18, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Galinha de Corte (Cornish Cross)", category: "pecuaria", station: "pasture", inputs: [{ item: "chicken_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 1 }], outputs: [{ item: chickenBroilerBreed, qty: 1 }], time: 35, tier: 2 });
+addRecipe({ name: "Abater Galinha Cornish Cross", category: "pecuaria", station: "pasture", inputs: [{ item: chickenBroilerBreed, qty: 1 }], outputs: [{ item: rawMeat, qty: 2 }], time: 6, tier: 2 });
+
+const goatDairyBreed = addItem({ id: "goat_dairy_breed", name: "Cabra Saanen", description: "Raça caprina selecionada para alta produção de leite.", category: "raw_material", subcategory: "animal", weight: 25, value: 20, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Cabra Leiteira (Saanen)", category: "pecuaria", station: "pasture", inputs: [{ item: "goat_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 2 }], outputs: [{ item: goatDairyBreed, qty: 1 }], time: 40, tier: 2 });
+addRecipe({ name: "Ordenhar Cabra Saanen", category: "pecuaria", station: "pasture", inputs: [{ item: goatDairyBreed, qty: 1 }], outputs: [{ item: goatMilk, qty: 6 }, { item: goatDairyBreed, qty: 1 }], time: 5, tier: 2 });
+
+const goatFiberBreed = addItem({ id: "goat_fiber_breed", name: "Cabra Angorá", description: "Raça caprina selecionada para produção abundante de mohair.", category: "raw_material", subcategory: "animal", weight: 24, value: 20, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Cabra de Fibra (Angorá)", category: "pecuaria", station: "pasture", inputs: [{ item: "goat_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 2 }], outputs: [{ item: goatFiberBreed, qty: 1 }], time: 40, tier: 2 });
+addRecipe({ name: "Tosquiar Cabra Angorá", category: "pecuaria", station: "pasture", inputs: [{ item: goatFiberBreed, qty: 1 }], outputs: [{ item: mohair, qty: 4 }, { item: goatFiberBreed, qty: 1 }], time: 6, tier: 2 });
+
+const pigLeanBreed = addItem({ id: "pig_lean_breed", name: "Porco Yorkshire", description: "Raça suína selecionada para carne magra e crescimento rápido.", category: "raw_material", subcategory: "animal", weight: 28, value: 20, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Porco Magro (Yorkshire)", category: "pecuaria", station: "pasture", inputs: [{ item: "pig_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 1 }], outputs: [{ item: pigLeanBreed, qty: 1 }], time: 35, tier: 2 });
+addRecipe({ name: "Abater Porco Yorkshire", category: "pecuaria", station: "pasture", inputs: [{ item: pigLeanBreed, qty: 1 }], outputs: [{ item: rawMeat, qty: 6 }, { item: hide, qty: 1 }], time: 10, tier: 2 });
+
+const pigFatBreed = addItem({ id: "pig_fat_breed", name: "Porco Mangalitsa", description: "Raça suína selecionada há séculos para acúmulo de gordura de alta qualidade.", category: "raw_material", subcategory: "animal", weight: 30, value: 20, tags: ["animal", "raw"] });
+addRecipe({ name: "Selecionar Porco Gorduroso (Mangalitsa)", category: "pecuaria", station: "pasture", inputs: [{ item: "pig_raised", qty: 1 }, { item: vegetable, qty: 2 }, { item: water, qty: 1 }], outputs: [{ item: pigFatBreed, qty: 1 }], time: 35, tier: 2 });
+const rawFat = addItem({ id: "raw_fat", name: "Gordura Animal", description: "Gordura crua de porco, precisa ser derretida antes de usar.", category: "raw_material", subcategory: "fat", weight: 1, value: 5, tags: ["raw"] });
+addRecipe({ name: "Abater Porco Mangalitsa", category: "pecuaria", station: "pasture", inputs: [{ item: pigFatBreed, qty: 1 }], outputs: [{ item: rawFat, qty: 3 }, { item: hide, qty: 1 }], time: 10, tier: 2 });
+
+// ---------------------------------------------------------------------------
 // 7. TÊXTEIS — algodão/linho/lã -> fibra -> fio -> tecido -> roupas
 // ---------------------------------------------------------------------------
 const thread = addItem({ id: "thread", name: "Fio de Tecido", description: "Fibras torcidas em fio contínuo, pronto para tecer.", category: "material", subcategory: "textile", weight: 0.2, value: 4, tags: ["textile"] });
@@ -958,7 +1011,7 @@ addRecipe({ name: "Montar Lanterna a Óleo", category: "iluminacao", station: "w
 const bowWood = addItem({ id: "wooden_bow", name: "Arco de Madeira", description: "Arco simples talhado em madeira flexível com corda de fibra.", category: "equipment", subcategory: "weapon", weight: 2, value: 40, tags: ["weapon"] });
 addRecipe({ name: "Talhar Arco de Madeira", category: "armas", station: "workbench", tools: ["stone_hammer"], inputs: [{ item: genericPlank, qty: 3 }, { item: thread, qty: 2 } ], outputs: [{ item: bowWood, qty: 1 }], time: 20, tier: 2 });
 const arrow = addItem({ id: "arrow", name: "Flecha", description: "Flecha com ponta de pedra ou metal e penas para estabilizar o voo.", category: "equipment", subcategory: "ammo", weight: 0.1, value: 2, tags: ["weapon", "ammo"] });
-addRecipe({ name: "Fabricar Flechas", category: "armas", station: "workbench", inputs: [{ item: genericPlank, qty: 1 }, { item: flint, qty: 1 }, { item: feather, qty: 1 } ], outputs: [{ item: arrow, qty: 5 }], time: 6, tier: 2 });
+addRecipe({ name: "Fabricar Flechas", category: "armas", station: "workbench", inputs: [{ item: genericPlank, qty: 1 }, { item: flint, qty: 1 }, { item: feather, qty: 1 }, { item: "animal_glue", qty: 1 } ], outputs: [{ item: arrow, qty: 5 }], time: 6, tier: 2 });
 
 const fishingRod = addItem({ id: "fishing_rod", name: "Vara de Pesca", description: "Vara flexível com linha e anzol, melhora a coleta de peixes.", category: "tool", subcategory: "hand_tool", weight: 1, value: 20, tags: ["tool"], tool: { maxDurability: 80, tier: 1 } });
 addRecipe({ name: "Montar Vara de Pesca", category: "ferramentas", station: "workbench", inputs: [{ item: genericPlank, qty: 2 }, { item: thread, qty: 2 }, { item: nail, qty: 1 }], outputs: [{ item: fishingRod, qty: 1 }], time: 10, tier: 2 });
@@ -1041,7 +1094,7 @@ const metalShaft = addItem({ id: "metal_shaft", name: "Eixo Metálico", descript
 addRecipe({ name: "Tornear Eixo Metálico", category: "mecanica", station: "anvil_station", tools: ["hammer"], inputs: [{ item: steelIngot, qty: 1 }], outputs: [{ item: metalShaft, qty: 2 }], time: 14, tier: 6 });
 
 const shaftSeal = addItem({ id: "shaft_seal", name: "Retentor de Eixo", description: "Vedação flexível que impede vazamento de óleo onde o eixo gira.", category: "component", subcategory: "metal", weight: 0.1, value: 8, tags: ["component"] });
-addRecipe({ name: "Cortar Retentor de Eixo", category: "mecanica", station: "workbench", inputs: [{ item: leather, qty: 1 }, { item: lubricant, qty: 1 }], outputs: [{ item: shaftSeal, qty: 3 }], time: 8, tier: 6 });
+addRecipe({ name: "Cortar Retentor de Eixo", category: "mecanica", station: "workbench", inputs: [{ item: "vulcanized_rubber", qty: 1 }, { item: lubricant, qty: 1 }], outputs: [{ item: shaftSeal, qty: 3 }], time: 8, tier: 6 });
 
 const statorCoil = addItem({ id: "stator_coil", name: "Bobina do Estator", description: "Fio de cobre enrolado sobre um núcleo fixo, gera o campo magnético do motor.", category: "component", subcategory: "electronics", weight: 1, value: 30, tags: ["electronics", "component"] });
 addRecipe({ name: "Enrolar Bobina do Estator", category: "mecanica", station: "electronics_workshop", inputs: [{ item: wire, qty: 6 }, { item: "iron_ingot", qty: 1 }], outputs: [{ item: statorCoil, qty: 1 }], time: 16, tier: 6 });
@@ -1232,6 +1285,69 @@ const advancedStationBuilds = [
   { stationId: "launch_pad", name: "Plataforma de Lançamento", inputs: [{ item: steelIngot, qty: 30 }, { item: titaniumPlate, qty: 15 }, { item: computer, qty: 3 }, { item: roboticArm, qty: 2 }], time: 200, tier: 9, buildStation: "automation_lab" },
 ];
 for (const sb of advancedStationBuilds) registerStationBuild(sb);
+
+// ---------------------------------------------------------------------------
+// 17. QUÍMICA APLICADA — cadeias reais de produtos químicos (sabão, ácido
+// sulfúrico, cimento/concreto, borracha vulcanizada, corante sintético, cola
+// animal e aspirina), reaproveitando matérias-primas já existentes no jogo.
+// ---------------------------------------------------------------------------
+const limestone = addItem({ id: "limestone", name: "Calcário", description: "Rocha sedimentar rica em carbonato de cálcio, base do cimento.", category: "raw_material", subcategory: "stone", weight: 4, value: 2, tags: ["raw", "chemistry"] });
+addGather({ item: limestone, name: "Calcário", time: 15 });
+
+const woodAsh = addItem({ id: "wood_ash", name: "Cinza de Madeira", description: "Resíduo alcalino deixado pela queima de madeira, usado para extrair lixívia.", category: "raw_material", subcategory: "chemical", weight: 0.5, value: 1, tags: ["raw", "chemistry"] });
+addRecipe({ name: "Recolher Cinzas da Fogueira", category: "quimica", station: "campfire", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [], outputs: [{ item: woodAsh, qty: 2 }], time: 10, tier: 1 });
+
+const lye = addItem({ id: "lye", name: "Lixívia", description: "Solução alcalina extraída da lavagem de cinzas, essencial na fabricação de sabão.", category: "material", subcategory: "chemical", weight: 1, value: 5, tags: ["chemistry"] });
+addRecipe({ name: "Extrair Lixívia", category: "quimica", station: "chemistry_lab", inputs: [{ item: woodAsh, qty: 3 }, { item: water, qty: 1 }], outputs: [{ item: lye, qty: 1 }], time: 12, tier: 2 });
+
+const tallow = addItem({ id: "tallow", name: "Sebo", description: "Gordura animal derretida e purificada, matéria-prima de sabão e velas.", category: "material", subcategory: "chemical", weight: 1, value: 6, tags: ["chemistry"] });
+addRecipe({ name: "Derreter Gordura Animal", category: "quimica", station: "campfire", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: "raw_fat", qty: 2 }], outputs: [{ item: tallow, qty: 1 }], time: 10, tier: 2 });
+
+const soap = addItem({ id: "soap", name: "Sabão", description: "Sabão obtido pela saponificação de sebo com lixívia.", category: "consumable", subcategory: "hygiene", weight: 0.3, value: 10, tags: ["chemistry"] });
+addRecipe({ name: "Saponificar Sabão", category: "quimica", station: "kitchen_counter", inputs: [{ item: lye, qty: 1 }, { item: tallow, qty: 1 }], outputs: [{ item: soap, qty: 2 }], time: 12, tier: 2 });
+
+const sulfurDioxide = addItem({ id: "sulfur_dioxide", name: "Dióxido de Enxofre", description: "Gás obtido pela torrefação do enxofre, intermediário na produção de ácido sulfúrico.", category: "material", subcategory: "chemical", weight: 0.5, value: 4, tags: ["chemistry"] });
+addRecipe({ name: "Torrar Enxofre", category: "quimica", station: "chemistry_lab", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: sulfur, qty: 2 }], outputs: [{ item: sulfurDioxide, qty: 2 }], time: 15, tier: 3 });
+
+const sulfuricAcid = addItem({ id: "sulfuric_acid", name: "Ácido Sulfúrico", description: "Ácido industrial forte, obtido pelo processo de contato — base de fertilizantes, baterias e outras sínteses.", category: "material", subcategory: "chemical", weight: 1, value: 15, tags: ["chemistry"] });
+addRecipe({ name: "Sintetizar Ácido Sulfúrico", category: "quimica", station: "chemistry_lab", inputs: [{ item: sulfurDioxide, qty: 2 }, { item: water, qty: 1 }], outputs: [{ item: sulfuricAcid, qty: 1 }], time: 18, tier: 3 });
+
+const clinker = addItem({ id: "clinker", name: "Clínquer", description: "Calcário e argila calcinados em altíssima temperatura, base do cimento.", category: "material", subcategory: "chemical", weight: 3, value: 8, tags: ["chemistry", "building"] });
+addRecipe({ name: "Calcinar Clínquer", category: "quimica", station: "furnace", fuel: [{ item: coal, qty: 1 }], inputs: [{ item: limestone, qty: 3 }, { item: clay, qty: 2 }], outputs: [{ item: clinker, qty: 1 }], time: 30, tier: 3 });
+
+const cement = addItem({ id: "cement", name: "Cimento", description: "Clínquer moído até virar pó fino, o ligante da construção civil moderna.", category: "material", subcategory: "chemical", weight: 2, value: 10, tags: ["chemistry", "building"] });
+addRecipe({ name: "Moer Cimento", category: "quimica", station: "stonecutter", inputs: [{ item: clinker, qty: 1 }], outputs: [{ item: cement, qty: 2 }], time: 15, tier: 3 });
+
+const concrete = addItem({ id: "concrete", name: "Concreto", description: "Mistura de cimento, areia e água — material de construção resistente e barato.", category: "material", subcategory: "chemical", weight: 4, value: 14, tags: ["chemistry", "building"] });
+addRecipe({ name: "Misturar Concreto", category: "quimica", station: "workbench", inputs: [{ item: cement, qty: 1 }, { item: sand, qty: 1 }, { item: water, qty: 1 }], outputs: [{ item: concrete, qty: 2 }], time: 10, tier: 3 });
+const concreteWall = addItem({ id: "concrete_wall", name: "Parede de Concreto", description: "Parede moderna de concreto armado, mais resistente que pedra ou tijolo.", category: "building_part", subcategory: "chemical", weight: 32, value: 30, tags: ["building"] });
+addRecipe({ name: "Construir Parede de Concreto", category: "construcao", station: "workbench", tools: ["hammer"], inputs: [{ item: concrete, qty: 6 }], outputs: [{ item: concreteWall, qty: 1 }], time: 18, tier: 3 });
+
+const vulcanizedRubber = addItem({ id: "vulcanized_rubber", name: "Borracha Vulcanizada", description: "Látex curado com enxofre sob calor, elástico e resistente — usado em vedações e mangueiras.", category: "material", subcategory: "chemical", weight: 0.5, value: 12, tags: ["chemistry", "component"] });
+addRecipe({ name: "Vulcanizar Borracha", category: "quimica", station: "chemistry_lab", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: treeSap, qty: 2 }, { item: sulfur, qty: 1 }], outputs: [{ item: vulcanizedRubber, qty: 2 }], time: 15, tier: 3 });
+
+const coalTar = addItem({ id: "coal_tar", name: "Alcatrão de Carvão", description: "Líquido escuro e viscoso destilado do carvão mineral, base de corantes sintéticos.", category: "material", subcategory: "chemical", weight: 1, value: 8, tags: ["chemistry"] });
+addRecipe({ name: "Destilar Alcatrão de Carvão", category: "quimica", station: "chemistry_lab", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: coal, qty: 2 }], outputs: [{ item: coalTar, qty: 1 }], time: 20, tier: 3 });
+const aniline = addItem({ id: "aniline", name: "Anilina", description: "Composto orgânico refinado do alcatrão de carvão, precursor de corantes sintéticos.", category: "material", subcategory: "chemical", weight: 0.5, value: 14, tags: ["chemistry"] });
+addRecipe({ name: "Refinar Anilina", category: "quimica", station: "chemistry_lab", inputs: [{ item: coalTar, qty: 1 }], outputs: [{ item: aniline, qty: 1 }], time: 15, tier: 4 });
+const syntheticDye = addItem({ id: "synthetic_dye", name: "Corante Sintético", description: "Corante vívido e estável, produzido a partir de anilina — muito mais consistente que pigmentos naturais.", category: "material", subcategory: "chemical", weight: 0.3, value: 18, tags: ["chemistry"] });
+addRecipe({ name: "Sintetizar Corante", category: "quimica", station: "chemistry_lab", inputs: [{ item: aniline, qty: 1 }, { item: sulfuricAcid, qty: 1 }], outputs: [{ item: syntheticDye, qty: 2 }], time: 15, tier: 4 });
+addRecipe({ name: "Tingir Tecido com Corante Sintético", category: "textil", station: "loom", inputs: [{ item: cloth, qty: 1 }, { item: syntheticDye, qty: 1 }], outputs: [{ item: dyedCloth, qty: 1 }], time: 8, tier: 4 });
+
+const animalGlue = addItem({ id: "animal_glue", name: "Cola Animal", description: "Cola obtida fervendo colágeno de pele em água — usada para colar penas e fixar peças.", category: "material", subcategory: "chemical", weight: 0.3, value: 6, tags: ["chemistry"] });
+addRecipe({ name: "Ferver Colágeno de Pele", category: "quimica", station: "campfire", fuel: [{ item: charcoalGeneric, qty: 1 }], inputs: [{ item: hide, qty: 2 }, { item: water, qty: 1 }], outputs: [{ item: animalGlue, qty: 2 }], time: 20, tier: 2 });
+
+const willowBark = addItem({ id: "willow_bark", name: "Casca de Salgueiro", description: "Casca rica em salicina, usada tradicionalmente para dor e febre.", category: "raw_material", subcategory: "herb", weight: 0.3, value: 3, tags: ["raw", "chemistry"] });
+addGather({ item: willowBark, name: "Casca de Salgueiro", time: 12 });
+const salicin = addItem({ id: "salicin", name: "Salicina", description: "Composto extraído da casca de salgueiro em água quente, precursor do ácido salicílico.", category: "material", subcategory: "chemical", weight: 0.2, value: 6, tags: ["chemistry"] });
+addRecipe({ name: "Extrair Salicina", category: "quimica", station: "kitchen_counter", inputs: [{ item: willowBark, qty: 3 }, { item: water, qty: 1 }], outputs: [{ item: salicin, qty: 1 }], time: 15, tier: 2 });
+const salicylicAcid = addItem({ id: "salicylic_acid", name: "Ácido Salicílico", description: "Salicina oxidada em laboratório, princípio ativo anti-inflamatório.", category: "material", subcategory: "chemical", weight: 0.2, value: 10, tags: ["chemistry"] });
+addRecipe({ name: "Oxidar Ácido Salicílico", category: "quimica", station: "chemistry_lab", inputs: [{ item: salicin, qty: 1 }], outputs: [{ item: salicylicAcid, qty: 1 }], time: 15, tier: 3 });
+const aspirin = addItem({ id: "aspirin", name: "Aspirina", description: "Ácido salicílico acetilado com auxílio de ácido, o analgésico sintético mais usado do mundo.", category: "consumable", subcategory: "medicine", weight: 0.1, value: 20, tags: ["medicine", "chemistry"] });
+addRecipe({ name: "Sintetizar Aspirina", category: "medicina", station: "chemistry_lab", inputs: [{ item: salicylicAcid, qty: 1 }, { item: sulfuricAcid, qty: 1 }], outputs: [{ item: aspirin, qty: 3 }], time: 15, tier: 4 });
+
+const ammoniumNitrate = addItem({ id: "ammonium_nitrate", name: "Nitrato de Amônio", description: "Sal nitrogenado concentrado, usado como fertilizante de alta eficiência (inspirado no processo Haber-Bosch).", category: "material", subcategory: "chemical", weight: 1, value: 16, tags: ["chemistry", "farming"] });
+addRecipe({ name: "Sintetizar Nitrato de Amônio", category: "quimica", station: "chemistry_lab", inputs: [{ item: saltpeter, qty: 2 }, { item: sulfuricAcid, qty: 1 }], outputs: [{ item: ammoniumNitrate, qty: 2 }], time: 20, tier: 4 });
 
 // ---------------------------------------------------------------------------
 // EXPORTAÇÃO

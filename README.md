@@ -31,8 +31,8 @@ Qualquer servidor estático funciona (`npx serve`, `php -S`, etc).
 index.html            shell da página, monta as abas
 css/style.css         toda a interface (sem CSS framework)
 data/
-  items.json          todos os itens do jogo (306 no momento)
-  recipes.json         todas as receitas (323 no momento)
+  items.json          todos os itens do jogo (342 no momento)
+  recipes.json         todas as receitas (368 no momento)
   stations.json        todas as estações (28 no momento)
 js/
   core/
@@ -112,11 +112,13 @@ Itens que são ferramentas (categoria `tool`) têm `tool: { "maxDurability": 120
 
 ## Conteúdo atual
 
-- **307 itens**, **324 receitas**, **28 estações**
+- **342 itens**, **368 receitas**, **28 estações**
 - Cadeias completas de: madeira (5 tipos → tábua/lenha/carvão/papel/resina/alcatrão/móveis/construções), pedra/argila/vidro/minerais, **10 metais** + 2 ligas (bronze, aço) + urânio (cadeia própria de enriquecimento), agricultura (9 culturas com plantio→colheita→processamento, incluindo café/cacau/arroz), pecuária (6 animais → carne/leite/lã/couro/ovos/penas/crina/mohair), têxteis (incluindo cashmere de luxo), química/combustíveis fósseis, ferramentas em progressão pedra→ferro→aço, conjuntos completos de armadura (capacete/peitoral/perneira/botas em couro/ferro/aço/titânio), máquinas com peças reais (motor elétrico, braço robótico industrial, bomba de engrenagens, motor de combustão) e uma "fábrica" de fim de jogo, itens raros (gemas, joias, relíquia ancestral, troféu) — e três tiers de tecnologia de ponta além disso:
   - **Tier 7 — Eletrônica**: silício → wafer → placa de circuito → microchip → processador → computador.
   - **Tier 8 — Energia e Automação**: bateria, painel solar, braço robótico, drone, mega-fábrica.
   - **Tier 9-10 — Aeroespacial**: combustível de foguete, motor de foguete, satélite, estação espacial, e o troféu final **"Legado do Artesão"**.
+- **Seleção artificial de raças**: cada um dos 6 animais genéricos pode ser selecionado geneticamente em duas raças reais especializadas — vaca leiteira Holstein vs. vaca de corte Angus (carne marmorizada), ovelha Merino (lã fina) vs. Suffolk (carne), galinha Leghorn (postura) vs. Cornish Cross (corte), cabra Saanen (leite) vs. Angorá (mohair) e porco Yorkshire (magro) vs. Mangalitsa (gordura, usada na cadeia de sabão) — cada raça produz mais (ou algo diferente) do recurso correspondente que o animal genérico.
+- **Química aplicada**: cadeias reais de produtos químicos multi-etapa — sabão (cinza→lixívia + gordura→sebo, saponificação), ácido sulfúrico (enxofre→SO₂→ácido, processo de contato), cimento/concreto (calcário+argila→clínquer→cimento→concreto), borracha vulcanizada (seiva+enxofre, usada agora no retentor de eixo real), corante sintético (carvão→alcatrão→anilina→corante, usado para tingir tecido), cola animal (colágeno de pele, agora usada para colar flechas), aspirina (casca de salgueiro→salicina→ácido salicílico→aspirina) e nitrato de amônio (inspirado no processo Haber-Bosch).
 - **Consumíveis especiais**: o **Catalisador de Produção** (tier 8, 3 usos) aumenta temporariamente o limite de fila de todas as estações; o **Módulo de Automação** (tier 8, 1 uso) e o **Kit de Automação Improvisado** (tier 1, craftável só à mão nos primeiros minutos, 1 uso) programam um lote inteiro de uma receita de uma vez, resolvendo recursivamente qualquer insumo faltante a partir do que já está no inventário — o Kit resolve só até 2 níveis de dependência, o Módulo completo não tem limite. Os jobs desses planos são os únicos do jogo isentos do limite de 6 tarefas por fila. Já o **Coletor Automático Simples** (tier 1, craftável só à mão, 1 uso) agenda 20 coletas manuais (categoria "Coleta") sozinho, sem precisar clicar — mas cada coleta demora 50x mais que fazer à mão, e os jobs dele respeitam o limite normal de fila (não são isentos).
 - **Todo item do jogo foi validado programaticamente**: existe pelo menos uma receita que o produz, e todos os itens são alcançáveis partindo do zero (só com a estação "mãos") sem nenhuma dependência circular — checado por um simulador de ponto fixo (rode o snippet de validação descrito abaixo se for mexer nos dados).
 
@@ -161,7 +163,7 @@ Esse desenho é o que torna o projeto **escalável para expansão infinita**: ad
 
 ## Save, fila de produção e tempo offline
 
-- **Autosave** no `localStorage` a cada mudança e a cada 5s (mais ao fechar a aba). Aba **Salvar**: baixar o save (.json), copiar como base64, colar+carregar de volta.
+- **Autosave** no `localStorage` a cada mudança e a cada 5s (mais ao fechar a aba). Aba **Salvar**: baixar o save (.json), copiar como base64, colar+carregar de volta, e ver quantos bytes/KB o save atual está ocupando no navegador (`SaveManager.getSavedSizeBytes()`).
 - Cada estação processa **1 tarefa por vez** (sempre sequencial), com fila de até **6 tarefas** (1 ativa + 5 esperando) por estação.
 - Ao recarregar, o jogo credita produção com base no tempo real que passou desde o último save, processando só o que já estava na fila (não inventa produção além disso), e mostra um resumo em modal do que foi concluído automaticamente.
 

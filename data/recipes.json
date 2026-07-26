@@ -5358,7 +5358,678 @@
     "tier": 3
   },
   {
-    "id": "textil_202",
+    "id": "pecuaria_202",
+    "name": "Selecionar Vaca Leiteira (Holstein)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cow_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cow_dairy_breed",
+        "qty": 1
+      }
+    ],
+    "time": 200,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_203",
+    "name": "Ordenhar Vaca Holstein",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cow_dairy_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "milk",
+        "qty": 8
+      },
+      {
+        "item": "cow_dairy_breed",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_204",
+    "name": "Selecionar Vaca de Corte (Angus)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cow_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cow_beef_breed",
+        "qty": 1
+      }
+    ],
+    "time": 200,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_205",
+    "name": "Abater Vaca Angus",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cow_beef_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "premium_beef",
+        "qty": 3
+      },
+      {
+        "item": "hide",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "alimentos_206",
+    "name": "Grelhar Carne Marmorizada",
+    "description": "",
+    "category": "alimentos",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "premium_beef",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "premium_beef_cooked",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_207",
+    "name": "Selecionar Ovelha Merino",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sheep_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sheep_wool_breed",
+        "qty": 1
+      }
+    ],
+    "time": 200,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_208",
+    "name": "Tosquiar Ovelha Merino",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sheep_wool_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "fine_wool",
+        "qty": 4
+      },
+      {
+        "item": "sheep_wool_breed",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_209",
+    "name": "Fiar Lã Fina",
+    "description": "",
+    "category": "textil",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "fine_wool",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "thread",
+        "qty": 5
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_210",
+    "name": "Selecionar Ovelha Suffolk",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sheep_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sheep_meat_breed",
+        "qty": 1
+      }
+    ],
+    "time": 200,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_211",
+    "name": "Abater Ovelha Suffolk",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sheep_meat_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "raw_meat",
+        "qty": 3
+      },
+      {
+        "item": "hide",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_212",
+    "name": "Selecionar Galinha Poedeira (Leghorn)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "chicken_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "chicken_layer_breed",
+        "qty": 1
+      }
+    ],
+    "time": 175,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_213",
+    "name": "Coletar Ovos de Galinha Leghorn",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "chicken_layer_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "egg",
+        "qty": 6
+      },
+      {
+        "item": "chicken_layer_breed",
+        "qty": 1
+      }
+    ],
+    "time": 20,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_214",
+    "name": "Selecionar Galinha de Corte (Cornish Cross)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "chicken_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "chicken_broiler_breed",
+        "qty": 1
+      }
+    ],
+    "time": 175,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_215",
+    "name": "Abater Galinha Cornish Cross",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "chicken_broiler_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "raw_meat",
+        "qty": 2
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_216",
+    "name": "Selecionar Cabra Leiteira (Saanen)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "goat_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "goat_dairy_breed",
+        "qty": 1
+      }
+    ],
+    "time": 200,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_217",
+    "name": "Ordenhar Cabra Saanen",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "goat_dairy_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "goat_milk",
+        "qty": 6
+      },
+      {
+        "item": "goat_dairy_breed",
+        "qty": 1
+      }
+    ],
+    "time": 25,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_218",
+    "name": "Selecionar Cabra de Fibra (Angorá)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "goat_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "goat_fiber_breed",
+        "qty": 1
+      }
+    ],
+    "time": 200,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_219",
+    "name": "Tosquiar Cabra Angorá",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "goat_fiber_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "mohair",
+        "qty": 4
+      },
+      {
+        "item": "goat_fiber_breed",
+        "qty": 1
+      }
+    ],
+    "time": 30,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_220",
+    "name": "Selecionar Porco Magro (Yorkshire)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pig_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "pig_lean_breed",
+        "qty": 1
+      }
+    ],
+    "time": 175,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_221",
+    "name": "Abater Porco Yorkshire",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pig_lean_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "raw_meat",
+        "qty": 6
+      },
+      {
+        "item": "hide",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_222",
+    "name": "Selecionar Porco Gorduroso (Mangalitsa)",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pig_raised",
+        "qty": 1
+      },
+      {
+        "item": "vegetable",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "pig_fat_breed",
+        "qty": 1
+      }
+    ],
+    "time": 175,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "pecuaria_223",
+    "name": "Abater Porco Mangalitsa",
+    "description": "",
+    "category": "pecuaria",
+    "station": "pasture",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "pig_fat_breed",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "raw_fat",
+        "qty": 3
+      },
+      {
+        "item": "hide",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "textil_224",
     "name": "Fiar Algodão",
     "description": "",
     "category": "textil",
@@ -5383,7 +6054,7 @@
     "tier": 2
   },
   {
-    "id": "textil_203",
+    "id": "textil_225",
     "name": "Fiar Linho",
     "description": "",
     "category": "textil",
@@ -5408,7 +6079,7 @@
     "tier": 2
   },
   {
-    "id": "textil_204",
+    "id": "textil_226",
     "name": "Fiar Lã",
     "description": "",
     "category": "textil",
@@ -5433,7 +6104,7 @@
     "tier": 2
   },
   {
-    "id": "textil_205",
+    "id": "textil_227",
     "name": "Tecer Tecido",
     "description": "",
     "category": "textil",
@@ -5458,7 +6129,7 @@
     "tier": 2
   },
   {
-    "id": "textil_206",
+    "id": "textil_228",
     "name": "Tingir Tecido",
     "description": "",
     "category": "textil",
@@ -5487,7 +6158,7 @@
     "tier": 3
   },
   {
-    "id": "textil_207",
+    "id": "textil_229",
     "name": "Fiar Mohair",
     "description": "",
     "category": "textil",
@@ -5512,7 +6183,7 @@
     "tier": 2
   },
   {
-    "id": "textil_208",
+    "id": "textil_230",
     "name": "Tecer Cashmere",
     "description": "",
     "category": "textil",
@@ -5537,7 +6208,7 @@
     "tier": 3
   },
   {
-    "id": "textil_209",
+    "id": "textil_231",
     "name": "Costurar Camisa",
     "description": "",
     "category": "textil",
@@ -5562,7 +6233,7 @@
     "tier": 2
   },
   {
-    "id": "textil_210",
+    "id": "textil_232",
     "name": "Costurar Mochila",
     "description": "",
     "category": "textil",
@@ -5595,7 +6266,7 @@
     "tier": 3
   },
   {
-    "id": "couro_211",
+    "id": "couro_233",
     "name": "Costurar Cinto de Ferramentas",
     "description": "",
     "category": "couro",
@@ -5624,7 +6295,7 @@
     "tier": 3
   },
   {
-    "id": "maquinas_212",
+    "id": "maquinas_234",
     "name": "Montar Motor",
     "description": "",
     "category": "maquinas",
@@ -5659,7 +6330,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_213",
+    "id": "maquinas_235",
     "name": "Montar Gerador",
     "description": "",
     "category": "maquinas",
@@ -5692,7 +6363,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_214",
+    "id": "maquinas_236",
     "name": "Montar Trituradora",
     "description": "",
     "category": "maquinas",
@@ -5725,7 +6396,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_215",
+    "id": "maquinas_237",
     "name": "Montar Misturadora",
     "description": "",
     "category": "maquinas",
@@ -5758,7 +6429,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_216",
+    "id": "maquinas_238",
     "name": "Montar Esteira Transportadora",
     "description": "",
     "category": "maquinas",
@@ -5791,7 +6462,7 @@
     "tier": 5
   },
   {
-    "id": "maquinas_217",
+    "id": "maquinas_239",
     "name": "Construir Núcleo de Fábrica",
     "description": "",
     "category": "maquinas",
@@ -5836,7 +6507,7 @@
     "tier": 6
   },
   {
-    "id": "estacoes_218",
+    "id": "estacoes_240",
     "name": "Construir Fogueira",
     "description": "Constrói a estação \"Fogueira\".",
     "category": "estacoes",
@@ -5865,7 +6536,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_219",
+    "id": "estacoes_241",
     "name": "Construir Bancada de Trabalho",
     "description": "Constrói a estação \"Bancada de Trabalho\".",
     "category": "estacoes",
@@ -5890,7 +6561,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_220",
+    "id": "estacoes_242",
     "name": "Construir Serraria",
     "description": "Constrói a estação \"Serraria\".",
     "category": "estacoes",
@@ -5915,7 +6586,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_221",
+    "id": "estacoes_243",
     "name": "Construir Forno de Carvão",
     "description": "Constrói a estação \"Forno de Carvão\".",
     "category": "estacoes",
@@ -5940,7 +6611,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_222",
+    "id": "estacoes_244",
     "name": "Construir Cortador de Pedra",
     "description": "Constrói a estação \"Cortador de Pedra\".",
     "category": "estacoes",
@@ -5965,7 +6636,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_223",
+    "id": "estacoes_245",
     "name": "Construir Forno de Fundição",
     "description": "Constrói a estação \"Forno de Fundição\".",
     "category": "estacoes",
@@ -5990,7 +6661,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_224",
+    "id": "estacoes_246",
     "name": "Construir Alto-Forno",
     "description": "Constrói a estação \"Alto-Forno\".",
     "category": "estacoes",
@@ -6019,7 +6690,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_225",
+    "id": "estacoes_247",
     "name": "Construir Forja",
     "description": "Constrói a estação \"Forja\".",
     "category": "estacoes",
@@ -6048,7 +6719,7 @@
     "tier": 3
   },
   {
-    "id": "estacoes_226",
+    "id": "estacoes_248",
     "name": "Construir Bigorna",
     "description": "Constrói a estação \"Bigorna\".",
     "category": "estacoes",
@@ -6073,7 +6744,7 @@
     "tier": 3
   },
   {
-    "id": "estacoes_227",
+    "id": "estacoes_249",
     "name": "Construir Moinho de Vento",
     "description": "Constrói a estação \"Moinho de Vento\".",
     "category": "estacoes",
@@ -6102,7 +6773,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_228",
+    "id": "estacoes_250",
     "name": "Construir Forno de Padaria",
     "description": "Constrói a estação \"Forno de Padaria\".",
     "category": "estacoes",
@@ -6127,7 +6798,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_229",
+    "id": "estacoes_251",
     "name": "Construir Bancada de Cozinha",
     "description": "Constrói a estação \"Bancada de Cozinha\".",
     "category": "estacoes",
@@ -6152,7 +6823,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_230",
+    "id": "estacoes_252",
     "name": "Construir Tear",
     "description": "Constrói a estação \"Tear\".",
     "category": "estacoes",
@@ -6177,7 +6848,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_231",
+    "id": "estacoes_253",
     "name": "Construir Curtume",
     "description": "Constrói a estação \"Curtume\".",
     "category": "estacoes",
@@ -6206,7 +6877,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_232",
+    "id": "estacoes_254",
     "name": "Construir Prensa",
     "description": "Constrói a estação \"Prensa\".",
     "category": "estacoes",
@@ -6235,7 +6906,7 @@
     "tier": 2
   },
   {
-    "id": "estacoes_233",
+    "id": "estacoes_255",
     "name": "Construir Laboratório Químico",
     "description": "Constrói a estação \"Laboratório Químico\".",
     "category": "estacoes",
@@ -6264,7 +6935,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_234",
+    "id": "estacoes_256",
     "name": "Construir Refinaria",
     "description": "Constrói a estação \"Refinaria\".",
     "category": "estacoes",
@@ -6293,7 +6964,7 @@
     "tier": 4
   },
   {
-    "id": "estacoes_235",
+    "id": "estacoes_257",
     "name": "Construir Montadora",
     "description": "Constrói a estação \"Montadora\".",
     "category": "estacoes",
@@ -6326,7 +6997,7 @@
     "tier": 5
   },
   {
-    "id": "estacoes_236",
+    "id": "estacoes_258",
     "name": "Construir Fábrica",
     "description": "Constrói a estação \"Fábrica\".",
     "category": "estacoes",
@@ -6359,7 +7030,7 @@
     "tier": 6
   },
   {
-    "id": "estacoes_237",
+    "id": "estacoes_259",
     "name": "Construir Canteiro de Cultivo",
     "description": "Constrói a estação \"Canteiro de Cultivo\".",
     "category": "estacoes",
@@ -6384,7 +7055,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_238",
+    "id": "estacoes_260",
     "name": "Construir Pasto",
     "description": "Constrói a estação \"Pasto\".",
     "category": "estacoes",
@@ -6409,7 +7080,7 @@
     "tier": 1
   },
   {
-    "id": "estacoes_239",
+    "id": "estacoes_261",
     "name": "Construir Poço",
     "description": "Constrói a estação \"Poço\".",
     "category": "estacoes",
@@ -6434,7 +7105,7 @@
     "tier": 1
   },
   {
-    "id": "raros_240",
+    "id": "raros_262",
     "name": "Lapidar Gema",
     "description": "",
     "category": "raros",
@@ -6461,7 +7132,7 @@
     "tier": 4
   },
   {
-    "id": "raros_241",
+    "id": "raros_263",
     "name": "Forjar Anel de Ouro",
     "description": "",
     "category": "raros",
@@ -6488,7 +7159,7 @@
     "tier": 4
   },
   {
-    "id": "raros_242",
+    "id": "raros_264",
     "name": "Forjar Amuleto de Prata",
     "description": "",
     "category": "raros",
@@ -6519,7 +7190,7 @@
     "tier": 4
   },
   {
-    "id": "raros_243",
+    "id": "raros_265",
     "name": "Forjar Lâmina Encantada",
     "description": "",
     "category": "raros",
@@ -6554,7 +7225,7 @@
     "tier": 5
   },
   {
-    "id": "raros_244",
+    "id": "raros_266",
     "name": "Forjar Martelo Primoroso",
     "description": "",
     "category": "raros",
@@ -6589,7 +7260,7 @@
     "tier": 5
   },
   {
-    "id": "raros_245",
+    "id": "raros_267",
     "name": "Sintetizar Diamante",
     "description": "Submete carvão puro a calor e pressão extremos no laboratório químico até formar um diamante.",
     "category": "raros",
@@ -6619,7 +7290,7 @@
     "tier": 6
   },
   {
-    "id": "raros_246",
+    "id": "raros_268",
     "name": "Montar Relíquia Ancestral",
     "description": "",
     "category": "raros",
@@ -6652,7 +7323,7 @@
     "tier": 6
   },
   {
-    "id": "raros_247",
+    "id": "raros_269",
     "name": "Erguer Troféu do Artesão",
     "description": "",
     "category": "raros",
@@ -6681,7 +7352,7 @@
     "tier": 6
   },
   {
-    "id": "coleta_248",
+    "id": "coleta_270",
     "name": "Coletar Erva Medicinal",
     "description": "Coleta manual de Erva Medicinal.",
     "category": "coleta",
@@ -6701,7 +7372,7 @@
     "tier": 1
   },
   {
-    "id": "medicina_249",
+    "id": "medicina_271",
     "name": "Preparar Bandagem",
     "description": "",
     "category": "medicina",
@@ -6730,7 +7401,7 @@
     "tier": 2
   },
   {
-    "id": "medicina_250",
+    "id": "medicina_272",
     "name": "Preparar Pomada Curativa",
     "description": "",
     "category": "medicina",
@@ -6759,7 +7430,7 @@
     "tier": 3
   },
   {
-    "id": "iluminacao_251",
+    "id": "iluminacao_273",
     "name": "Fazer Tocha",
     "description": "",
     "category": "iluminacao",
@@ -6792,7 +7463,7 @@
     "tier": 2
   },
   {
-    "id": "iluminacao_252",
+    "id": "iluminacao_274",
     "name": "Montar Lanterna a Óleo",
     "description": "",
     "category": "iluminacao",
@@ -6827,7 +7498,7 @@
     "tier": 3
   },
   {
-    "id": "armas_253",
+    "id": "armas_275",
     "name": "Talhar Arco de Madeira",
     "description": "",
     "category": "armas",
@@ -6858,7 +7529,7 @@
     "tier": 2
   },
   {
-    "id": "armas_254",
+    "id": "armas_276",
     "name": "Fabricar Flechas",
     "description": "",
     "category": "armas",
@@ -6877,6 +7548,10 @@
       {
         "item": "feather",
         "qty": 1
+      },
+      {
+        "item": "animal_glue",
+        "qty": 1
       }
     ],
     "outputs": [
@@ -6891,7 +7566,7 @@
     "tier": 2
   },
   {
-    "id": "ferramentas_255",
+    "id": "ferramentas_277",
     "name": "Montar Vara de Pesca",
     "description": "",
     "category": "ferramentas",
@@ -6924,7 +7599,7 @@
     "tier": 2
   },
   {
-    "id": "textil_256",
+    "id": "textil_278",
     "name": "Costurar Calça",
     "description": "",
     "category": "textil",
@@ -6949,7 +7624,7 @@
     "tier": 2
   },
   {
-    "id": "textil_257",
+    "id": "textil_279",
     "name": "Costurar Chapéu",
     "description": "",
     "category": "textil",
@@ -6974,7 +7649,7 @@
     "tier": 2
   },
   {
-    "id": "couro_258",
+    "id": "couro_280",
     "name": "Costurar Luvas de Couro",
     "description": "",
     "category": "couro",
@@ -7003,7 +7678,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_259",
+    "id": "construcao_281",
     "name": "Construir Parede de Pedra",
     "description": "",
     "category": "construcao",
@@ -7030,7 +7705,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_260",
+    "id": "construcao_282",
     "name": "Construir Piso de Pedra",
     "description": "",
     "category": "construcao",
@@ -7057,7 +7732,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_261",
+    "id": "construcao_283",
     "name": "Construir Parede de Tijolo",
     "description": "",
     "category": "construcao",
@@ -7084,7 +7759,7 @@
     "tier": 2
   },
   {
-    "id": "construcao_262",
+    "id": "construcao_284",
     "name": "Construir Casa de Pedra",
     "description": "",
     "category": "construcao",
@@ -7119,7 +7794,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_263",
+    "id": "alimentos_285",
     "name": "Cozinhar Sopa",
     "description": "",
     "category": "alimentos",
@@ -7157,7 +7832,7 @@
     "tier": 2
   },
   {
-    "id": "alimentos_264",
+    "id": "alimentos_286",
     "name": "Assar Bolo",
     "description": "",
     "category": "alimentos",
@@ -7199,7 +7874,7 @@
     "tier": 3
   },
   {
-    "id": "alimentos_265",
+    "id": "alimentos_287",
     "name": "Assar Pão de Milho",
     "description": "",
     "category": "alimentos",
@@ -7237,7 +7912,7 @@
     "tier": 2
   },
   {
-    "id": "textil_266",
+    "id": "textil_288",
     "name": "Costurar Casaco de Lã",
     "description": "",
     "category": "textil",
@@ -7266,7 +7941,7 @@
     "tier": 3
   },
   {
-    "id": "metalurgia_267",
+    "id": "metalurgia_289",
     "name": "Usinar Componente de Precisão",
     "description": "",
     "category": "metalurgia",
@@ -7293,7 +7968,7 @@
     "tier": 3
   },
   {
-    "id": "maquinas_268",
+    "id": "maquinas_290",
     "name": "Montar Mecanismo de Relojoaria",
     "description": "",
     "category": "maquinas",
@@ -7326,7 +8001,7 @@
     "tier": 5
   },
   {
-    "id": "eletronica_269",
+    "id": "eletronica_291",
     "name": "Purificar Silício",
     "description": "",
     "category": "eletronica",
@@ -7356,7 +8031,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_270",
+    "id": "eletronica_292",
     "name": "Fabricar Wafer de Silício",
     "description": "",
     "category": "eletronica",
@@ -7381,7 +8056,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_271",
+    "id": "eletronica_293",
     "name": "Martelar Chapa de Titânio",
     "description": "",
     "category": "eletronica",
@@ -7408,7 +8083,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_272",
+    "id": "eletronica_294",
     "name": "Montar Placa de Circuito",
     "description": "",
     "category": "eletronica",
@@ -7441,7 +8116,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_273",
+    "id": "eletronica_295",
     "name": "Gravar Microchip",
     "description": "",
     "category": "eletronica",
@@ -7470,7 +8145,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_274",
+    "id": "eletronica_296",
     "name": "Montar Unidade de Processamento",
     "description": "",
     "category": "eletronica",
@@ -7499,7 +8174,7 @@
     "tier": 7
   },
   {
-    "id": "eletronica_275",
+    "id": "eletronica_297",
     "name": "Montar Computador",
     "description": "",
     "category": "eletronica",
@@ -7536,7 +8211,7 @@
     "tier": 7
   },
   {
-    "id": "coleta_276",
+    "id": "coleta_298",
     "name": "Coletar Minério de Urânio",
     "description": "Coleta manual de Minério de Urânio.",
     "category": "coleta",
@@ -7556,7 +8231,7 @@
     "tier": 1
   },
   {
-    "id": "eletronica_277",
+    "id": "eletronica_299",
     "name": "Enriquecer Urânio",
     "description": "",
     "category": "eletronica",
@@ -7581,7 +8256,7 @@
     "tier": 9
   },
   {
-    "id": "eletronica_278",
+    "id": "eletronica_300",
     "name": "Encapsular Vareta de Combustível",
     "description": "",
     "category": "eletronica",
@@ -7610,7 +8285,7 @@
     "tier": 9
   },
   {
-    "id": "mecanica_279",
+    "id": "mecanica_301",
     "name": "Usinar Rolamento",
     "description": "",
     "category": "mecanica",
@@ -7641,7 +8316,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_280",
+    "id": "mecanica_302",
     "name": "Tornear Eixo Metálico",
     "description": "",
     "category": "mecanica",
@@ -7668,7 +8343,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_281",
+    "id": "mecanica_303",
     "name": "Cortar Retentor de Eixo",
     "description": "",
     "category": "mecanica",
@@ -7677,7 +8352,7 @@
     "toolDurabilityCost": 1,
     "inputs": [
       {
-        "item": "leather",
+        "item": "vulcanized_rubber",
         "qty": 1
       },
       {
@@ -7697,7 +8372,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_282",
+    "id": "mecanica_304",
     "name": "Enrolar Bobina do Estator",
     "description": "",
     "category": "mecanica",
@@ -7726,7 +8401,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_283",
+    "id": "mecanica_305",
     "name": "Montar Rotor",
     "description": "",
     "category": "mecanica",
@@ -7757,7 +8432,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_284",
+    "id": "mecanica_306",
     "name": "Montar Motor Elétrico",
     "description": "Monta um motor a partir de rotor, estator, rolamentos e eixo — a anatomia real de um motor elétrico.",
     "category": "mecanica",
@@ -7804,7 +8479,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_285",
+    "id": "mecanica_307",
     "name": "Usinar Pistão",
     "description": "",
     "category": "mecanica",
@@ -7831,7 +8506,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_286",
+    "id": "mecanica_308",
     "name": "Usinar Cilindro do Motor",
     "description": "",
     "category": "mecanica",
@@ -7860,7 +8535,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_287",
+    "id": "mecanica_309",
     "name": "Forjar Biela",
     "description": "",
     "category": "mecanica",
@@ -7887,7 +8562,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_288",
+    "id": "mecanica_310",
     "name": "Usinar Virabrequim",
     "description": "",
     "category": "mecanica",
@@ -7916,7 +8591,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_289",
+    "id": "mecanica_311",
     "name": "Forjar Válvula do Motor",
     "description": "",
     "category": "mecanica",
@@ -7941,7 +8616,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_290",
+    "id": "mecanica_312",
     "name": "Montar Vela de Ignição",
     "description": "",
     "category": "mecanica",
@@ -7970,7 +8645,7 @@
     "tier": 6
   },
   {
-    "id": "mecanica_291",
+    "id": "mecanica_313",
     "name": "Montar Motor de Combustão",
     "description": "Monta um motor a partir de pistões, cilindros, bielas, virabrequim, válvulas e velas — a anatomia real de um motor a combustão interna.",
     "category": "mecanica",
@@ -8021,7 +8696,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_292",
+    "id": "mecanica_314",
     "name": "Montar Atuador",
     "description": "",
     "category": "mecanica",
@@ -8058,7 +8733,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_293",
+    "id": "mecanica_315",
     "name": "Montar Garra",
     "description": "",
     "category": "mecanica",
@@ -8093,7 +8768,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_294",
+    "id": "mecanica_316",
     "name": "Montar Sensor de Movimento",
     "description": "",
     "category": "mecanica",
@@ -8122,7 +8797,7 @@
     "tier": 7
   },
   {
-    "id": "mecanica_295",
+    "id": "mecanica_317",
     "name": "Montar Braço Robótico (Industrial)",
     "description": "Monta o braço a partir das 5 partes reais de um robô industrial: controlador, atuadores (juntas), efetuador final e sensor.",
     "category": "mecanica",
@@ -8159,7 +8834,7 @@
     "tier": 8
   },
   {
-    "id": "energia_296",
+    "id": "energia_318",
     "name": "Montar Bateria",
     "description": "",
     "category": "energia",
@@ -8192,7 +8867,7 @@
     "tier": 7
   },
   {
-    "id": "energia_297",
+    "id": "energia_319",
     "name": "Montar Painel Solar",
     "description": "",
     "category": "energia",
@@ -8225,7 +8900,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_298",
+    "id": "automacao_320",
     "name": "Montar Braço Robótico",
     "description": "",
     "category": "automacao",
@@ -8258,7 +8933,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_299",
+    "id": "automacao_321",
     "name": "Montar Drone",
     "description": "",
     "category": "automacao",
@@ -8295,7 +8970,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_300",
+    "id": "automacao_322",
     "name": "Preparar Catalisador de Produção",
     "description": "",
     "category": "automacao",
@@ -8328,7 +9003,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_301",
+    "id": "automacao_323",
     "name": "Programar Módulo de Automação",
     "description": "",
     "category": "automacao",
@@ -8361,7 +9036,7 @@
     "tier": 8
   },
   {
-    "id": "automacao_302",
+    "id": "automacao_324",
     "name": "Construir Mega-Fábrica",
     "description": "",
     "category": "automacao",
@@ -8398,7 +9073,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_303",
+    "id": "aeroespacial_325",
     "name": "Refinar Combustível de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -8427,7 +9102,7 @@
     "tier": 8
   },
   {
-    "id": "aeroespacial_304",
+    "id": "aeroespacial_326",
     "name": "Montar Motor de Foguete",
     "description": "",
     "category": "aeroespacial",
@@ -8460,7 +9135,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_305",
+    "id": "aeroespacial_327",
     "name": "Montar Satélite",
     "description": "",
     "category": "aeroespacial",
@@ -8497,7 +9172,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_306",
+    "id": "aeroespacial_328",
     "name": "Montar Estação Espacial",
     "description": "",
     "category": "aeroespacial",
@@ -8538,7 +9213,7 @@
     "tier": 9
   },
   {
-    "id": "aeroespacial_307",
+    "id": "aeroespacial_329",
     "name": "Consagrar o Legado do Artesão",
     "description": "",
     "category": "aeroespacial",
@@ -8571,7 +9246,7 @@
     "tier": 10
   },
   {
-    "id": "armaduras_308",
+    "id": "armaduras_330",
     "name": "Fabricar Capacete de Couro",
     "description": "",
     "category": "armaduras",
@@ -8600,7 +9275,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_309",
+    "id": "armaduras_331",
     "name": "Fabricar Peitoral de Couro",
     "description": "",
     "category": "armaduras",
@@ -8629,7 +9304,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_310",
+    "id": "armaduras_332",
     "name": "Fabricar Perneira de Couro",
     "description": "",
     "category": "armaduras",
@@ -8658,7 +9333,7 @@
     "tier": 2
   },
   {
-    "id": "armaduras_311",
+    "id": "armaduras_333",
     "name": "Fabricar Capacete de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8689,7 +9364,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_312",
+    "id": "armaduras_334",
     "name": "Fabricar Peitoral de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8720,7 +9395,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_313",
+    "id": "armaduras_335",
     "name": "Fabricar Perneira de Ferro",
     "description": "",
     "category": "armaduras",
@@ -8751,7 +9426,7 @@
     "tier": 3
   },
   {
-    "id": "armaduras_314",
+    "id": "armaduras_336",
     "name": "Fabricar Capacete de Aço",
     "description": "",
     "category": "armaduras",
@@ -8782,7 +9457,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_315",
+    "id": "armaduras_337",
     "name": "Fabricar Peitoral de Aço",
     "description": "",
     "category": "armaduras",
@@ -8813,7 +9488,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_316",
+    "id": "armaduras_338",
     "name": "Fabricar Perneira de Aço",
     "description": "",
     "category": "armaduras",
@@ -8844,7 +9519,7 @@
     "tier": 4
   },
   {
-    "id": "armaduras_317",
+    "id": "armaduras_339",
     "name": "Fabricar Capacete de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8875,7 +9550,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_318",
+    "id": "armaduras_340",
     "name": "Fabricar Peitoral de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8906,7 +9581,7 @@
     "tier": 7
   },
   {
-    "id": "armaduras_319",
+    "id": "armaduras_341",
     "name": "Fabricar Perneira de Titânio",
     "description": "",
     "category": "armaduras",
@@ -8937,7 +9612,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_320",
+    "id": "estacoes_342",
     "name": "Construir Fundição Avançada",
     "description": "Constrói a estação \"Fundição Avançada\".",
     "category": "estacoes",
@@ -8970,7 +9645,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_321",
+    "id": "estacoes_343",
     "name": "Construir Oficina de Eletrônica",
     "description": "Constrói a estação \"Oficina de Eletrônica\".",
     "category": "estacoes",
@@ -9007,7 +9682,7 @@
     "tier": 7
   },
   {
-    "id": "estacoes_322",
+    "id": "estacoes_344",
     "name": "Construir Laboratório de Automação",
     "description": "Constrói a estação \"Laboratório de Automação\".",
     "category": "estacoes",
@@ -9040,7 +9715,7 @@
     "tier": 8
   },
   {
-    "id": "estacoes_323",
+    "id": "estacoes_345",
     "name": "Construir Reator",
     "description": "Constrói a estação \"Reator\".",
     "category": "estacoes",
@@ -9073,7 +9748,7 @@
     "tier": 9
   },
   {
-    "id": "estacoes_324",
+    "id": "estacoes_346",
     "name": "Construir Plataforma de Lançamento",
     "description": "Constrói a estação \"Plataforma de Lançamento\".",
     "category": "estacoes",
@@ -9108,5 +9783,629 @@
     "fuel": [],
     "energy": 0,
     "tier": 9
+  },
+  {
+    "id": "coleta_347",
+    "name": "Coletar Calcário",
+    "description": "Coleta manual de Calcário.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "limestone",
+        "qty": 1
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "quimica_348",
+    "name": "Recolher Cinzas da Fogueira",
+    "description": "",
+    "category": "quimica",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "wood_ash",
+        "qty": 2
+      }
+    ],
+    "time": 50,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "quimica_349",
+    "name": "Extrair Lixívia",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "wood_ash",
+        "qty": 3
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "lye",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "quimica_350",
+    "name": "Derreter Gordura Animal",
+    "description": "",
+    "category": "quimica",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "raw_fat",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "tallow",
+        "qty": 1
+      }
+    ],
+    "time": 50,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "quimica_351",
+    "name": "Saponificar Sabão",
+    "description": "",
+    "category": "quimica",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "lye",
+        "qty": 1
+      },
+      {
+        "item": "tallow",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "soap",
+        "qty": 2
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "quimica_352",
+    "name": "Torrar Enxofre",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sulfur",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sulfur_dioxide",
+        "qty": 2
+      }
+    ],
+    "time": 75,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "quimica_353",
+    "name": "Sintetizar Ácido Sulfúrico",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "sulfur_dioxide",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "sulfuric_acid",
+        "qty": 1
+      }
+    ],
+    "time": 90,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "quimica_354",
+    "name": "Calcinar Clínquer",
+    "description": "",
+    "category": "quimica",
+    "station": "furnace",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "limestone",
+        "qty": 3
+      },
+      {
+        "item": "clay",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "clinker",
+        "qty": 1
+      }
+    ],
+    "time": 150,
+    "fuel": [
+      {
+        "item": "coal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "quimica_355",
+    "name": "Moer Cimento",
+    "description": "",
+    "category": "quimica",
+    "station": "stonecutter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "clinker",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cement",
+        "qty": 2
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "quimica_356",
+    "name": "Misturar Concreto",
+    "description": "",
+    "category": "quimica",
+    "station": "workbench",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cement",
+        "qty": 1
+      },
+      {
+        "item": "sand",
+        "qty": 1
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "concrete",
+        "qty": 2
+      }
+    ],
+    "time": 50,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "construcao_357",
+    "name": "Construir Parede de Concreto",
+    "description": "",
+    "category": "construcao",
+    "station": "workbench",
+    "tools": [
+      "hammer"
+    ],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "concrete",
+        "qty": 6
+      }
+    ],
+    "outputs": [
+      {
+        "item": "concrete_wall",
+        "qty": 1
+      }
+    ],
+    "time": 90,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "quimica_358",
+    "name": "Vulcanizar Borracha",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "tree_sap",
+        "qty": 2
+      },
+      {
+        "item": "sulfur",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "vulcanized_rubber",
+        "qty": 2
+      }
+    ],
+    "time": 75,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "quimica_359",
+    "name": "Destilar Alcatrão de Carvão",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "coal",
+        "qty": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "coal_tar",
+        "qty": 1
+      }
+    ],
+    "time": 100,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "quimica_360",
+    "name": "Refinar Anilina",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "coal_tar",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "aniline",
+        "qty": 1
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "quimica_361",
+    "name": "Sintetizar Corante",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "aniline",
+        "qty": 1
+      },
+      {
+        "item": "sulfuric_acid",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "synthetic_dye",
+        "qty": 2
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "textil_362",
+    "name": "Tingir Tecido com Corante Sintético",
+    "description": "",
+    "category": "textil",
+    "station": "loom",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "cloth",
+        "qty": 1
+      },
+      {
+        "item": "synthetic_dye",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "dyed_cloth",
+        "qty": 1
+      }
+    ],
+    "time": 40,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "quimica_363",
+    "name": "Ferver Colágeno de Pele",
+    "description": "",
+    "category": "quimica",
+    "station": "campfire",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "hide",
+        "qty": 2
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "animal_glue",
+        "qty": 2
+      }
+    ],
+    "time": 100,
+    "fuel": [
+      {
+        "item": "charcoal",
+        "qty": 1
+      }
+    ],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "coleta_364",
+    "name": "Coletar Casca de Salgueiro",
+    "description": "Coleta manual de Casca de Salgueiro.",
+    "category": "coleta",
+    "station": "hand",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [],
+    "outputs": [
+      {
+        "item": "willow_bark",
+        "qty": 1
+      }
+    ],
+    "time": 60,
+    "fuel": [],
+    "energy": 0,
+    "tier": 1
+  },
+  {
+    "id": "quimica_365",
+    "name": "Extrair Salicina",
+    "description": "",
+    "category": "quimica",
+    "station": "kitchen_counter",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "willow_bark",
+        "qty": 3
+      },
+      {
+        "item": "water",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "salicin",
+        "qty": 1
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 2
+  },
+  {
+    "id": "quimica_366",
+    "name": "Oxidar Ácido Salicílico",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "salicin",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "salicylic_acid",
+        "qty": 1
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 3
+  },
+  {
+    "id": "medicina_367",
+    "name": "Sintetizar Aspirina",
+    "description": "",
+    "category": "medicina",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "salicylic_acid",
+        "qty": 1
+      },
+      {
+        "item": "sulfuric_acid",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "aspirin",
+        "qty": 3
+      }
+    ],
+    "time": 75,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
+  },
+  {
+    "id": "quimica_368",
+    "name": "Sintetizar Nitrato de Amônio",
+    "description": "",
+    "category": "quimica",
+    "station": "chemistry_lab",
+    "tools": [],
+    "toolDurabilityCost": 1,
+    "inputs": [
+      {
+        "item": "saltpeter",
+        "qty": 2
+      },
+      {
+        "item": "sulfuric_acid",
+        "qty": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "ammonium_nitrate",
+        "qty": 2
+      }
+    ],
+    "time": 100,
+    "fuel": [],
+    "energy": 0,
+    "tier": 4
   }
 ]

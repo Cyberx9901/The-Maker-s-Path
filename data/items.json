@@ -3069,6 +3069,230 @@
     "consumable": null
   },
   {
+    "id": "cow_dairy_breed",
+    "name": "Vaca Holstein",
+    "description": "Raça bovina selecionada há gerações para altíssima produção de leite.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 32,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "cow_beef_breed",
+    "name": "Vaca Angus",
+    "description": "Raça bovina selecionada para marmoreio de gordura e qualidade de carne.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 35,
+    "value": 25,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "premium_beef",
+    "name": "Carne Marmorizada",
+    "description": "Corte nobre de carne bovina, com veios de gordura que a deixam mais macia e saborosa.",
+    "category": "raw_material",
+    "subcategory": "meat",
+    "weight": 1,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "premium_beef_cooked",
+    "name": "Carne Marmorizada Grelhada",
+    "description": "Corte nobre grelhado no ponto, muito mais nutritivo que a carne comum.",
+    "category": "food",
+    "subcategory": "cooked",
+    "weight": 1,
+    "value": 26,
+    "stackSize": 99,
+    "tags": [
+      "food",
+      "cooked"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "sheep_wool_breed",
+    "name": "Ovelha Merino",
+    "description": "Raça ovina selecionada para produzir lã fina e densa.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 28,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "fine_wool",
+    "name": "Lã Fina de Merino",
+    "description": "Lã excepcionalmente fina e macia, muito valorizada na tecelagem.",
+    "category": "raw_material",
+    "subcategory": "fiber",
+    "weight": 0.5,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "fiber",
+      "raw",
+      "luxury"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "sheep_meat_breed",
+    "name": "Ovelha Suffolk",
+    "description": "Raça ovina selecionada para crescimento rápido e produção de carne.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 22,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "chicken_layer_breed",
+    "name": "Galinha Leghorn",
+    "description": "Raça de galinha selecionada para altíssima postura de ovos.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 3,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "chicken_broiler_breed",
+    "name": "Galinha Cornish Cross",
+    "description": "Raça de galinha selecionada para ganho de peso rápido e peito volumoso.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 4,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "goat_dairy_breed",
+    "name": "Cabra Saanen",
+    "description": "Raça caprina selecionada para alta produção de leite.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 25,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "goat_fiber_breed",
+    "name": "Cabra Angorá",
+    "description": "Raça caprina selecionada para produção abundante de mohair.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 24,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "pig_lean_breed",
+    "name": "Porco Yorkshire",
+    "description": "Raça suína selecionada para carne magra e crescimento rápido.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 28,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "pig_fat_breed",
+    "name": "Porco Mangalitsa",
+    "description": "Raça suína selecionada há séculos para acúmulo de gordura de alta qualidade.",
+    "category": "raw_material",
+    "subcategory": "animal",
+    "weight": 30,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "animal",
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "raw_fat",
+    "name": "Gordura Animal",
+    "description": "Gordura crua de porco, precisa ser derretida antes de usar.",
+    "category": "raw_material",
+    "subcategory": "fat",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "raw"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
     "id": "thread",
     "name": "Fio de Tecido",
     "description": "Fibras torcidas em fio contínuo, pronto para tecer.",
@@ -4946,6 +5170,330 @@
     "stackSize": 99,
     "tags": [
       "station"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "limestone",
+    "name": "Calcário",
+    "description": "Rocha sedimentar rica em carbonato de cálcio, base do cimento.",
+    "category": "raw_material",
+    "subcategory": "stone",
+    "weight": 4,
+    "value": 2,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "wood_ash",
+    "name": "Cinza de Madeira",
+    "description": "Resíduo alcalino deixado pela queima de madeira, usado para extrair lixívia.",
+    "category": "raw_material",
+    "subcategory": "chemical",
+    "weight": 0.5,
+    "value": 1,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "lye",
+    "name": "Lixívia",
+    "description": "Solução alcalina extraída da lavagem de cinzas, essencial na fabricação de sabão.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 1,
+    "value": 5,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "tallow",
+    "name": "Sebo",
+    "description": "Gordura animal derretida e purificada, matéria-prima de sabão e velas.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 1,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "soap",
+    "name": "Sabão",
+    "description": "Sabão obtido pela saponificação de sebo com lixívia.",
+    "category": "consumable",
+    "subcategory": "hygiene",
+    "weight": 0.3,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "sulfur_dioxide",
+    "name": "Dióxido de Enxofre",
+    "description": "Gás obtido pela torrefação do enxofre, intermediário na produção de ácido sulfúrico.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 0.5,
+    "value": 4,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "sulfuric_acid",
+    "name": "Ácido Sulfúrico",
+    "description": "Ácido industrial forte, obtido pelo processo de contato — base de fertilizantes, baterias e outras sínteses.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 1,
+    "value": 15,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "clinker",
+    "name": "Clínquer",
+    "description": "Calcário e argila calcinados em altíssima temperatura, base do cimento.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 3,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "building"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "cement",
+    "name": "Cimento",
+    "description": "Clínquer moído até virar pó fino, o ligante da construção civil moderna.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 2,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "building"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "concrete",
+    "name": "Concreto",
+    "description": "Mistura de cimento, areia e água — material de construção resistente e barato.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 4,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "building"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "concrete_wall",
+    "name": "Parede de Concreto",
+    "description": "Parede moderna de concreto armado, mais resistente que pedra ou tijolo.",
+    "category": "building_part",
+    "subcategory": "chemical",
+    "weight": 32,
+    "value": 30,
+    "stackSize": 99,
+    "tags": [
+      "building"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "vulcanized_rubber",
+    "name": "Borracha Vulcanizada",
+    "description": "Látex curado com enxofre sob calor, elástico e resistente — usado em vedações e mangueiras.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 0.5,
+    "value": 12,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "component"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "coal_tar",
+    "name": "Alcatrão de Carvão",
+    "description": "Líquido escuro e viscoso destilado do carvão mineral, base de corantes sintéticos.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 1,
+    "value": 8,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "aniline",
+    "name": "Anilina",
+    "description": "Composto orgânico refinado do alcatrão de carvão, precursor de corantes sintéticos.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 0.5,
+    "value": 14,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "synthetic_dye",
+    "name": "Corante Sintético",
+    "description": "Corante vívido e estável, produzido a partir de anilina — muito mais consistente que pigmentos naturais.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 0.3,
+    "value": 18,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "animal_glue",
+    "name": "Cola Animal",
+    "description": "Cola obtida fervendo colágeno de pele em água — usada para colar penas e fixar peças.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 0.3,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "willow_bark",
+    "name": "Casca de Salgueiro",
+    "description": "Casca rica em salicina, usada tradicionalmente para dor e febre.",
+    "category": "raw_material",
+    "subcategory": "herb",
+    "weight": 0.3,
+    "value": 3,
+    "stackSize": 99,
+    "tags": [
+      "raw",
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "salicin",
+    "name": "Salicina",
+    "description": "Composto extraído da casca de salgueiro em água quente, precursor do ácido salicílico.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 0.2,
+    "value": 6,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "salicylic_acid",
+    "name": "Ácido Salicílico",
+    "description": "Salicina oxidada em laboratório, princípio ativo anti-inflamatório.",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 0.2,
+    "value": 10,
+    "stackSize": 99,
+    "tags": [
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "aspirin",
+    "name": "Aspirina",
+    "description": "Ácido salicílico acetilado com auxílio de ácido, o analgésico sintético mais usado do mundo.",
+    "category": "consumable",
+    "subcategory": "medicine",
+    "weight": 0.1,
+    "value": 20,
+    "stackSize": 99,
+    "tags": [
+      "medicine",
+      "chemistry"
+    ],
+    "tool": null,
+    "consumable": null
+  },
+  {
+    "id": "ammonium_nitrate",
+    "name": "Nitrato de Amônio",
+    "description": "Sal nitrogenado concentrado, usado como fertilizante de alta eficiência (inspirado no processo Haber-Bosch).",
+    "category": "material",
+    "subcategory": "chemical",
+    "weight": 1,
+    "value": 16,
+    "stackSize": 99,
+    "tags": [
+      "chemistry",
+      "farming"
     ],
     "tool": null,
     "consumable": null
