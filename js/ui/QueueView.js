@@ -45,7 +45,7 @@ function buildNotificationToggle() {
       checkbox.checked = false;
       checkbox.disabled = true;
     } else {
-      text.textContent = "Avisar por notificação do navegador quando uma receita terminar. Só dispara se a aba não estiver em foco — e em celular, navegadores costumam pausar a aba em segundo plano, então o aviso chega assim que você reabrir, não necessariamente enquanto está fora.";
+      text.textContent = "Avisar por notificação do navegador quando uma receita terminar (só dispara se a aba não estiver em foco). Pode não funcionar direito no celular.";
       checkbox.checked = NotificationManager.isEnabled();
       checkbox.disabled = false;
     }
