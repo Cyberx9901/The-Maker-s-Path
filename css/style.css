@@ -139,6 +139,19 @@ html, body {
 }
 .card-title strong:hover { color: var(--accent); }
 
+.fav-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--text-dim);
+}
+.fav-btn:hover { color: var(--accent); }
+.fav-btn.active { color: var(--accent-2); }
+
 .tier-chip {
   font-size: 0.68rem;
   padding: 0.05rem 0.4rem;

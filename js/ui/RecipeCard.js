@@ -9,12 +9,27 @@ export function renderRecipeCard(recipe, ctx) {
 
   const title = document.createElement("div");
   title.className = "card-title";
+  const nameRow = document.createElement("span");
+  nameRow.style.display = "flex";
+  nameRow.style.alignItems = "baseline";
+  nameRow.style.gap = "0.4rem";
+  const favBtn = document.createElement("button");
+  favBtn.className = "fav-btn";
+  const isFav = ctx.state.isFavoriteRecipe(recipe.id);
+  favBtn.textContent = isFav ? "★" : "☆";
+  favBtn.classList.toggle("active", isFav);
+  favBtn.title = isFav ? "Remover dos favoritos" : "Marcar como favorita";
+  favBtn.addEventListener("click", () => {
+    ctx.state.toggleFavoriteRecipe(recipe.id);
+    ctx.refreshAll();
+  });
   const strong = document.createElement("strong");
   strong.textContent = recipe.name;
+  nameRow.append(favBtn, strong);
   const tier = document.createElement("span");
   tier.className = `tier-chip ${tierClass(recipe.tier)}`;
   tier.textContent = `Tier ${recipe.tier}`;
-  title.append(strong, tier);
+  title.append(nameRow, tier);
   card.append(title);
 
   if (recipe.description) {

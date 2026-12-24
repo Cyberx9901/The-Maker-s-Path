@@ -24,6 +24,9 @@ export class GameState {
     /** Set de recipeId já descobertas/visíveis para o jogador */
     this.discoveredRecipes = new Set();
 
+    /** Set de recipeId marcadas como favoritas pelo jogador (atalho pra achar as que mais usa) */
+    this.favoriteRecipes = new Set();
+
     /** log de eventos recentes, mais novo primeiro */
     this.log = [];
 
@@ -85,6 +88,15 @@ export class GameState {
   _discoverRecipesUsingOrProducing(itemId) {
     for (const r of this.data.getRecipesUsing(itemId)) this.discoveredRecipes.add(r.id);
     for (const r of this.data.getRecipesProducing(itemId)) this.discoveredRecipes.add(r.id);
+  }
+
+  isFavoriteRecipe(recipeId) {
+    return this.favoriteRecipes.has(recipeId);
+  }
+
+  toggleFavoriteRecipe(recipeId) {
+    if (this.favoriteRecipes.has(recipeId)) this.favoriteRecipes.delete(recipeId);
+    else this.favoriteRecipes.add(recipeId);
   }
 
   isStationBuilt(stationId) {

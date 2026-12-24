@@ -1,7 +1,7 @@
 import { renderRecipeCard } from "./RecipeCard.js";
 import { categoryLabel } from "./helpers.js";
 
-let filterState = { category: "all", station: "all", text: "", onlyDiscovered: true, onlyCraftable: false };
+let filterState = { category: "all", station: "all", text: "", onlyDiscovered: true, onlyCraftable: false, onlyFavorite: false };
 
 export function renderCraftingView(container, ctx) {
   container.innerHTML = "";
@@ -45,7 +45,16 @@ export function renderCraftingView(container, ctx) {
   craftCheck.addEventListener("change", () => { filterState.onlyCraftable = craftCheck.checked; drawResults(); });
   craftLabel.append(craftCheck, " Apenas prontas para produzir");
 
-  bar.append(catSelect, stSelect, textInput, discLabel, craftLabel);
+  const favLabel = document.createElement("label");
+  favLabel.style.fontSize = "0.85rem";
+  favLabel.style.color = "var(--text-dim)";
+  const favCheck = document.createElement("input");
+  favCheck.type = "checkbox";
+  favCheck.checked = filterState.onlyFavorite;
+  favCheck.addEventListener("change", () => { filterState.onlyFavorite = favCheck.checked; drawResults(); });
+  favLabel.append(favCheck, " ★ Apenas favoritas");
+
+  bar.append(catSelect, stSelect, textInput, discLabel, craftLabel, favLabel);
   container.append(bar);
 
   const resultsContainer = document.createElement("div");
@@ -68,6 +77,7 @@ export function renderCraftingView(container, ctx) {
       });
     }
     if (filterState.onlyCraftable) recipes = recipes.filter((r) => ctx.engine.checkRequirements(r.id).ok);
+    if (filterState.onlyFavorite) recipes = recipes.filter((r) => ctx.state.isFavoriteRecipe(r.id));
 
     const counter = document.createElement("p");
     counter.className = "desc";

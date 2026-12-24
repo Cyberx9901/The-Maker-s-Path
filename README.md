@@ -18,7 +18,7 @@ Qualquer servidor estático funciona (`npx serve`, `php -S`, etc).
 ### Abas do jogo
 
 - **Coleta** — ações manuais sem estação nem ferramenta: é onde toda cadeia começa (madeira, pedra, minério, plantas, animais...).
-- **Receitas** — todas as receitas de processamento, com filtro por categoria, estação, texto e "somente prontas para produzir".
+- **Receitas** — todas as receitas de processamento, com filtro por categoria, estação, texto, "somente prontas para produzir" e **favoritas** (★ no card de cada receita; o filtro "Apenas favoritas" mostra só as marcadas — persiste no save).
 - **Estações** — status de cada estação (construída ou não) e as receitas para construí-las.
 - **Fila de Produção** — crafts em andamento, com barra de progresso, tempo restante e cancelamento.
 - **Inventário** — tudo que você possui, agrupado por categoria.

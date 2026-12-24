@@ -27,6 +27,7 @@ export function captureState(state, engine) {
     // sobrevive corretamente a qualquer tempo offline sem tratamento especial.
     activeBoosts: state.activeBoosts,
     discoveredRecipes: [...state.discoveredRecipes],
+    favoriteRecipes: [...state.favoriteRecipes],
     log: state.log.slice(0, 50),
     jobs: engine.jobs.map((j) => ({
       recipeId: j.recipeId,
@@ -65,6 +66,7 @@ export function applyState(save, data, state, engine) {
     : [];
 
   state.discoveredRecipes = new Set((save.discoveredRecipes || []).filter((id) => data.getRecipe(id)));
+  state.favoriteRecipes = new Set((save.favoriteRecipes || []).filter((id) => data.getRecipe(id)));
 
   state.log = Array.isArray(save.log) ? save.log : [];
 
