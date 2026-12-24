@@ -3,6 +3,7 @@ import { GameState } from "./core/GameState.js";
 import { CraftingEngine } from "./core/CraftingEngine.js";
 import { ProductionTree } from "./core/ProductionTree.js";
 import * as SaveManager from "./core/SaveManager.js";
+import * as NotificationManager from "./core/NotificationManager.js";
 
 import { renderGatherView } from "./ui/GatherView.js";
 import { renderCraftingView } from "./ui/CraftingView.js";
@@ -152,9 +153,25 @@ async function bootstrap() {
   window.addEventListener("beforeunload", autosave);
   window.addEventListener("pagehide", autosave);
 
+  // --- notificação do navegador ao concluir uma receita ---
+  engine.onJobComplete((job, recipe) => {
+    const outputsText = recipe.outputs
+      .map((o) => `${o.qty}x ${data.getItem(o.item)?.name || o.item}`)
+      .join(", ");
+    NotificationManager.notifyRecipeComplete(recipe.name, outputsText);
+  });
+
   // --- loop de atualização ---
-  let lastTick = performance.now();
-  function frame(now) {
+  // Usamos setInterval (tempo real, via Date.now()) em vez de
+  // requestAnimationFrame: a maioria dos navegadores pausa o rAF por completo
+  // quando a aba vai para segundo plano, o que faria a produção parar de
+  // avançar assim que o jogador trocasse de aba/minimizasse a janela — e
+  // nunca teria como notificar a conclusão de nada nesse caso. setInterval
+  // continua rodando em segundo plano (só com a frequência reduzida pelo
+  // navegador), então a fila segue avançando e a notificação dispara.
+  let lastTick = Date.now();
+  function tickLoop() {
+    const now = Date.now();
     const dt = now - lastTick;
     lastTick = now;
     const before = engine.jobs.length;
@@ -169,14 +186,8 @@ async function bootstrap() {
       // uma receita concluiu: se a aba ativa depende de inventário/estações, atualiza
       if (activeTab !== "queue") renderActiveTab();
     }
-    requestAnimationFrame(frame);
   }
-  requestAnimationFrame(frame);
-
-  // atualização periódica leve do relógio de progresso mesmo sem mudança de jobs
-  setInterval(() => {
-    if (activeTab === "queue") updateQueueProgressOnly(panes.queue.el, ctx);
-  }, 250);
+  setInterval(tickLoop, 250);
 
   renderActiveTab();
 }

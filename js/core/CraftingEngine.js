@@ -22,6 +22,8 @@ export class CraftingEngine {
     /** @type {Array<{recipeId: string, remainingCount: number}>} passos do plano do Módulo de Automação ainda não iniciados (aguardando dependências) */
     this.pendingAutomationSteps = [];
     this.listeners = new Set();
+    /** @type {Set<(job: Job, recipe: Recipe) => void>} avisados quando uma receita termina em tempo real (não durante o catch-up offline) */
+    this.jobCompleteListeners = new Set();
   }
 
   onChange(fn) {
@@ -31,6 +33,16 @@ export class CraftingEngine {
 
   _emit() {
     for (const fn of this.listeners) fn();
+  }
+
+  /** Registrado pela UI (ex: notificações do navegador) para ser avisado a cada receita concluída em tempo real. */
+  onJobComplete(fn) {
+    this.jobCompleteListeners.add(fn);
+    return () => this.jobCompleteListeners.delete(fn);
+  }
+
+  _emitJobComplete(job, recipe) {
+    for (const fn of this.jobCompleteListeners) fn(job, recipe);
   }
 
   /** Gera um id de job novo e único (usado ao iniciar um craft e ao restaurar um save). */
@@ -442,7 +454,9 @@ export class CraftingEngine {
       if (job.status !== "active") continue;
       job.elapsedMs += dtMs;
       if (job.elapsedMs >= job.totalTimeMs) {
+        const recipe = this.data.getRecipe(job.recipeId);
         this._completeJob(job);
+        this._emitJobComplete(job, recipe);
         stationsToPromote.add(job.station);
         changed = true;
       }

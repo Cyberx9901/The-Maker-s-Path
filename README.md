@@ -169,6 +169,8 @@ Esse desenho é o que torna o projeto **escalável para expansão infinita**: ad
 - **Autosave** no `localStorage` a cada mudança e a cada 5s (mais ao fechar a aba). Aba **Salvar**: baixar o save (.json), copiar como base64, colar+carregar de volta, e ver quantos bytes/KB o save atual está ocupando no navegador (`SaveManager.getSavedSizeBytes()`).
 - Cada estação processa **1 tarefa por vez** (sempre sequencial), com fila de até **6 tarefas** (1 ativa + 5 esperando) por estação.
 - Ao recarregar, o jogo credita produção com base no tempo real que passou desde o último save, processando só o que já estava na fila (não inventa produção além disso), e mostra um resumo em modal do que foi concluído automaticamente.
+- O loop principal (`js/main.js`) usa `setInterval` com `Date.now()`, não `requestAnimationFrame`: a maioria dos navegadores pausa o rAF por completo quando a aba vai para segundo plano, o que travaria toda a produção assim que o jogador trocasse de aba. Com `setInterval` a fila continua avançando em segundo plano (só com frequência reduzida pelo navegador).
+- **Notificação do navegador ao concluir uma receita**: toggle na aba **Fila** (`NotificationManager.js`), pede permissão do navegador só quando ligado. Dispara apenas se a aba não estiver em foco no momento da conclusão (se o jogador está olhando, a UI já mostra) e nunca durante o catch-up de produção offline ao carregar o save (senão todo login geraria uma enxurrada de notificações de uma vez).
 
 ## Limitações conhecidas (propositalmente simples)
 
