@@ -28,7 +28,7 @@ export function captureState(state, engine) {
     activeBoosts: state.activeBoosts,
     discoveredRecipes: [...state.discoveredRecipes],
     favoriteRecipes: [...state.favoriteRecipes],
-    log: state.log.slice(0, 50),
+    log: state.log,
     jobs: engine.jobs.map((j) => ({
       recipeId: j.recipeId,
       station: j.station,

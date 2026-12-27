@@ -11,7 +11,7 @@ import { renderStationsView } from "./ui/StationsView.js";
 import { renderQueueView, updateQueueProgressOnly } from "./ui/QueueView.js";
 import { renderInventoryView } from "./ui/InventoryView.js";
 import { renderSearchView } from "./ui/SearchView.js";
-import { renderLogView } from "./ui/LogView.js";
+import { renderLogView, updateLogView } from "./ui/LogView.js";
 import { renderSaveView } from "./ui/SaveView.js";
 import { renderItemDetail } from "./ui/ItemDetail.js";
 import { formatDuration } from "./ui/helpers.js";
@@ -183,8 +183,11 @@ async function bootstrap() {
     if (engine.jobs.length !== before) {
       updateTopBar();
       updateQueueBadge();
-      // uma receita concluiu: se a aba ativa depende de inventário/estações, atualiza
-      if (activeTab !== "queue") renderActiveTab();
+      // uma receita concluiu: se a aba ativa depende de inventário/estações, atualiza.
+      // O Registro ganha uma atualização leve própria (só insere as linhas novas) porque,
+      // sem limite de tamanho, reconstruir a lista inteira a cada evento ficaria lento.
+      if (activeTab === "log") updateLogView(panes.log.el, ctx);
+      else if (activeTab !== "queue") renderActiveTab();
     }
   }
   setInterval(tickLoop, 250);

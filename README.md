@@ -23,7 +23,7 @@ Qualquer servidor estático funciona (`npx serve`, `php -S`, etc).
 - **Fila de Produção** — crafts em andamento, com barra de progresso, tempo restante e cancelamento.
 - **Inventário** — tudo que você possui, agrupado por categoria.
 - **Pesquisa** — o coração do sistema: busque qualquer item e veja **"Como criar este item"** (árvore recursiva de dependências, com todas as receitas alternativas) e **"Usado em"** (todas as receitas que consomem aquele item).
-- **Registro** — histórico de eventos (crafts concluídos, ferramentas quebradas, etc).
+- **Registro** — histórico de eventos (crafts concluídos, ferramentas quebradas, etc), sem limite de tamanho: guarda do início ao fim da partida (some só ao começar um jogo novo).
 
 ## Arquitetura
 
@@ -167,6 +167,7 @@ Esse desenho é o que torna o projeto **escalável para expansão infinita**: ad
 ## Save, fila de produção e tempo offline
 
 - **Autosave** no `localStorage` a cada mudança e a cada 5s (mais ao fechar a aba). Aba **Salvar**: baixar o save (.json), copiar como base64, colar+carregar de volta, e ver quantos bytes/KB o save atual está ocupando no navegador (`SaveManager.getSavedSizeBytes()`).
+- O **Registro** (`state.log`) não tem limite de tamanho — guarda todo o histórico da partida, inclusive no save. Numa sessão muito longa isso cresce o tamanho do save; acompanhe pelo indicador de espaço ocupado na aba Salvar caso chegue perto do limite do `localStorage` do navegador (tipicamente alguns MB).
 - Cada estação processa **1 tarefa por vez** (sempre sequencial), com fila de até **6 tarefas** (1 ativa + 5 esperando) por estação.
 - Ao recarregar, o jogo credita produção com base no tempo real que passou desde o último save, processando só o que já estava na fila (não inventa produção além disso), e mostra um resumo em modal do que foi concluído automaticamente.
 - O loop principal (`js/main.js`) usa `setInterval` com `Date.now()`, não `requestAnimationFrame`: a maioria dos navegadores pausa o rAF por completo quando a aba vai para segundo plano, o que travaria toda a produção assim que o jogador trocasse de aba. Com `setInterval` a fila continua avançando em segundo plano (só com frequência reduzida pelo navegador).

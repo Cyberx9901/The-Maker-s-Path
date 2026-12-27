@@ -49,9 +49,9 @@ export class GameState {
     }
   }
 
+  /** Sem limite: guarda do início ao fim da partida (zera junto com o resto do estado ao começar um jogo novo). */
   addLog(message) {
     this.log.unshift({ message, time: Date.now() });
-    if (this.log.length > 200) this.log.length = 200;
   }
 
   getQty(itemId) {
