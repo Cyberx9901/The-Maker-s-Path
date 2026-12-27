@@ -54,6 +54,11 @@ export class GameState {
     this.log.unshift({ message, time: Date.now() });
   }
 
+  /** Apaga todo o histórico do registro (não afeta inventário, receitas descobertas, favoritas nem a fila). */
+  clearLog() {
+    this.log = [];
+  }
+
   getQty(itemId) {
     return this.inventory.get(itemId) || 0;
   }
