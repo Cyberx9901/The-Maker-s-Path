@@ -446,72 +446,85 @@ export class CraftingEngine {
     return true;
   }
 
-  /** Chamado periodicamente (ex: a cada 100-250ms) com o delta em milissegundos reais. */
-  tick(dtMs) {
+  /**
+   * Núcleo compartilhado por `tick()` (tempo real, dt pequeno) e
+   * `fastForwardOffline()` (catch-up, dt potencialmente enorme): avança o
+   * relógio em `totalMs`, mas nunca num passo só — sempre até o próximo
+   * evento (a tarefa ativa que termina primeiro, considerando todas as
+   * estações), completa o que der, promove a próxima da fila local
+   * (`_promoteNextInQueue`) e tenta materializar mais passos do plano de
+   * automação (`_advanceAutomationPlan`, que também enfileira o que faltar
+   * de um Coletor Automático/Módulo de Automação), e só então consome o
+   * próximo pedaço do tempo restante. Isso garante que nenhum tempo "sobra
+   * jogado fora": um dt gigante (aba que ficou congelada em segundo plano e
+   * volta, ou tempo offline entre sessões) encadeia por quantas tarefas
+   * couberem — na fila local e nas que ainda esperavam no plano de
+   * automação — em vez de completar só 1 por estação e descartar o resto.
+   *
+   * `opts.notify`, quando true, dispara os listeners de conclusão em tempo
+   * real (notificação do navegador) — só o `tick()` normal usa isso; o
+   * catch-up offline nunca notifica (evita uma enxurrada de notificações
+   * de coisas que "terminaram" há horas, assim que o jogo carrega).
+   */
+  _advanceClock(totalMs, opts = {}) {
+    const completedRecipeNames = [];
+    const producedItems = new Map(); // itemId -> qty total produzida
+    let remaining = totalMs;
     let changed = false;
-    const stationsToPromote = new Set();
-    for (const job of this.jobs) {
-      if (job.status !== "active") continue;
-      job.elapsedMs += dtMs;
-      if (job.elapsedMs >= job.totalTimeMs) {
-        const recipe = this.data.getRecipe(job.recipeId);
-        this._completeJob(job);
-        this._emitJobComplete(job, recipe);
-        stationsToPromote.add(job.station);
-        changed = true;
+    // limite de segurança contra loop infinito; nunca deveria ser atingido em uso normal
+    let safety = 100000;
+
+    while (remaining > 0 && safety-- > 0) {
+      const activeJobs = this.jobs.filter((j) => j.status === "active");
+      if (!activeJobs.length) break;
+
+      const nextNeeded = Math.min(...activeJobs.map((j) => j.totalTimeMs - j.elapsedMs));
+      const step = Math.min(remaining, nextNeeded);
+      const stationsToPromote = new Set();
+
+      for (const job of activeJobs) {
+        job.elapsedMs += step;
+        if (job.elapsedMs >= job.totalTimeMs) {
+          const recipe = this.data.getRecipe(job.recipeId);
+          this._completeJob(job);
+          completedRecipeNames.push(recipe.name);
+          for (const output of recipe.outputs) {
+            producedItems.set(output.item, (producedItems.get(output.item) || 0) + output.qty);
+          }
+          if (opts.notify) this._emitJobComplete(job, recipe);
+          stationsToPromote.add(job.station);
+          changed = true;
+        }
+      }
+      remaining -= step;
+
+      if (stationsToPromote.size) {
+        this.jobs = this.jobs.filter((j) => !j.done);
+        for (const stationId of stationsToPromote) this._promoteNextInQueue(stationId);
+        this._advanceAutomationPlan();
       }
     }
-    if (changed) {
-      this.jobs = this.jobs.filter((j) => !j.done);
-      for (const stationId of stationsToPromote) this._promoteNextInQueue(stationId);
-      this._advanceAutomationPlan();
-      this._emit();
-    }
+
+    return { changed, completedRecipeNames, producedItems };
+  }
+
+  /** Chamado periodicamente (ex: a cada 100-250ms) com o delta em milissegundos reais. */
+  tick(dtMs) {
+    const { changed } = this._advanceClock(dtMs, { notify: true });
+    if (changed) this._emit();
   }
 
   /**
    * Credita produção que teria acontecido enquanto o jogador estava fora
    * (chamado uma vez, logo depois de carregar um save). `offlineRealMs` é o
-   * tempo real decorrido desde o último save. Para cada estação, consome
-   * esse tempo pela fila em ordem: completa quantas tarefas couberem
-   * (encadeando pra próxima da fila) e deixa a tarefa em andamento com o
-   * progresso parcial correto quando o tempo acaba no meio dela. Só processa
-   * o que já estava de fato na fila (no máximo 6 por estação) — tempo
-   * offline que sobra além disso não gera produção extra.
+   * tempo real decorrido desde o último save, e é consumido por inteiro
+   * encadeando pela fila local e pelo plano de automação pendente (ver
+   * `_advanceClock`) — não fica limitado às tarefas que já existiam como
+   * job de verdade no momento do save.
    */
   fastForwardOffline(offlineRealMs) {
-    const gameMs = offlineRealMs;
-    const completedRecipeNames = [];
-    const producedItems = new Map(); // itemId -> qty total produzida
-    if (gameMs <= 0) return { completedCount: 0, completedRecipeNames, producedItems };
-
-    const stationIds = new Set(this.jobs.map((j) => j.station));
-    for (const stationId of stationIds) {
-      let remaining = gameMs;
-      const stationJobs = this.jobs.filter((j) => j.station === stationId);
-      for (const job of stationJobs) {
-        if (remaining <= 0) break;
-        const recipe = this.data.getRecipe(job.recipeId);
-        const needed = job.totalTimeMs - job.elapsedMs;
-        if (remaining >= needed) {
-          remaining -= needed;
-          job.elapsedMs = job.totalTimeMs;
-          completedRecipeNames.push(recipe.name);
-          for (const output of recipe.outputs) {
-            producedItems.set(output.item, (producedItems.get(output.item) || 0) + output.qty);
-          }
-          this._completeJob(job);
-        } else {
-          job.status = "active";
-          job.elapsedMs += remaining;
-          remaining = 0;
-        }
-      }
-    }
-
-    this.jobs = this.jobs.filter((j) => !j.done);
-    for (const stationId of stationIds) this._promoteNextInQueue(stationId);
-    this._advanceAutomationPlan();
+    if (offlineRealMs <= 0) return { completedCount: 0, completedRecipeNames: [], producedItems: new Map() };
+    const { completedRecipeNames, producedItems } = this._advanceClock(offlineRealMs, { notify: false });
     this._emit();
     return { completedCount: completedRecipeNames.length, completedRecipeNames, producedItems };
   }
